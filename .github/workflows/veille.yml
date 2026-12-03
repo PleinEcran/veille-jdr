@@ -1,0 +1,39 @@
+name: Veille JdR quotidienne
+
+on:
+  schedule:
+    - cron: "43 8 * * *"   # 9 h 43 à Paris en hiver, 10 h 43 en été (GitHub compte en heure UTC)
+  workflow_dispatch: {}     # bouton « Run workflow » pour lancer à la main
+
+permissions:
+  contents: write
+
+concurrency:
+  group: veille
+  cancel-in-progress: false
+
+jobs:
+  veille:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - name: Installer les outils
+        run: pip install -r requirements.txt
+
+      - name: Lire les sources
+        run: python veille.py
+
+      - name: Enregistrer le résumé
+        run: |
+          git config user.name "veille-jdr"
+          git config user.email "veille-jdr@users.noreply.github.com"
+          git add digest data
+          git diff --cached --quiet || git commit -m "Veille du $(date -u +%Y-%m-%d)"
+          git push

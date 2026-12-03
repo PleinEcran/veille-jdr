@@ -1,0 +1,4 @@
+# Jeux, projets ou éditeurs dont l'usage de l'IA est AVÉRÉ (déclaration ou polémique documentée).
+# Un mot ou un morceau d'adresse par ligne, en minuscules. Tout article qui le contient est écarté.
+# Exemple :
+# nom-du-projet-a-ecarter
