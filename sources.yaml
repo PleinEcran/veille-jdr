@@ -167,3 +167,231 @@
   langue: en
   rubrique: financements
   filtre: strict
+
+# ======================================================================
+# Ajouts du 03/12, trouvés et testés par outils/decouverte.py
+# ======================================================================
+
+# --- France ---
+- nom: Tentacules.net (Cthulhu)
+  url: https://www.tentacules.net/toc/toc.rss.xml
+  langue: fr
+  rubrique: sorties-fr
+- nom: Casus NO (forum)
+  url: https://www.casusno.fr/app.php/feed
+  langue: fr
+  rubrique: communaute
+  max: 10
+- nom: 500 Nuances de Geek
+  url: https://500nuancesdegeek.fr/feed/
+  langue: fr
+  rubrique: editeurs
+- nom: Éditions John Doe
+  url: https://johndoe-rpg.com/feed/
+  langue: fr
+  rubrique: editeurs
+- nom: Lapin Marteau
+  url: https://www.lapinmarteau.com/feed/
+  langue: fr
+  rubrique: editeurs
+- nom: PTGPTB
+  url: https://ptgptb.fr/rss.xml
+  langue: fr
+  rubrique: sorties-fr
+
+# --- Anglais : actualités ---
+- nom: Tabletop Gaming News
+  url: https://www.tabletopgamingnews.com/feed/
+  langue: en
+  rubrique: international
+  filtre: true
+- nom: Polygon
+  url: https://www.polygon.com/feed/
+  langue: en
+  rubrique: international
+  filtre: strict
+- nom: Wargamer
+  url: https://www.wargamer.com/mainrss.xml
+  langue: en
+  rubrique: international
+  filtre: strict
+- nom: BackerKit (blog)
+  url: https://blog.backerkit.com/rss/
+  langue: en
+  rubrique: financements
+- nom: RPG.net (forum)
+  url: https://forum.rpg.net/index.php?forums/-/index.rss
+  langue: en
+  rubrique: communaute
+  max: 10
+
+# --- Anglais : éditeurs ---
+- nom: Modiphius
+  url: https://www.modiphius.net/blogs/news.atom
+  langue: en
+  rubrique: editeurs
+- nom: Monte Cook Games
+  url: https://www.montecookgames.com/feed/
+  langue: en
+  rubrique: editeurs
+- nom: Kobold Press
+  url: https://koboldpress.com/feed/
+  langue: en
+  rubrique: editeurs
+- nom: Darrington Press
+  url: https://darringtonpress.com/feed/
+  langue: en
+  rubrique: editeurs
+- nom: Magpie Games
+  url: https://www.magpiegames.com/blogs/news.atom
+  langue: en
+  rubrique: editeurs
+- nom: Tuesday Knight Games
+  url: https://www.tuesdayknightgames.com/blogs/news.atom
+  langue: en
+  rubrique: editeurs
+- nom: Evil Hat
+  url: https://evilhat.com/feed/
+  langue: en
+  rubrique: editeurs
+
+# --- Allemand ---
+- nom: Ulisses Spiele (DE)
+  url: https://ulisses-spiele.de/feed/
+  langue: de
+  rubrique: editeurs
+- nom: System Matters (DE)
+  url: https://www.system-matters.de/feed/
+  langue: de
+  rubrique: editeurs
+- nom: Uhrwerk Verlag (DE)
+  url: https://uhrwerk-verlag.de/feed/
+  langue: de
+  rubrique: editeurs
+- nom: Orkenspalter (DE, forum)
+  url: https://www.orkenspalter.de/index.php?thread-list-rss-feed/
+  langue: de
+  rubrique: communaute
+  max: 8
+
+# --- Italien, polonais ---
+- nom: Dragons' Lair (IT)
+  url: https://www.dragonslair.it/rss/1-dragons-lair-articles.xml/
+  langue: it
+  rubrique: international
+  filtre: true
+- nom: Polter.pl (PL)
+  url: https://polter.pl/wiesci,rss.html
+  langue: pl
+  rubrique: international
+  filtre: true
+  mots: [rpg, ttrpg, "gra fabularna", "gry fabularne", "grę fabularną", erpeg, "d&d", kickstarter, gamefound, podręcznik, przygoda, cthulhu]
+
+# --- Mastodon ---
+- nom: "dice.camp #jeuderole"
+  url: https://dice.camp/tags/jeuderole.rss
+  langue: fr
+  rubrique: reseaux
+  max: 8
+
+# --- Bluesky : comptes officiels (5 messages max par compte et par jour) ---
+- nom: "Arc Dream (Bluesky)"
+  url: https://bsky.app/profile/arcdreampublishing.bsky.social/rss
+  langue: en
+  rubrique: editeurs
+  max: 5
+- nom: "Modiphius (Bluesky)"
+  url: https://bsky.app/profile/modiphius.bsky.social/rss
+  langue: en
+  rubrique: editeurs
+  max: 5
+- nom: "Pelgrane Press (Bluesky)"
+  url: https://bsky.app/profile/pelgranepress.bsky.social/rss
+  langue: en
+  rubrique: editeurs
+  max: 5
+- nom: "Cubicle 7 (Bluesky)"
+  url: https://bsky.app/profile/cubicle7games.bsky.social/rss
+  langue: en
+  rubrique: editeurs
+  max: 5
+- nom: "Monte Cook Games (Bluesky)"
+  url: https://bsky.app/profile/montecookgames.com/rss
+  langue: en
+  rubrique: editeurs
+  max: 5
+- nom: "Kobold Press (Bluesky)"
+  url: https://bsky.app/profile/koboldpress.com/rss
+  langue: en
+  rubrique: editeurs
+  max: 5
+- nom: "Paizo (Bluesky)"
+  url: https://bsky.app/profile/paizo.com/rss
+  langue: en
+  rubrique: editeurs
+  max: 5
+- nom: "Darrington Press (Bluesky)"
+  url: https://bsky.app/profile/darringtonpress.bsky.social/rss
+  langue: en
+  rubrique: editeurs
+  max: 5
+- nom: "Renegade Game Studios (Bluesky)"
+  url: https://bsky.app/profile/renegadegamestudios.com/rss
+  langue: en
+  rubrique: editeurs
+  max: 5
+- nom: "World of Darkness (Bluesky)"
+  url: https://bsky.app/profile/worldofdarkness.bsky.social/rss
+  langue: en
+  rubrique: editeurs
+  max: 5
+- nom: "Exalted Funeral (Bluesky)"
+  url: https://bsky.app/profile/exaltedfuneral.bsky.social/rss
+  langue: en
+  rubrique: editeurs
+  max: 5
+- nom: "EN World (Bluesky)"
+  url: https://bsky.app/profile/enworldrpg.bsky.social/rss
+  langue: en
+  rubrique: international
+  max: 5
+- nom: "BackerKit (Bluesky)"
+  url: https://bsky.app/profile/backerkit.com/rss
+  langue: en
+  rubrique: financements
+  max: 5
+- nom: "Gamefound (Bluesky)"
+  url: https://bsky.app/profile/gamefound.bsky.social/rss
+  langue: en
+  rubrique: financements
+  max: 5
+- nom: "Arkhane Asylum (Bluesky)"
+  url: https://bsky.app/profile/arkhaneasylum.bsky.social/rss
+  langue: fr
+  rubrique: editeurs
+  max: 5
+- nom: "Éditions John Doe (Bluesky)"
+  url: https://bsky.app/profile/johndoejdr.bsky.social/rss
+  langue: fr
+  rubrique: editeurs
+  max: 5
+- nom: "Casus Belli (Bluesky)"
+  url: https://bsky.app/profile/casusbelli.bsky.social/rss
+  langue: fr
+  rubrique: sorties-fr
+  max: 5
+- nom: "La Loutre Rôliste (Bluesky)"
+  url: https://bsky.app/profile/laloutreroliste.bsky.social/rss
+  langue: fr
+  rubrique: editeurs
+  max: 5
+- nom: "FFJdR (Bluesky)"
+  url: https://bsky.app/profile/ffjdr.bsky.social/rss
+  langue: fr
+  rubrique: sorties-fr
+  max: 5
+- nom: "Rôliste TV (Bluesky)"
+  url: https://bsky.app/profile/rolistetv.bsky.social/rss
+  langue: fr
+  rubrique: reseaux
+  max: 5
