@@ -39,8 +39,17 @@ MOTS_JDR = [
     "daggerheart", "osr", "scénario", "scenario", "sourcebook", "supplément", "quickstart",
     "kickstarter", "backerkit", "gamefound", "ulule", "crowdfunding", "financement participatif",
 ]
-MOTS_JEU_VIDEO = ["video game", "videogame", "jeu vidéo", "jeux vidéo", "videospiel", "videojuego",
-                  "ps5", "xbox", "nintendo switch", "steam deck", "playstation"]
+MOTS_JEU_VIDEO = ["video game", "videogame", "jeu vidéo", "jeux vidéo", "jeu video", "videospiel",
+                  "videojuego", "videogioco", "videogiochi", "ps5", "ps4", "xbox", "nintendo", "switch 2",
+                  "steam", "playstation", "game pass", "early access", "accès anticipé", "mmorpg",
+                  "jeuxonline", "remaster", "console", "geforce", "nvidia", "pc"]
+# Mode « strict » (Google Actualités) : il faut un marqueur clair de JdR sur table.
+MOTS_JDR_STRICT = [
+    "jdr", "jeu de rôle", "jeux de rôle", "rôliste", "roliste", "ttrpg", "tabletop",
+    "pen & paper", "pen&paper", "pen-and-paper", "pen and paper", "rol de mesa", "juego de rol",
+    "juegos de rol", "gioco di ruolo", "giochi di ruolo", "gdr", "dungeons & dragons",
+    "dungeons and dragons", "d&d", "pathfinder", "cthulhu", "delta green", "larp", "grandeur nature",
+]
 MOTS_IA = ["ai-generated", "ai generated", "generative ai", "gen ai", "genai", "midjourney",
            "stable diffusion", "généré par ia", "générée par ia", "générés par ia", "ia générative",
            "intelligence artificielle", "ki-generiert", "generado por ia", "generata con ia"]
@@ -58,11 +67,20 @@ def couper(texte, n=LONGUEUR_RESUME):
     return texte[:n].rsplit(" ", 1)[0] + "…"
 
 
-def parle_de_jdr(texte):
+def contient(texte, mots):
+    return any(re.search(r"(?<![\w])" + re.escape(m) + r"(?![\w])", texte) for m in mots)
+
+
+def parle_de_jdr(texte, mode=True, mots=None):
     t = texte.lower()
-    fort = any(m in t for m in MOTS_JDR)
+    jeu_video = contient(t, MOTS_JEU_VIDEO)
+    if mots:                       # liste de mots propre à la source
+        return contient(t, mots) and not jeu_video
+    if mode == "strict":
+        return contient(t, MOTS_JDR_STRICT) and not jeu_video
+    fort = contient(t, MOTS_JDR)
     if not fort and re.search(r"\brpg\b", t):
-        fort = not any(m in t for m in MOTS_JEU_VIDEO)
+        fort = not jeu_video
     return fort
 
 
@@ -122,30 +140,34 @@ def main(entrees_test=None):
     articles, etat = [], []
     for source, entrees, statut in resultats:
         gardes = 0
+        n = {"vus": 0, "vieux": 0, "hors-sujet": 0, "ia": 0, "plafond": 0}
         for e in entrees or []:
-            if gardes >= source.get("max", MAX_PAR_SOURCE):
-                break
             ident = identifiant(e)
             if ident in vus:
+                n["vus"] += 1
                 continue
             quand = date_article(e)
-            if quand is None and premier_passage:
+            if (quand is None and premier_passage) or (quand and maintenant - quand > FENETRE):
+                n["vieux"] += 1
                 continue
-            if quand is not None and maintenant - quand > FENETRE:
-                continue
-            titre = nettoyer(e.get("title", "(sans titre)"))
             resume = nettoyer(e.get("summary") or e.get("description") or "")
+            titre = nettoyer(e.get("title") or "") or couper(resume, 110) or "(sans titre)"
             texte = f"{titre} {resume}".lower()
-            if source.get("filtre") and not parle_de_jdr(texte):
+            if source.get("filtre") and not parle_de_jdr(texte, source["filtre"], source.get("mots")):
+                n["hors-sujet"] += 1
                 continue
             if any(m in texte or m in (e.get("link") or "").lower() for m in ia_averee):
                 vus[ident] = maintenant.isoformat()
+                n["ia"] += 1
+                continue
+            if gardes >= source.get("max", MAX_PAR_SOURCE):
+                n["plafond"] += 1
                 continue
             vus[ident] = maintenant.isoformat()
             gardes += 1
             articles.append({
                 "titre": titre,
-                "resume": couper(resume) if resume and resume != titre else "",
+                "resume": couper(resume) if resume and not titre.rstrip("…") in resume[:len(titre)] else "",
                 "lien": e.get("link", ""),
                 "date": quand.strftime("%d/%m %H:%M") if quand else "date inconnue",
                 "source": source["nom"],
@@ -153,12 +175,13 @@ def main(entrees_test=None):
                 "rubrique": source.get("rubrique", "international"),
                 "mention_ia": any(m in texte for m in MOTS_IA),
             })
-        etat.append((source["nom"], statut, gardes))
+        ecartes = ", ".join(f"{k} {v}" for k, v in n.items() if v)
+        etat.append((source["nom"], statut, gardes, ecartes))
 
     ecrire(maintenant, articles, etat)
     fichier_vus.parent.mkdir(exist_ok=True)
     fichier_vus.write_text(json.dumps(vus, indent=0, ensure_ascii=False), encoding="utf-8")
-    print(f"{len(articles)} nouveaux articles, {sum(1 for _, s, _ in etat if s.startswith('ok'))}"
+    print(f"{len(articles)} nouveaux articles, {sum(1 for e in etat if e[1].startswith('ok'))}"
           f"/{len(etat)} sources lues")
 
 
@@ -196,8 +219,8 @@ def ecrire(maintenant, articles, etat):
     (dossier / "latest.md").write_text(texte, encoding="utf-8")
     (dossier / "archives" / f"{jour}.md").write_text(texte, encoding="utf-8")
 
-    rapport = [f"# État des sources ({jour})", "", "| Source | État | Gardés |", "|---|---|---|"]
-    rapport += [f"| {nom} | {statut} | {n} |" for nom, statut, n in etat]
+    rapport = [f"# État des sources ({jour})", "", "| Source | État | Gardés | Écartés |", "|---|---|---|---|"]
+    rapport += [f"| {nom} | {statut} | {n} | {ec} |" for nom, statut, n, ec in etat]
     (dossier / "etat-des-sources.md").write_text("\n".join(rapport) + "\n", encoding="utf-8")
 
 

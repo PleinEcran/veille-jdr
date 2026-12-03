@@ -34,6 +34,7 @@
   url: https://gusandco.net/feed/
   langue: fr
   rubrique: sorties-fr
+  filtre: true
 - nom: Ludovox
   url: https://ludovox.fr/feed/
   langue: fr
@@ -61,10 +62,12 @@
   langue: en
   rubrique: editeurs
 - nom: Free League
+  actif: false   # refusé depuis GitHub (03/12)
   url: https://freeleaguepublishing.com/feed/
   langue: en
   rubrique: editeurs
 - nom: Chaosium (site)
+  actif: false   # refusé depuis GitHub (03/12)
   url: https://www.chaosium.com/feed/
   langue: en
   rubrique: editeurs
@@ -84,27 +87,31 @@
   rubrique: reseaux
 
 # --- Réseaux sociaux : Mastodon (dice.camp, l'instance JdR) ---
-- nom: dice.camp #jdr
+- nom: "dice.camp #jdr"
   url: https://dice.camp/tags/jdr.rss
   langue: fr
   rubrique: reseaux
-- nom: dice.camp #ttrpg
+  max: 8
+- nom: "dice.camp #ttrpg"
   url: https://dice.camp/tags/ttrpg.rss
   langue: en
   rubrique: reseaux
-  max: 10
+  max: 8
 
-# --- Communauté : Reddit (peut être refusé par Reddit, on verra au premier passage) ---
+# --- Communauté : Reddit (refusé depuis GitHub : en pause) ---
 - nom: Reddit r/jdr
+  actif: false   # refusé depuis GitHub (03/12)
   url: https://www.reddit.com/r/jdr/new/.rss
   langue: fr
   rubrique: communaute
 - nom: Reddit r/rpg
+  actif: false   # refusé depuis GitHub (03/12)
   url: https://www.reddit.com/r/rpg/new/.rss
   langue: en
   rubrique: communaute
   max: 10
 - nom: Reddit r/callofcthulhu
+  actif: false   # refusé depuis GitHub (03/12)
   url: https://www.reddit.com/r/callofcthulhu/new/.rss
   langue: en
   rubrique: communaute
@@ -120,33 +127,43 @@
   langue: en
   rubrique: editeurs
   max: 10
+  filtre: true
+  mots: [rpg, ttrpg, jdr, "jeu de rôle", zine, adventure, aventure, module, scenario, scénario,
+         mission, one-shot, campaign, campagne, solo, journaling, oracle, osr, dungeon, donjon, hack]
 
-# --- Google Actualités (recherches automatiques, dernières 24 h) ---
+# --- Google Actualités (recherches automatiques, filtre strict anti-jeux vidéo) ---
 - nom: Google Actualités FR
-  url: https://news.google.com/rss/search?q=%22jeu+de+r%C3%B4le%22+when:1d&hl=fr&gl=FR&ceid=FR:fr
+  url: https://news.google.com/rss/search?q=(%22jeu+de+r%C3%B4le%22+OR+%22jeux+de+r%C3%B4le%22+OR+JDR+OR+r%C3%B4liste)+-%22jeu+vid%C3%A9o%22+-RPG+when:1d&hl=fr&gl=FR&ceid=FR:fr
   langue: fr
   rubrique: sorties-fr
+  filtre: strict
 - nom: Google News EN
-  url: https://news.google.com/rss/search?q=%22tabletop+RPG%22+OR+TTRPG+when:1d&hl=en-US&gl=US&ceid=US:en
+  url: https://news.google.com/rss/search?q=(%22tabletop+RPG%22+OR+TTRPG+OR+%22tabletop+roleplaying%22)+when:1d&hl=en-US&gl=US&ceid=US:en
   langue: en
   rubrique: international
+  filtre: strict
 - nom: Google News DE
-  url: https://news.google.com/rss/search?q=Pen-and-Paper+Rollenspiel+when:1d&hl=de&gl=DE&ceid=DE:de
+  url: https://news.google.com/rss/search?q=(%22Pen+%26+Paper%22+OR+%22Pen-and-Paper%22+OR+Tischrollenspiel)+when:2d&hl=de&gl=DE&ceid=DE:de
   langue: de
   rubrique: international
+  filtre: strict
 - nom: Google News ES
-  url: https://news.google.com/rss/search?q=%22juego+de+rol%22+mesa+when:1d&hl=es&gl=ES&ceid=ES:es
+  url: https://news.google.com/rss/search?q=(%22juego+de+rol%22+OR+%22juegos+de+rol%22+OR+%22rol+de+mesa%22)+-videojuego+when:2d&hl=es&gl=ES&ceid=ES:es
   langue: es
   rubrique: international
+  filtre: strict
 - nom: Google News IT
-  url: https://news.google.com/rss/search?q=%22gioco+di+ruolo%22+when:1d&hl=it&gl=IT&ceid=IT:it
+  url: https://news.google.com/rss/search?q=(%22gioco+di+ruolo%22+OR+%22giochi+di+ruolo%22+OR+GdR)+-videogioco+when:1d&hl=it&gl=IT&ceid=IT:it
   langue: it
   rubrique: international
+  filtre: strict
 - nom: Google Actualités financements FR
-  url: https://news.google.com/rss/search?q=%22jeu+de+r%C3%B4le%22+(Ulule+OR+Kickstarter+OR+Gamefound+OR+BackerKit)+when:2d&hl=fr&gl=FR&ceid=FR:fr
+  url: https://news.google.com/rss/search?q=(%22jeu+de+r%C3%B4le%22+OR+JDR)+(Ulule+OR+Kickstarter+OR+Gamefound+OR+BackerKit)+when:2d&hl=fr&gl=FR&ceid=FR:fr
   langue: fr
   rubrique: financements
+  filtre: strict
 - nom: Google News crowdfunding EN
-  url: https://news.google.com/rss/search?q=RPG+(Kickstarter+OR+Gamefound+OR+BackerKit)+when:1d&hl=en-US&gl=US&ceid=US:en
+  url: https://news.google.com/rss/search?q=(TTRPG+OR+%22tabletop+RPG%22+OR+%22roleplaying+game%22)+(Kickstarter+OR+Gamefound+OR+BackerKit)+when:1d&hl=en-US&gl=US&ceid=US:en
   langue: en
   rubrique: financements
+  filtre: strict
