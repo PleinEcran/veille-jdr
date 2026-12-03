@@ -1,0 +1,28 @@
+name: Découverte de sources (à la main)
+
+on:
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+
+jobs:
+  decouverte:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -r requirements.txt
+      - run: python outils/decouverte.py
+      - name: Enregistrer les résultats
+        run: |
+          git config user.name "veille-jdr"
+          git config user.email "veille-jdr@users.noreply.github.com"
+          git add outils/decouverte-resultats.md
+          git diff --cached --quiet || git commit -m "Résultats de la découverte de sources"
+          git pull --rebase -q
+          git push

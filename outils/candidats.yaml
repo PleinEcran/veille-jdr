@@ -1,0 +1,89 @@
+# Sites et comptes à tester avant de les ajouter à la veille.
+sites:
+  # --- France : éditeurs ---
+  - {nom: Black Book Éditions, url: "https://www.black-book-editions.fr", langue: fr}
+  - {nom: Edge Studio, url: "https://edgestudio.fr", langue: fr}
+  - {nom: Arkhane Asylum, url: "https://www.arkhane-asylum.fr", langue: fr}
+  - {nom: Studio Agate, url: "https://studio-agate.com", langue: fr}
+  - {nom: Les XII Singes, url: "https://www.les12singes.com", langue: fr}
+  - {nom: John Doe, url: "https://www.johndoe-rpg.com", langue: fr}
+  - {nom: Lapin Marteau, url: "https://www.lapinmarteau.com", langue: fr}
+  - {nom: Le Septième Cercle, url: "https://www.7emecercle.com", langue: fr}
+  - {nom: 500 Nuances de Geek, url: "https://www.500nuancesdegeek.fr", langue: fr}
+  - {nom: Ludopathes, url: "https://www.ludopathes.com", langue: fr}
+  - {nom: Les Éditions du Troisième Œil, url: "https://www.editions3oeil.com", langue: fr}
+  # --- France : actualités et communautés ---
+  - {nom: Casus NO (forum), url: "https://www.casusno.fr", langue: fr}
+  - {nom: Tentacules.net (Cthulhu), url: "https://www.tentacules.net", langue: fr}
+  - {nom: PTGPTB, url: "https://ptgptb.fr", langue: fr}
+  - {nom: Le Grog, url: "https://www.legrog.org", langue: fr}
+  - {nom: Tric Trac, url: "https://www.trictrac.net", langue: fr}
+  - {nom: La Loutre Rôliste, url: "https://laloutreroliste.fr", langue: fr}
+  - {nom: Scifi-Universe jeux, url: "https://www.scifi-universe.com/jeux/actualites", langue: fr}
+  - {nom: Ludum, url: "https://www.ludum.fr/blog/actu-jeux-de-role", langue: fr}
+  # --- Anglais : actualités ---
+  - {nom: Tabletop Gaming News, url: "https://www.tabletopgamingnews.com", langue: en}
+  - {nom: Polygon tabletop, url: "https://www.polygon.com/tabletop-games", langue: en}
+  - {nom: Wargamer, url: "https://www.wargamer.com", langue: en}
+  - {nom: BackerKit blog, url: "https://www.backerkit.com/blog", langue: en}
+  - {nom: RPG.net, url: "https://www.rpg.net", langue: en}
+  # --- Anglais : éditeurs ---
+  - {nom: Chaosium, url: "https://www.chaosium.com", langue: en}
+  - {nom: Modiphius, url: "https://www.modiphius.net", langue: en}
+  - {nom: Cubicle 7, url: "https://cubicle7games.com", langue: en}
+  - {nom: Evil Hat, url: "https://evilhat.com", langue: en}
+  - {nom: Monte Cook Games, url: "https://www.montecookgames.com", langue: en}
+  - {nom: Kobold Press, url: "https://koboldpress.com", langue: en}
+  - {nom: Goodman Games, url: "https://goodman-games.com", langue: en}
+  - {nom: Paizo, url: "https://paizo.com", langue: en}
+  - {nom: Darrington Press, url: "https://darringtonpress.com", langue: en}
+  - {nom: Magpie Games, url: "https://www.magpiegames.com", langue: en}
+  - {nom: Tuesday Knight Games, url: "https://www.tuesdayknightgames.com", langue: en}
+  - {nom: Exalted Funeral, url: "https://www.exaltedfuneral.com", langue: en}
+  - {nom: Renegade Game Studios, url: "https://renegadegamestudios.com", langue: en}
+  - {nom: World of Darkness, url: "https://www.worldofdarkness.com", langue: en}
+  # --- Allemand ---
+  - {nom: Ulisses Spiele, url: "https://ulisses-spiele.de", langue: de}
+  - {nom: System Matters, url: "https://www.system-matters.de", langue: de}
+  - {nom: Uhrwerk Verlag, url: "https://www.uhrwerk-verlag.de", langue: de}
+  - {nom: Orkenspalter, url: "https://www.orkenspalter.de", langue: de}
+  # --- Espagnol ---
+  - {nom: Nosolorol, url: "https://nosolorol.com", langue: es}
+  - {nom: Edge Entertainment, url: "https://www.edgeent.com", langue: es}
+  # --- Italien ---
+  - {nom: Need Games, url: "https://www.needgames.it", langue: it}
+  - {nom: Gioconomicon, url: "https://www.gioconomicon.net", langue: it}
+  - {nom: Dragons' Lair, url: "https://www.dragonslair.it", langue: it}
+  # --- Polonais ---
+  - {nom: Polter.pl, url: "https://polter.pl", langue: pl}
+
+bluesky:
+  - Arc Dream Publishing
+  - Free League Publishing
+  - Modiphius
+  - Pelgrane Press
+  - Cubicle 7
+  - Evil Hat Productions
+  - Monte Cook Games
+  - Kobold Press
+  - Paizo
+  - Darrington Press
+  - Renegade Game Studios
+  - World of Darkness
+  - EN World
+  - Dicebreaker
+  - Tuesday Knight Games
+  - Exalted Funeral
+  - BackerKit
+  - Gamefound
+  - Black Book Editions
+  - Edge Studio
+  - Arkhane Asylum
+  - Studio Agate
+  - XII Singes
+  - John Doe JdR
+  - Lapin Marteau
+  - Casus Belli
+  - Le Grog JdR
+  - jeu de rôle
+  - rôliste
