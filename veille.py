@@ -151,7 +151,9 @@ def main(entrees_test=None):
                 n["vieux"] += 1
                 continue
             resume = nettoyer(e.get("summary") or e.get("description") or "")
-            titre = nettoyer(e.get("title") or "") or couper(resume, 110) or "(sans titre)"
+            titre_flux = nettoyer(e.get("title") or "")
+            # Messages Bluesky/Mastodon sans titre : on garde assez de texte pour ne rien deviner.
+            titre = titre_flux or couper(resume, 280) or "(sans titre)"
             texte = f"{titre} {resume}".lower()
             if any(re.search(motif, titre, re.I) for motif in source.get("exclure", [])):
                 n["hors-sujet"] += 1
@@ -170,18 +172,18 @@ def main(entrees_test=None):
             gardes += 1
             articles.append({
                 "titre": titre,
-                "resume": couper(resume) if resume and not titre.rstrip("…") in resume[:len(titre)] else "",
+                "resume": couper(resume) if titre_flux and resume and titre_flux.rstrip("…") not in resume[:len(titre_flux)] else "",
                 "lien": e.get("link", ""),
                 "date": quand.strftime("%d/%m %H:%M") if quand else "date inconnue",
                 "source": source["nom"],
-                "langue": source.get("langue", "?"),
+                "langue": LANGUES.get(source.get("langue", ""), source.get("langue", "?").upper()),
                 "rubrique": source.get("rubrique", "international"),
                 "mention_ia": any(m in texte for m in MOTS_IA),
             })
         ecartes = ", ".join(f"{k} {v}" for k, v in n.items() if v)
         etat.append((source["nom"], statut, gardes, ecartes))
 
-    ecrire(maintenant, articles, etat)
+    ecrire(maintenant, dedoublonner(articles), etat)
     fichier_vus.parent.mkdir(exist_ok=True)
     fichier_vus.write_text(json.dumps(vus, indent=0, ensure_ascii=False), encoding="utf-8")
     print(f"{len(articles)} nouveaux articles, {sum(1 for e in etat if e[1].startswith('ok'))}"
@@ -196,6 +198,21 @@ RUBRIQUES = [
     ("reseaux", "Réseaux sociaux (Bluesky, Mastodon)"),
     ("communaute", "Communauté (forums)"),
 ]
+
+
+LANGUES = {"fr": "FRA", "en": "ENG", "de": "DEU", "es": "ESP", "it": "ITA", "pl": "POL", "pt": "POR"}
+
+
+def dedoublonner(articles):
+    """Même message vu sur plusieurs sources (ex. Bluesky + dice.camp) : on garde la source la plus officielle."""
+    ordre = {cle: i for i, (cle, _) in enumerate(RUBRIQUES)}
+    gardes, cles = [], set()
+    for a in sorted(articles, key=lambda a: ordre.get(a["rubrique"], 99)):
+        cle = re.sub(r"\W+", "", a["titre"].lower())[:60]
+        if cle not in cles:
+            cles.add(cle)
+            gardes.append(a)
+    return gardes
 
 
 def ecrire(maintenant, articles, etat):
@@ -215,12 +232,20 @@ def ecrire(maintenant, articles, etat):
                 lignes.append(f"  {a['resume']}")
             lignes.append(f"  {a['lien']}")
         lignes.append("")
+    pannes = [nom for nom, statut, _, _ in etat if not statut.startswith("ok")]
     texte = "\n".join(lignes)
 
     dossier = RACINE / "digest"
     (dossier / "archives").mkdir(parents=True, exist_ok=True)
+    archive = dossier / "archives" / f"{jour}.md"
+    if archive.exists():
+        # 2e passage le même jour : on ajoute les nouveautés au lieu d'effacer celles du matin.
+        ancien = archive.read_text(encoding="utf-8").split("\n\nSources en panne")[0]
+        corps = texte.split("\n", 3)[3] if articles else ""
+        texte = ancien.rstrip() + ("\n\n" + corps if corps.strip() else "")
+    texte += "\n\nSources en panne : " + (", ".join(pannes) if pannes else "aucune") + "\n"
     (dossier / "latest.md").write_text(texte, encoding="utf-8")
-    (dossier / "archives" / f"{jour}.md").write_text(texte, encoding="utf-8")
+    archive.write_text(texte, encoding="utf-8")
 
     rapport = [f"# État des sources ({jour})", "", "| Source | État | Gardés | Écartés |", "|---|---|---|---|"]
     rapport += [f"| {nom} | {statut} | {n} | {ec} |" for nom, statut, n, ec in etat]
