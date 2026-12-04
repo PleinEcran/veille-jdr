@@ -153,6 +153,9 @@ def main(entrees_test=None):
             resume = nettoyer(e.get("summary") or e.get("description") or "")
             titre = nettoyer(e.get("title") or "") or couper(resume, 110) or "(sans titre)"
             texte = f"{titre} {resume}".lower()
+            if any(re.search(motif, titre, re.I) for motif in source.get("exclure", [])):
+                n["hors-sujet"] += 1
+                continue
             if source.get("filtre") and not parle_de_jdr(texte, source["filtre"], source.get("mots")):
                 n["hors-sujet"] += 1
                 continue
@@ -191,7 +194,7 @@ RUBRIQUES = [
     ("sorties-fr", "France : sorties et actualités"),
     ("international", "Actualités internationales"),
     ("reseaux", "Réseaux sociaux (Bluesky, Mastodon)"),
-    ("communaute", "Communauté (Reddit)"),
+    ("communaute", "Communauté (forums)"),
 ]
 
 

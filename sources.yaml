@@ -158,7 +158,7 @@
   rubrique: international
   filtre: strict
 - nom: Google Actualités financements FR
-  url: https://news.google.com/rss/search?q=(%22jeu+de+r%C3%B4le%22+OR+JDR)+(Ulule+OR+Kickstarter+OR+Gamefound+OR+BackerKit)+when:2d&hl=fr&gl=FR&ceid=FR:fr
+  url: https://news.google.com/rss/search?q=(%22jeu+de+r%C3%B4le%22+OR+JDR)+(Ulule+OR+Kickstarter+OR+Gamefound+OR+BackerKit+OR+%22Game+On+Tabletop%22)+when:2d&hl=fr&gl=FR&ceid=FR:fr
   langue: fr
   rubrique: financements
   filtre: strict
@@ -181,7 +181,8 @@
   url: https://www.casusno.fr/app.php/feed
   langue: fr
   rubrique: communaute
-  max: 10
+  max: 6
+  exclure: ["• Re: ", "^Médiathèque", "^Actualités", "^Hors-sujet", "^Taverne"]   # réponses et sous-forums hors JdR
 - nom: 500 Nuances de Geek
   url: https://500nuancesdegeek.fr/feed/
   langue: fr
@@ -223,7 +224,8 @@
   url: https://forum.rpg.net/index.php?forums/-/index.rss
   langue: en
   rubrique: communaute
-  max: 10
+  max: 6
+  filtre: true   # le forum mélange JdR, séries, jeux vidéo
 
 # --- Anglais : éditeurs ---
 - nom: Modiphius
@@ -272,7 +274,8 @@
   url: https://www.orkenspalter.de/index.php?thread-list-rss-feed/
   langue: de
   rubrique: communaute
-  max: 8
+  max: 5
+  exclure: ["Quiz", "Unsinn", "\\bTCG\\b", "KI/AI"]
 
 # --- Italien, polonais ---
 - nom: Dragons' Lair (IT)
@@ -395,3 +398,10 @@
   langue: fr
   rubrique: reseaux
   max: 5
+
+# --- Éditeurs français sans flux : suivis par Google Actualités (ajouté le 04/12) ---
+- nom: Google Actualités éditeurs FR
+  url: https://news.google.com/rss/search?q=(%22XII+Singes%22+OR+%2212+Singes%22+OR+%22Black+Book+%C3%89ditions%22+OR+%22Studio+Agate%22+OR+%22Edge+Studio%22+OR+%22Arkhane+Asylum%22+OR+%22Le+Septi%C3%A8me+Cercle%22)+when:3d&hl=fr&gl=FR&ceid=FR:fr
+  langue: fr
+  rubrique: editeurs
+  filtre: true
