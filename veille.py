@@ -17,7 +17,9 @@ import sys
 import time
 from concurrent.futures import ThreadPoolExecutor
 from datetime import datetime, timedelta, timezone
+from html.parser import HTMLParser
 from pathlib import Path
+from urllib.parse import urldefrag, urljoin
 
 import feedparser
 import requests
@@ -27,7 +29,7 @@ RACINE = Path(__file__).resolve().parent
 FENETRE = timedelta(hours=36)      # âge maximum d'un article
 OUBLI = timedelta(days=21)          # durée de la mémoire des déjà-vus
 MAX_PAR_SOURCE = 15                 # plafond par défaut par source
-LONGUEUR_RESUME = 320
+LONGUEUR_RESUME = 240
 AGENT = "Mozilla/5.0 (compatible; VeilleJdR-AntreRolistes/1.0; +https://github.com)"
 
 MOTS_JDR = [
@@ -97,11 +99,66 @@ def identifiant(entree):
     return hashlib.sha1(base.strip().lower().encode("utf-8")).hexdigest()[:16]
 
 
+TITRES_GENERIQUES = {"lire l'article", "lire la suite", "en savoir plus", "voir", "voir le produit",
+                     "aperçu rapide", "ajouter au panier", "plus d'infos", "read more", "suite"}
+
+
+class _Liens(HTMLParser):
+    """Relève chaque lien d'une page avec les textes qui le décrivent (texte, title, alt)."""
+
+    def __init__(self):
+        super().__init__()
+        self.liens = {}
+        self._courant = None
+
+    def handle_starttag(self, tag, attrs):
+        a = dict(attrs)
+        if tag == "a" and a.get("href"):
+            self._courant = a["href"]
+            self.liens.setdefault(self._courant, [])
+            if a.get("title"):
+                self.liens[self._courant].append(a["title"])
+        elif tag == "img" and self._courant and a.get("alt"):
+            self.liens[self._courant].append(a["alt"])
+
+    def handle_endtag(self, tag):
+        if tag == "a":
+            self._courant = None
+
+    def handle_data(self, data):
+        if self._courant and data.strip():
+            self.liens[self._courant].append(data.strip())
+
+
+def extraire_liens(page_html, url_page, motif):
+    """Pour les sites sans flux RSS : liste les liens de la page qui correspondent à `motif`."""
+    lecteur = _Liens()
+    lecteur.feed(page_html)
+    sortie, vus = [], set()
+    for href, textes in lecteur.liens.items():
+        lien = urldefrag(urljoin(url_page, href))[0]
+        cle = lien.split("?")[0].rstrip("/")
+        if cle in vus or cle == url_page.split("?")[0].rstrip("/") or not re.search(motif, lien):
+            continue
+        titres = [nettoyer(t) for t in textes]
+        titres = [t for t in titres if len(t) >= 12 and t.lower() not in TITRES_GENERIQUES]
+        if not titres:
+            continue
+        vus.add(cle)
+        sortie.append({"id": lien, "link": lien, "title": max(titres, key=len), "summary": ""})
+    return sortie
+
+
 def lire_source(source):
     try:
         r = requests.get(source["url"], headers={"User-Agent": AGENT}, timeout=25)
         if r.status_code != 200:
             return source, None, f"refusé (code {r.status_code})"
+        if source.get("type") == "html":
+            liens = extraire_liens(r.text, r.url, source.get("motif_lien", "."))
+            if not liens:
+                return source, None, "page illisible (aucun lien trouvé)"
+            return source, liens, f"ok ({len(liens)} éléments)"
         flux = feedparser.parse(r.content)
         if flux.bozo and not flux.entries:
             return source, None, "flux illisible"
@@ -152,6 +209,9 @@ def main(entrees_test=None):
                 continue
             resume = nettoyer(e.get("summary") or e.get("description") or "")
             titre = nettoyer(e.get("title") or "") or couper(resume, 110) or "(sans titre)"
+            if any(re.search(m, titre, re.I) for m in source.get("exclure", [])):
+                n["hors-sujet"] += 1
+                continue
             texte = f"{titre} {resume}".lower()
             if source.get("filtre") and not parle_de_jdr(texte, source["filtre"], source.get("mots")):
                 n["hors-sujet"] += 1
@@ -189,6 +249,7 @@ RUBRIQUES = [
     ("editeurs", "Annonces des éditeurs"),
     ("financements", "Financements participatifs"),
     ("sorties-fr", "France : sorties et actualités"),
+    ("sorties-boutique", "Sorties boutique (Ludum, Philibert)"),
     ("international", "Actualités internationales"),
     ("reseaux", "Réseaux sociaux (Bluesky, Mastodon)"),
     ("communaute", "Communauté (Reddit)"),

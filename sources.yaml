@@ -92,11 +92,13 @@
   langue: fr
   rubrique: reseaux
   max: 8
+  exclure: ["^RE:", "^RT"]
 - nom: "dice.camp #ttrpg"
   url: https://dice.camp/tags/ttrpg.rss
   langue: en
   rubrique: reseaux
-  max: 8
+  max: 6
+  exclure: ["^RE:", "^RT"]
 
 # --- Communauté : Reddit (refusé depuis GitHub : en pause) ---
 - nom: Reddit r/jdr
@@ -181,7 +183,8 @@
   url: https://www.casusno.fr/app.php/feed
   langue: fr
   rubrique: communaute
-  max: 10
+  max: 5
+  exclure: ["\\bRe:", "Je vends", "Je recherche", "Je cherche", "Médiathèque", "Jeux pas droles"]
 - nom: 500 Nuances de Geek
   url: https://500nuancesdegeek.fr/feed/
   langue: fr
@@ -220,6 +223,7 @@
   langue: en
   rubrique: financements
 - nom: RPG.net (forum)
+  actif: false   # 05/12 : surtout des fils de jeu par écrit et du bavardage, rien d'exploitable
   url: https://forum.rpg.net/index.php?forums/-/index.rss
   langue: en
   rubrique: communaute
@@ -272,7 +276,8 @@
   url: https://www.orkenspalter.de/index.php?thread-list-rss-feed/
   langue: de
   rubrique: communaute
-  max: 8
+  max: 3
+  filtre: true
 
 # --- Italien, polonais ---
 - nom: Dragons' Lair (IT)
@@ -293,6 +298,7 @@
   langue: fr
   rubrique: reseaux
   max: 8
+  exclure: ["^RE:", "^RT"]
 
 # --- Bluesky : comptes officiels (5 messages max par compte et par jour) ---
 - nom: "Arc Dream (Bluesky)"
@@ -395,3 +401,31 @@
   langue: fr
   rubrique: reseaux
   max: 5
+
+# ======================================================================
+# Boutiques (sites sans flux RSS : lecture de la page, 05/12)
+#   type: html       = on relève les liens de la page qui correspondent à motif_lien
+#   Si une de ces sources passe en « page illisible » ou « refusé » dans
+#   digest/etat-des-sources.md, le site bloque GitHub ou a changé : l'ajuster ici.
+# ======================================================================
+- nom: Ludum (actu JdR)
+  type: html
+  url: https://www.ludum.fr/blog/actu-jeux-de-role
+  motif_lien: "ludum\\.fr/blog/[^/]+$"
+  langue: fr
+  rubrique: sorties-boutique
+  max: 5
+- nom: Ludum (nouveaux JdR)
+  type: html
+  url: https://www.ludum.fr/8628-jeux-de-role?order=product.date_add.desc
+  motif_lien: "ludum\\.fr/[a-z0-9-]+/[a-z0-9-]+-\\d+$"
+  langue: fr
+  rubrique: sorties-boutique
+  max: 6
+- nom: Philibert (jeux de rôle)
+  type: html
+  url: https://www.philibertnet.com/fr/392-jeux-de-role?order=product.date_add.desc
+  motif_lien: "philibertnet\\.com/fr/[a-z0-9-]+/\\d+-[^/]+\\.html$"
+  langue: fr
+  rubrique: sorties-boutique
+  max: 6
