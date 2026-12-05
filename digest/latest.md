@@ -1,186 +1,178 @@
-# Veille JdR brute du 2026-12-04
+# Veille JdR brute du 2026-12-05
 
-63 nouveaux éléments. Résumés dans la langue d'origine : à traduire. ⚠IA = le texte mentionne l'IA (à vérifier : peut être une annonce « sans IA »).
+65 nouveaux éléments. Résumés dans la langue d'origine : à traduire. ⚠IA = le texte mentionne l'IA (à vérifier : peut être une annonce « sans IA »).
 
-## Annonces des éditeurs (22)
+## Annonces des éditeurs (16)
 
-- **DG PODCAST: BIRD & MELLONBREAD INTERVIEW** — Arc Dream / Delta Green [en], 04/12 14:31
-  At GenCon 2026, I caught up with Bird Bailey and Max Nelson....I talked to both about their history with the Delta Green community, advice for writing scenarios, and their current obsessions in tabletop gaming.
-  https://www.delta-green.com/dg-podcast-bird-mellonbread-interview/
-- **Ken and Robin Talk About Stuff: Giving Away Bears** — Pelgrane Press [en], 04/12 14:39
-  In the latest episode of their phantasmal podcast, Ken and Robin talk ups and downs of rpg combat, architect Domenico Trezzini, avoiding narrative predictability, and the ghosts closest to our homes.
-  https://pelgranepress.com/2026/12/04/ken-and-robin-talk-about-stuff-giving-away-bears/
-- **Unmapped [Free]** — itch.io jeux papier (nouveautés) [en], 04/12 09:50
-  A solo journaling game of exploration and cosmic horror.
-  https://skmuid.itch.io/unmapped
-- **KIKIMORY [Free]** — itch.io jeux papier (nouveautés) [en], 04/12 16:23
-  A TTRPG anthology about post-soviet witches.
-  https://studniarpg.itch.io/kikimory
-- **The Starlit Clock of Aubade [10.00€]** — itch.io jeux papier (nouveautés) [en], 04/12 16:10
-  A romantic fantasy adventure for two players with no GM. Each of you holds the other's secrets.
-  https://parth3d.itch.io/starlit-clock-of-aubade
-- **The Little Hoard of Emberwick [6.00€]** — itch.io jeux papier (nouveautés) [en], 04/12 10:37
-  A cozy solo journaling RPG about a small dragon who hoards stories instead of gold.
-  https://parth3d.itch.io/little-hoard-of-emberwick
-- **The Midnight Archive — A Printable Solo Journaling Zine [$2.00]** — itch.io jeux papier (nouveautés) [en], 04/12 14:17
-  A printable solo journaling game. Requires only a pen and one six-sided die.
-  https://rf-designer.itch.io/the-midnight-archive-a-printable-solo-journaling-zine
-- **The Prism Restoration Society — Tarot, Oracle & Escape Game Bundle [$26.66]** — itch.io jeux papier (nouveautés) [en], 04/12 15:00
-  78 Tarot cards, 60 Oracle cards, illustrated journals and a connected three-room printable mystery. A4 + US Letter.
-  https://tarothealing.itch.io/prism-restoration-society
-- **The Bureau of Borrowed Shadows — Tarot, Oracle & Escape Game Bundle [$26.66]** — itch.io jeux papier (nouveautés) [en], 04/12 15:00
-  78 Tarot cards, 60 Oracle cards, illustrated journals and a connected three-room printable mystery. A4 + US Letter.
-  https://tarothealing.itch.io/bureau-borrowed-shadows
-- **The Pearl Bathhouse — Tarot, Oracle & Escape Game Bundle [$26.66]** — itch.io jeux papier (nouveautés) [en], 04/12 15:00
-  78 Tarot cards, 60 Oracle cards, illustrated journals and a connected three-room printable mystery. A4 + US Letter.
-  https://tarothealing.itch.io/pearl-bathhouse
-- **The Midnight Arcade — Tarot, Oracle & Escape Game Bundle [$26.66]** — itch.io jeux papier (nouveautés) [en], 04/12 15:00
-  78 Tarot cards, 60 Oracle cards, illustrated journals and a connected three-room printable mystery. A4 + US Letter.
-  https://tarothealing.itch.io/midnight-arcade
-- **The Desert Water Atlas — Tarot, Oracle & Escape Game Bundle [$26.66]** — itch.io jeux papier (nouveautés) [en], 04/12 14:59
-  78 Tarot cards, 60 Oracle cards, illustrated journals and a connected three-room printable mystery. A4 + US Letter.
-  https://tarothealing.itch.io/desert-water-atlas
-- **Fallout Friday December 4** — Modiphius [en], 04/12 15:00
-  By Georgie Welcome to December’s # FalloutFriday , our monthly roundup of everything that’s coming out this month! I can’t believe we’ve reached the last one of the year, and such a good year it's been. From Fallout: Factions Battle for Boston launching, to Wasteland Wanderer becoming the first solo RPG for Fallout:…
-  https://modiphius.net/blogs/news/fallout-friday-december-4
-- **🎨Ol' Cappy isn't gonna paint himself! Steve and Callum are back! This time they're letting their imaginations…** — Modiphius (Bluesky) [en], 04/12 17:05
-  https://bsky.app/profile/modiphius.bsky.social/post/3n3ubkjtjqh25
-- **‼️Late pledges are now open! buff.ly/TQNwvnb #Discworld #TTRPG #Gamefound** — Modiphius (Bluesky) [en], 04/12 16:00
-  https://bsky.app/profile/modiphius.bsky.social/post/3n3u5xqbzwr2g
-- **Captain Saltspitta has been inspired by the local human pirates and now commands a ramshackle fleet of stolen…** — Cubicle 7 (Bluesky) [en], 04/12 14:11
-  https://bsky.app/profile/cubicle7games.bsky.social/post/3n3txt5ue2g2n
-- **The War of the Spear ravaged the people of the Meridian. The Treaty of Hokaia gave them three centuries of…** — Monte Cook Games (Bluesky) [en], 04/12 17:14
-  https://bsky.app/profile/montecookgames.com/post/3n3uc2ezmhx2f
-- **PLAY CYPHER ON ROLL20 FOR FREE 🎲🎉 We here at MCG are excited to announce the rollout of the Cypher character…** — Monte Cook Games (Bluesky) [en], 04/12 15:07
-  https://bsky.app/profile/montecookgames.com/post/3n3u2yqibld2b
-- **We're at PAX Unplugged all weekend for mini painting, Organized Play, and sneak peeks of 13 Omens! Join us at…** — Paizo (Bluesky) [en], 04/12 15:00
-  https://bsky.app/profile/paizo.com/post/3n3u2kzebl32e
-- **Let the Fear in at #PAXUnplugged. Join Jeremy Crawford, @panictable.com, and special guests in the Crab God…** — Darrington Press (Bluesky) [en], 04/12 15:00
-  https://bsky.app/profile/darringtonpress.bsky.social/post/3n3u2lkk4tt2u
-- **Grab your #Daggerheart goodies at our #PAXUnplugged booth now through Sunday! We have variety of items in…** — Darrington Press (Bluesky) [en], 04/12 13:00
-  https://bsky.app/profile/darringtonpress.bsky.social/post/3n3ttup6cut2j
-- **In case you missed it last night, Vampire: The Masquerade - ETERNAL WHISPERS got a spot during PC Gamer's…** — World of Darkness (Bluesky) [en], 04/12 13:25
-  https://bsky.app/profile/worldofdarkness.bsky.social/post/3n3tvavju3s26
+- **Blackwood Watchtower — A Cut-and-Fold Print & Play Escape Zine [Free]** — itch.io jeux papier (nouveautés) [en], 05/12 10:52
+  Align 6 printable pages to crack the exit code before the dark closes in. Zero dice or apps.
+  https://rf-designer.itch.io/blackwood-watchtower-a-cut-and-fold-print-play-escape-zine
+- **Clockwork Mansion (wip) [Free]** — itch.io jeux papier (nouveautés) [en], 05/12 07:56
+  TTRPG that pretends to be an escape game room for a split party.
+  https://kissuli.itch.io/clockworkmansionttrpg
+- **Pirate Stuff [Free]** — itch.io jeux papier (nouveautés) [en], 04/12 23:21
+  A Solo Sandbox of Seafaring Shenanigans
+  https://dicedweeb.itch.io/pirate-stuff
+- **Fillable RPG Character Sheets – Class Sheet Press [$7.00]** — itch.io jeux papier (nouveautés) [en], 04/12 19:05
+  A printable, fillable three-page RPG folio with class tracks, spell entries and editable SVG masters for publishers.
+  https://jstn-1g.itch.io/class-sheet-press
+- **In the Shadows of Giants [Free]** — itch.io jeux papier (nouveautés) [en], 05/12 03:55
+  A pixelated puzzle dungeon
+  https://slimemind.itch.io/in-the-shadows-of-giants
+- **Gold or Graves [$7.99]** — itch.io jeux papier (nouveautés) [en], 04/12 00:41
+  A solo print-and-play dungeon crawler where every expedition is a choice between risk and reward.
+  https://by-hand.itch.io/gold-or-graves
+- **Four Piers: Solo Print-and-Play Card Game [$2.00]** — itch.io jeux papier (nouveautés) [en], 05/12 00:52
+  Send 40 ships out of the harbor in tidy convoys. One player, about 10 minutes.
+  https://samuelcreek.itch.io/four-piers
+- **A Court of Fated Mates [Free]** — itch.io jeux papier (nouveautés) [en], 04/12 22:42
+  A Romantasy ttrpg
+  https://evermorelore.itch.io/a-court-of-fated-mates
+- **The Pavilion of the Last Summer [Free]** — itch.io jeux papier (nouveautés) [en], 04/12 23:42
+  Swap weights, walk on ceilings, and steal a captive summer in this twelve-room science-fantasy puzzle dungeon for OSE.
+  https://appendix-g.itch.io/the-pavilion-of-the-last-summer
+- **The Thirty-First Landing — system-neutral Japanese urban horror one-shot [$4.00]** — itch.io jeux papier (nouveautés) [en], 04/12 22:47
+  One extra landing above the 30th floor. Don't count the steps.
+  https://yunari01.itch.io/the-thirty-first-landing
+- **Fallout Friday! From the Battle for Boston to the Wasteland Wanderer, come celebrate the end of the year with…** — Modiphius (Bluesky) [en], 04/12 20:01
+  https://bsky.app/profile/modiphius.bsky.social/post/3n3ulfgvxut2e
+- **Cohors Cthulhu: Tactics - Chosen of Mormo 🪱 ICYMI - we have recently shared a build-with-me for this mini so…** — Modiphius (Bluesky) [en], 04/12 18:04
+  https://bsky.app/profile/modiphius.bsky.social/post/3n3ueuxkybb2k
+- **Based on the acclaimed bestselling novels of Rebecca Roanhorse—Black Sun, Fevered Star, and Mirrored…** — Monte Cook Games (Bluesky) [en], 04/12 22:32
+  https://bsky.app/profile/montecookgames.com/post/3n3utt2q72m22
+- **It's Cyber Week on D&D Beyond! Kobold Press titles are on sale including Book of Ebon Tides, Northlands, &…** — Kobold Press (Bluesky) [en], 04/12 18:14
+  https://bsky.app/profile/koboldpress.com/post/3n3uffm4n3k2z
+- **Every new adventurer must start somewhere, and we know exactly where those best places are! In today's blog,…** — Paizo (Bluesky) [en], 04/12 18:30
+  https://bsky.app/profile/paizo.com/post/3n3ugccqf662v
+- **Let the Fear in at #PAXUnplugged. Join Jeremy Crawford, @panictable.com, and special guests in the Crab God…** — Darrington Press (Bluesky) [en], 04/12 18:05
+  https://bsky.app/profile/darringtonpress.bsky.social/post/3n3uewyrgok2o
 
-## Financements participatifs (1)
+## Financements participatifs (2)
 
-- **Today's the day! 🎤 See you this morning at Dragonsteel Nexus. Catch our #DSNX26 panel, "Crowdfunding &…** — BackerKit (Bluesky) [en], 04/12 17:03
-  https://bsky.app/profile/backerkit.com/post/3n3ubgwg4vk2t
+- **What a panel! 🎉 Thank you, Chris O’Neal (@brotherwisegames.bsky.social ), Emily Courtney…** — BackerKit (Bluesky) [en], 05/12 00:39
+  https://bsky.app/profile/backerkit.com/post/3n3v2xdjo6k2t
+- **PAX Unplugged, we're here! 🎲 Come meet the BackerKit team at Knight Moves Cafe Inc, Booth #3900. Join our…** — BackerKit (Bluesky) [en], 04/12 22:06
+  https://bsky.app/profile/backerkit.com/post/3n3usfnpzvk2t
 
-## France : sorties et actualités (1)
+## France : sorties et actualités (7)
 
-- **Le Jeu de rôle - Partie II (Episode 330 - Saison 3) - rts.ch** — Google Actualités FR [fr], 04/12 07:45
-  Le Jeu de rôle - Partie II (Episode 330 - Saison 3) rts.ch
-  https://news.google.com/rss/articles/CBMi3gFBVV95cUxOWkFLMkt3bUltdzRFMmVnUnpsZENFOTNBanZfdVBjR3ZjOFhHWWFlVGJfREVLMEdSd0VkOUlxNjl4UG0tZHBNRzlZWUZjWmhTeUw2YjBHUFkxODNnWXdZcGRuN2thVUxqRlNUNm1oME1qLVhIWDlXV0lsTk8yTElJVEZqMmlTVzVUZVFBbVRaX3QycEdQSzVMSUlXUjI0WmdsaUNnYzVrWkp3azF0bzF3LXNqZXZXUjBacy0zbkJKdkhBYmFtYlpYZ0FudjVHcFU5andLb19VNVRNWE1CbUE?oc=5
+- **Les Autres, le jeu de rôle de Lynkus où le pouvoir a le prix de la différence - Unidivers** — Google Actualités FR [fr], 05/12 10:14
+  Les Autres, le jeu de rôle de Lynkus où le pouvoir a le prix de la différence Unidivers
+  https://unidivers.fr/les-autres-lynkus-jeu-de-role-mutations/
+- **Codenames Critical Role : géniale campagne, mais zéro jeu de rôle - Gus and Co** — Google Actualités sorties JdR [fr], 04/12 06:00
+  Codenames Critical Role : géniale campagne, mais zéro jeu de rôle Gus and Co
+  https://gusandco.net/2026/12/04/codenames-critical-role-critique/
+- **Dungeons & Dragons : Wizards of the Coast rachète Hero Forge pour relier vos héros à D&D Beyond - DL GAMING** — Google Actualités sorties JdR [fr], 03/12 15:55
+  Dungeons & Dragons : Wizards of the Coast rachète Hero Forge pour relier vos héros à D&D Beyond DL GAMING
+  https://dlgaming.fr/dungeons-dragons-wizards-of-the-coast-rachete-hero-forge-pour-relier-vos-heros-a-d-d-beyond-idA6137.html
+- **Dungeons & Dragons: Long Rest Tavern, un jeu de gestion de taverne dans l’univers D&D - big-n.fr** — Google Actualités sorties JdR [fr], 03/12 20:26
+  Dungeons & Dragons: Long Rest Tavern, un jeu de gestion de taverne dans l’univers D&D big-n.fr
+  https://big-n.fr/actualites/75101-dungeons-dragons-long-rest-tavern-gestion-taverne/
+- **Donjons et Chatons sur Okoo : la série animée tirée du jeu de rôle culte débarque sur france.tv - Serie News** — Google Actualités sorties JdR [fr], 29/11 04:26
+  Donjons et Chatons sur Okoo : la série animée tirée du jeu de rôle culte débarque sur france.tv Serie News
+  https://www.serie-news.com/non-classe/76941-donjons-et-chatons-sur-okoo-la-serie-animee-tiree-du-jeu-de-role-culte-debarque-sur-france-tv-29-11-2026/
+- **Un film live pour Critical Role** — Elbakin (fantasy et JdR) [fr], 05/12 06:07
+  Un projet de film en prise de vues réelles vient d'être lancé par la société Critical Role et Fox Creator Studios.Le long-métrage en préparation sera un film d'horreur et se déroulera dans Exandria, l'univers fantastique développé dans…
+  https://www.elbakin.net/news/1888/un-film-live-pour-critical-role
+- **Elantris : un supplément consacré au roman pour le jeu de rôle du Cosmere** — Elbakin (fantasy et JdR) [fr], 03/12 18:36
+  Publié en 2005, Elantris, le premier roman de Brandon Sanderson, va bientôt faire l'objet d'un supplément pour le jeu de rôle du Cosmere. Brotherwise Games vient en effet de l'annoncer, avec une publication prévue pour la fin de l'année…
+  https://www.elbakin.net/news/1886/elantris-un-supplement-consacre-au-roman-pour-le-jeu-de-role-du-cosmere
 
-## Actualités internationales (15)
+## Sorties boutique (Ludum, Philibert) (17)
 
-- **Paizo to crowdfund 20th Anniversary Edition of Rise of the Runelords** — EN World [en], 04/12 17:09
-  The crowdfunding campaign will take place in 2027.
-  https://www.enworld.org/threads/paizo-to-crowdfund-20th-anniversary-edition-of-rise-of-the-runelords.721601/
-- **Cosmere RPG sets 5 releases for 2027, plus announces two new expansions** — EN World [en], 04/12 11:42
-  Four new adventures and a solo handbook will be released in 2027.
-  https://www.enworld.org/threads/cosmere-rpg-sets-5-releases-for-2027-plus-announces-two-new-expansions.721600/
-- **New KNOCK! magazine ...and last reprinting ever!** — Rascal News [en], 04/12 16:26
-  Knock! #6 and all back issues are currently crowdfunding!
-  https://www.rascal.news/new-knock-magazine-and-last-reprinting-ever/
-- **The Widow's Web: A Deadly D&D Tournament Where Eight Enter and Only One Survives** — Rascal News [en], 04/12 16:21
-  Funded with over $100,000 on Kickstarter, this unique trilogy of competitive D&D adventures forces players to cooperate to survive, even though only one can emerge victorious. Available now in PDF for both 5E and 5.5E.
-  https://www.rascal.news/the-widows-web-a-deadly-d-d-tournament-where-eight-enter-and-only-one-survives/
-- **Discover Silberheim: A Fantasy World We Build Together** — Rascal News [en], 04/12 16:20
-  An illustrated worldbook, hand-drawn art and opportunities to help shape what comes next — now on Kickstarter.
-  https://www.rascal.news/discover-silberheim-a-fantasy-world-we-build-together/
-- **Chicago TTRPG Studio JAY Games® Lands First Retail Placement at Dice Dojo** — Rascal News [en], 04/12 16:19
-  Under the desert sun™, A Qán adventure™ is available in print at Chicagoland Games: Dice Dojo while supplies last, with complimentary Digital Edition access.
-  https://www.rascal.news/jay-games-uds-dice-dojo/
-- **Announcing Bard • a podcast player exclusively for actual play and audio drama** — Rascal News [en], 04/12 16:18
-  Browse actual plays by game system, binge a campaign or skip around arcs, discover loads of new shows, and support the tables you love. Oh, and AI content is suppressed.
-  https://www.rascal.news/bard/
-- **The Silent Cathedral: A Free Dungeon for Shadowdark** — Rascal News [en], 04/12 16:18
-  Make a sound and the dead wake. Stay quiet and your torch may go out first.
-  https://www.rascal.news/the-silent-cathedral-a-free-dungeon-for-shadowdark/
-- **ReBoot: The Roleplaying Game** — Rascal News [en], 04/12 16:14
-  Stillfleet Studio and Arkangel Wulf announce ReBoot: The Roleplaying Game. ReBoot challenges players to imagine a version of internet- and video-game culture in which computers can be sources of solidarity, infinite wonder, and hope.
-  https://www.rascal.news/reboot-the-roleplaying-game/
-- **D&D Beyond’s December Drop Features 5.5E’s First Brand New Druid Subclass** — Bell of Lost Souls [en], 04/12 17:03
-  Come feast your eyes upon the December Drop, featuring 5.5E’s first brand new Druid subclass since the PHB, the Circle of Vermin. D&D Beyond’s December Drop is here. And this time it’s a big one. For one, DMs will find four new monsters and a handful of new maps that are ready for you to […] D&D Beyond’s December Drop…
-  https://www.belloflostsouls.net/2026/12/dd-beyonds-december-drop-features-5-5es-first-brand-new-druid-subclass.html
-- **Why So Many New Editions of Tabletop Roleplaying Games? - reactormag.com** — Google News EN [en], 04/12 15:14
-  Why So Many New Editions of Tabletop Roleplaying Games? reactormag.com
-  https://news.google.com/rss/articles/CBMiiAFBVV95cUxNYi04Y1V1ajdOYXNCZmxlWExVSlY5T3BRZmF3MDZfVlBWWUJGM1VueTNvd21qcUczc2xad011VHBPbDVlTTkwVU9KdUN3TFlLR2lNLTdJYS05MDNNRXBrOWlEWWg1Q0stdkJrdGVXZ1dxeGRXTlZBTWtKZ0xXa1ZwOGhZc2pQUzJZ?oc=5
-- **Call of Cthulhu 7E (Il Richiamo di Cthulhu) - Dilemma nel Deserto - Il prezzo della fede - Recensione - Serial Gamer Italia** — Google News IT [it], 04/12 09:00
-  Call of Cthulhu 7E (Il Richiamo di Cthulhu) - Dilemma nel Deserto - Il prezzo della fede - Recensione Serial Gamer Italia
-  https://news.google.com/rss/articles/CBMizAFBVV95cUxPSEtUMTF4bzJKWmh4cWFVT3ltOXB3RHlBS3FkT0lzSGhPOGtGYnRYT3QxTmg5WDZiM1JJSmZaa2s5aEQzU1dYTFN4TlBLUzhEZnc4X2lzX2ZQN2l6NUEtdkRfZTRWVUZkbThxZ0FRMTBlVFQ1TTRDVkh4VDlFUklHTHdUTHR4SGlIQXpaRXZIbzVtYVBjTTFNbi1uQktQc0xSWV9adWdQYXVMcHAyU2lTdDFsbjBRS2VkaHl5dktsNnpQbU1BTTVtR1dSRVY?oc=5
-- **All official DnD races and species explained** — Wargamer [en], 04/12 15:01
-  Dungeons and Dragons races (or DnD species) help define your character and their unique abilities - here's a complete list of each option.
-  https://www.wargamer.com/dnd/races
-- **Critical Role confirms its first live-action movie, set in Exandria** — Wargamer [en], 04/12 14:24
-  The giants of Dungeons and Dragons actual play are working with Fox on an original movie, though we don’t know much about the plot yet.
-  https://www.wargamer.com/dnd/critical-role-movie
-- **D&D FINALLY gives us a new Druid subclass, and it's a rat-flinging maniac** — Wargamer [en], 04/12 12:42
-  I am a little annoyed that Wizards of the Coast locked it behind the D&DBeyond paywall, though.
-  https://www.wargamer.com/dnd/vermin-druid
+- **Jeux de société** — Ludum (actu JdR) [fr], date inconnue
+  https://www.ludum.fr/blog/actu-jeux-de-societe
+- **BD, Mangas & Comics** — Ludum (actu JdR) [fr], date inconnue
+  https://www.ludum.fr/blog/actu-bd-mangas-comics
+- **Nos sélections** — Ludum (actu JdR) [fr], date inconnue
+  https://www.ludum.fr/blog/nos-selections
+- **Jeux de société** — Ludum (actu JdR) [fr], date inconnue
+  https://www.ludum.fr/blog/jeux-de-societe
+- **Jeux de rôle** — Ludum (actu JdR) [fr], date inconnue
+  https://www.ludum.fr/blog/jeux-de-role
+- **Pass Ludovor** — Ludum (nouveaux JdR) [fr], date inconnue
+  https://www.ludum.fr/programme-fidelite/pass-ludovor-10
+- **Voltige - Opération Brasucade** — Ludum (nouveaux JdR) [fr], date inconnue
+  https://www.ludum.fr/histoire-antiquite/voltige-operation-brasucade-16839
+- **Blade Runner - La Rébellion Réplicante** — Ludum (nouveaux JdR) [fr], date inconnue
+  https://www.ludum.fr/science-fiction/blade-runner-la-rebellion-replicante-16841
+- **Esquisse - Cellumine** — Ludum (nouveaux JdR) [fr], date inconnue
+  https://www.ludum.fr/fantasy/esquisse-cellumine-16842
+- **Esquisse - Wolfmoon** — Ludum (nouveaux JdR) [fr], date inconnue
+  https://www.ludum.fr/post-apocalyptique-dystopie/esquisse-wolfmoon-16843
+- **Esquisse - Masques** — Ludum (nouveaux JdR) [fr], date inconnue
+  https://www.ludum.fr/humour-inclassable/esquisse-masques-16844
+- **Vileborn - Apocrypha - PDF** — Philibert (jeux de rôle) [fr], date inconnue
+  https://www.philibertnet.com/fr/don-t-panic-game/187520-vileborn-apocrypha-pdf-9782376976721.html
+- **Vileborn - Livre de base - PDF** — Philibert (jeux de rôle) [fr], date inconnue
+  https://www.philibertnet.com/fr/don-t-panic-game/187519-vileborn-livre-de-base-pdf-9782376976127.html
+- **Fabula Ultima - Le Pack du Meneur du Jeu - Remastered - PDF** — Philibert (jeux de rôle) [fr], date inconnue
+  https://www.philibertnet.com/fr/don-t-panic-game/187518-fabula-ultima-le-pack-du-meneur-du-jeu-remastered-pdf.html
+- **Cosmère - Écran de Roshar - PDF** — Philibert (jeux de rôle) [fr], date inconnue
+  https://www.philibertnet.com/fr/don-t-panic-game/187514-cosmere-ecran-de-roshar-pdf-9782376976479.html
+- **Eclipse Phase Second Edition - Overrun** — Philibert (jeux de rôle) [fr], date inconnue
+  https://www.philibertnet.com/fr/jeux-de-role-en-anglais/187468-eclipse-phase-second-edition-overrun-9781631270048.html
+- **Eclipse Phase Second Edition - Xenovore** — Philibert (jeux de rôle) [fr], date inconnue
+  https://www.philibertnet.com/fr/tout-le-catalogue/187467-eclipse-phase-second-edition-xenovore-9781631270055.html
+
+## Actualités internationales (8)
+
+- **News Digest for December 4, 2026** — EN World [en], 05/12 03:04
+  Wizards buys Hero Forge, Pathfinder Rise of the Runelords 20th anniversary crowdfunding, Critical Role live-action movie announced, and more!
+  https://www.enworld.org/threads/news-digest-for-december-4-2026.721612/
+- **Routinely Itemised: RPG #390** — Geek Native [en], 04/12 23:29
+  This week's Routinely Itemised covers the WotC Hero Forge buyout, Dragonmeet Awards 2026, Dark Sun 2027 plans, and Havren Press in the RPG Spotlight.
+  https://www.geeknative.com/248363/routinely-itemised-rpg-390/
+- **Rise of the Runelords 20th Anniversary Edition: What the pre-launch page adds for Pathfinder 2E players** — Geek Native [en], 04/12 21:14
+  Review what Paizo's Rise of the Runelords 20th Anniversary Edition pre-launch page reveals for Pathfinder 2E, from sign-up terms to unconfirmed details.
+  https://www.geeknative.com/248110/rise-of-the-runelords-20th-anniversary-edition-what-the-pre-launch-page-adds-for-pathfinder-2e-players/
+- **Handiwork Games delays The Tyrant Philosophers RPG Kickstarter, extends festive playtest** — Geek Native [en], 04/12 20:59
+  Handiwork Games has postponed The Tyrant Philosophers RPG Kickstarter due to family health issues, extending the open playtest across the festive season.
+  https://www.geeknative.com/247828/handiwork-games-delays-the-tyrant-philosophers-rpg-kickstarter-extends-festive-playtest/
+- **Two of D&D’s Missing Species Return in a New Forgotten Realms Book** — Polygon [en], 05/12 01:00
+  Guide to the Dalelands is a new Forgotten Realms supplement from Ed Greenwood, and it includes rules for half-elves and half-orcs.
+  https://www.polygon.com/dnd-dungeons-dragons-forgotten-realms-guide-to-the-dalelands-half-elf-orc/
+- **Cosa c'è di Nuovo su Kickstarter: Ultima Notte Stellata** — Dragons' Lair (IT) [it], 05/12 05:23
+  In prossima uscita a Febbraio 2027, seguite qui il KS. Ultima Notte Stellata è un’avventura one- shot per D&D 5e dipinta a mano e ispirata ai JRPG, che verrà pubblicata dallo studio indipendente italiano Isshobi. Ambientata durante il…
+  https://www.dragonslair.it/index.html/news/cosa-c%C3%A8-di-nuovo-su-kickstarter-ultima-notte-stellata-r3289/
+- **Cosmere RPG sets 5 releases for 2027, plus announces two new expansions #ttrpg #dnd https://twp.ai/IlyRmc** — EN World (Bluesky) [en], 04/12 18:56
+  https://bsky.app/profile/enworldrpg.bsky.social/post/3n3uhrcfti22n
+- **D&D Beyond Drops adds new urban druid subclass, plus three new spells and new monsters #ttrpg #dnd…** — EN World (Bluesky) [en], 04/12 17:31
+  https://bsky.app/profile/enworldrpg.bsky.social/post/3n3uczlr4bp2s
 
 ## Réseaux sociaux (Bluesky, Mastodon) (14)
 
-- **And we're off and running for PAX Unplugged in Philadelphia! Come see Jeremiah, Andy and Rick at our booth…** — Chaosium (Bluesky) [en], 04/12 15:39
-  https://bsky.app/profile/chaosium.bsky.social/post/3n3u4r3jq2k25
-- **We're excited to be launching our Tapestry: Age of Conquest TTRPG in London 🇬🇧 later today. Here, we talk…** — Chaosium (Bluesky) [en], 04/12 13:37
-  https://bsky.app/profile/chaosium.bsky.social/post/3n3tvwxfaxs25
-- **Soleil Profond, prototype # jdr # osr** — dice.camp #jdr [fr], 04/12 17:01
-  https://toot.portes-imaginaire.org/@LocusSolus/117729110548266051
-- **4. Mythic Bastionland Très hypé par le jeu, (#QuinnsQuest), on a lancé une campagne… eeeet on s’est arrêtés…** — dice.camp #jdr [fr], 04/12 14:48
-  https://toots.niark.nexus/@adrian/117728589713598344
-- **3. Invisible Sun Pas le dernier jeu de magiciens dont je parlerais cette année uhuh 2e saison de notre…** — dice.camp #jdr [fr], 04/12 14:40
-  https://toots.niark.nexus/@adrian/117728557663766410
-- **Tonight in # Starfinder2e : I see, they replaced the coolant with warmant # TTRPG** — dice.camp #ttrpg [en], 04/12 17:26
-  https://dice.camp/@dArtagnan/117729208906119377
-- **Tonight in # Starfinder2e : Kofia and her cup of Coffia # TTRPG** — dice.camp #ttrpg [en], 04/12 17:22
-  https://dice.camp/@dArtagnan/117729194492040561
-- **Tonight in # Starfinder2e : Player to the Vlaka: "Here's a cup of probably poisoned coffee. Take a sinff" #…** — dice.camp #ttrpg [en], 04/12 17:21
-  https://dice.camp/@dArtagnan/117729190105120654
-- **Tonight in # Starfinder2e : Witchwarper: "Is there a Pharasmin inquisitor nearby?" Mechanic: "No, why"…** — dice.camp #ttrpg [en], 04/12 17:00
-  https://dice.camp/@dArtagnan/117729108081210522
-- **Enjoy a little catharsis. Get a little satisfaction. DICK PUNCH EVERY SUIT https://www.…** — dice.camp #ttrpg [en], 04/12 16:57
-  https://dice.camp/@thoughtpunks/117729094747557203
-- **If you're at PAX Unplugged stop by booth 4335 and say hi! # ttrpg # paxunplugged** — dice.camp #ttrpg [en], 04/12 16:56
-  https://dice.camp/@meldar16/117729091540036492
-- **# AdventOfAdventure 4/24 # soloRPG # Advent2026 # pnpde # ttrpg Die Stimmung in Santas Village war die…** — dice.camp #ttrpg [en], 04/12 16:55
-  https://rollenspiel.social/@Pandaline/117729088573051329
-- **Last week, my patrons lived in a world where giving the barbarian resistance to all damage types except…** — dice.camp #ttrpg [en], 04/12 16:38
-  https://dice.camp/@dArtagnan/117729020464850285
-- **Twilight Sword est arrivé ! #2LittleMice #zelda #ttrpg** — Rôliste TV (Bluesky) [fr], 04/12 13:26
-  https://bsky.app/profile/rolistetv.bsky.social/post/3n3tvdde6jk2q
+- **The Bayeux Tapestry is currently on loan to The @britishmuseum.bsky.social, the first time in more than 900…** — Chaosium (Bluesky) [en], 05/12 06:34
+  https://bsky.app/profile/chaosium.bsky.social/post/3n3vosch7dc23
+- **We have a dedicated #TTRPG Room (109A) at PAX Unplugged - come and play, we're here all weekend!…** — Chaosium (Bluesky) [en], 05/12 06:07
+  https://bsky.app/profile/chaosium.bsky.social/post/3n3vnakzcgc23
+- **"Who says theology can’t be a blood sport?" says Gaerth Branwyn of @boingboing.net about our board game Credo…** — Chaosium (Bluesky) [en], 05/12 05:50
+  https://bsky.app/profile/chaosium.bsky.social/post/3n3vmdj4xcc23
+- **Estoy pensando retomar la publicación en mi blog FrankenRol con artículos nuevos, y ya de paso hacerle un…** — dice.camp #jdr [fr], 05/12 10:12
+  https://mastorol.es/@frankenrol/117733168115373691
+- **L'Automne des Géants (version cartes) https:// cyrilcyrilcyril.itch.io/automn e-des-geants # JdR** — dice.camp #jdr [fr], 05/12 06:00
+  https://ludosphere.fr/@Willie/117732174636089984
+- **L'actual play de mon # jdr Chroniques Insoumises est sortie !!! https:// youtu.be/O_xY6mUg5z8?si=Rv1fQq…** — dice.camp #jdr [fr], 04/12 20:49
+  https://todon.eu/@thomas_babord/117730007708368638
+- **Grosse discussion hier, sur les récompenses en # jdr , avec GoGots et Globo, pour 3TROLLS, à revoir sans…** — dice.camp #jdr [fr], 04/12 17:28
+  https://ludosphere.fr/@Romaric_Briand/117729217287586875
+- **We play a one-Sunday-a-month game that reflects this. The cosmology is simplified, species choice restricted,…** — dice.camp #ttrpg [en], 05/12 11:06
+  https://social.gozzys.com/@john/117733377223807374
+- **I realised something recently; the stories that I want to tell in RPG's are no longer the ones that D&D 5E is…** — dice.camp #ttrpg [en], 05/12 11:02
+  https://social.gozzys.com/@john/117733360976527244
+- **Saturday, so show off. Games, maps, zines, actual plays, whatever you've been making. Link it below and boost…** — dice.camp #ttrpg [en], 05/12 10:11
+  https://dice.camp/@Fateweaver/117733163743197180
+- **Greetings folks, happy # SelfPromoSaturday Share your # ttrpg content today whether it's # dnd # pathfinder…** — dice.camp #ttrpg [en], 05/12 09:56
+  https://dice.camp/@IcarusGames/117733102798350503
+- **Troisième personnage dessiner pour mes joueurs, un demi-ogre geant qui detruit tous les boss... a condition…** — dice.camp #ttrpg [en], 05/12 09:17
+  https://ludosphere.fr/@elwyn_rain/117732951858208673
+- **# ttrpgAdvent A # TTRPGQuestion every day leading up to the festive season: Dec. 5: Are there any GM…** — dice.camp #ttrpg [en], 05/12 07:51
+  https://rollenspiel.social/@HeyeBodo/117732610781340128
+- **Land of Eem, in jdr attachant et aux mécaniques dans l'air du temps. Un croisement Tolkien, Mad Max et les…** — Rôliste TV (Bluesky) [fr], 05/12 08:12
+  https://bsky.app/profile/rolistetv.bsky.social/post/3n3vub6x4sk2w
 
-## Communauté (Reddit) (10)
+## Communauté (Reddit) (1)
 
-- **Discussions JDR • Re: De la motorisation de Pax Elfica** — Casus NO (forum) [fr], 04/12 17:21
-  Into the ODD, avec l'absence de jets d'attaque (uniquement des jets de sauvegarde, parfois), peu de PV, et les blessures qui tapent dans les caractéristiques, est un jeu qui rend les combats très dangereux pour les PJs, donc les pousse à la prudence, à préparer leurs affrontements (embuscade, supériorité numérique).…
-  https://www.casusno.fr/viewtopic.php?p=2341058#p2341058
-- **Jeux pas droles • Re: MtG II : Rustiques Studies** — Casus NO (forum) [fr], 04/12 17:19
-  Petite discussion avec mon pote gérant de boutique et étude de la commu locale : Depuis quelques temps, il y a de moins en moins de joueurs qui viennent en boutique ou qui répondent aux messages sur le WhatsApp. Depuis 15 jours, plus personne ne vient jouer en semaine, et mon événement prévu demain (Vanguard), qui…
-  https://www.casusno.fr/viewtopic.php?p=2341057#p2341057
-- **Discussions JDR • Re: Ph'nglui mglw'nqfh Cthulhu R'lyeh wgah'nagl fhtagn : tout, tout, tout vous saurez tout sur les cthulhueries !** — Casus NO (forum) [fr], 04/12 17:11
-  J'ai attaqué la lecture de la campagne Cthulhu Pulp "Le serpent à deux têtes" et d'entrée de jeu je me retrouve face à une incohérence flagrante (de ce que j'en comprends) : Spoiler: Les PJs viennent en mission humanitaire dans une jungle. Leur convoi (à pied) est attaqué par une escouade de militaires. Une fois le…
-  https://www.casusno.fr/viewtopic.php?p=2341056#p2341056
-- **Médiathèque • Re: Cinema films de nöel ou pas** — Casus NO (forum) [fr], 04/12 17:07
-  J'aime énormément "Metropolis", mais j'ai tendance à lui considérer "M le maudit" supérieur, notamment pour le fond que je trouve plus réaliste, plus glaçant et moins utopiste. Alors, M est aussi dans mon top 5 et est un autre probable top 1 (en fait, je sais pas encore exactement ce qu'il y a dans mon top 5 mais ils…
-  https://www.casusno.fr/viewtopic.php?p=2341055#p2341055
-- **Discussions JDR • Re: D&D 21 : Ogres & Otyughs** — Casus NO (forum) [fr], 04/12 17:06
-  Le DMG de 2024 a un autre micro avantage : il réécrit les objets magiques et certaines nouvelles versions sont clairement mieux écrites que les anciennes (le Deck of Many Things typiquement a été revu et la nouvelle version est beaucoup plus simple à utiliser pour le meneur je trouve) Statistiques: Publié par…
-  https://www.casusno.fr/viewtopic.php?p=2341054#p2341054
-- **Discussions JDR • Re: Ph'nglui mglw'nqfh Cthulhu R'lyeh wgah'nagl fhtagn : tout, tout, tout vous saurez tout sur les cthulhueries !** — Casus NO (forum) [fr], 04/12 17:00
-  Ou juste qu on garde de bons souvenirs de trucs avec lesquels on a commencé. On devient plus difficile avec l expérience Alors Maxime et Christian sont pas spécialement des noobs, hein : Statistiques: Publié par Vociférator — ven. déc. 04, 2026 6:00 pm
-  https://www.casusno.fr/viewtopic.php?p=2341053#p2341053
-- **Discussions JDR • Re: Ph'nglui mglw'nqfh Cthulhu R'lyeh wgah'nagl fhtagn : tout, tout, tout vous saurez tout sur les cthulhueries !** — Casus NO (forum) [fr], 04/12 16:59
-  Ouais j'avais entendu M Chattam raconter ça. Christian Lehman a peut-être retravailler la campagne (ou M Chattam travaille son image d'écrivain sympa, c'est toujours mieux pour son image et donc pour les ventes). Je pense vu la qualité de leurs interventions que c'était vraiment sincère, mais il y avait une osmose…
-  https://www.casusno.fr/viewtopic.php?p=2341052#p2341052
-- **Création et Technique • Re: [-isme] Comment (et pas pourquoi) rendre les univers, les jeux, les scénarios plus inclusifs** — Casus NO (forum) [fr], 04/12 16:58
-  aarf, désolé, mais ca a été un leger choc pour moi de revoir Bloodlust en 2026. J'ai regardé la moitié (par faute de temps, mais je finirais) de cet épisode 2. C'est intéressant , et je pense que.. mais non, je vais encore parler du pourquoi, désolé. En vrai, j'ai rien a dire. Ma seule recherche pratique d'inclusivité…
-  https://www.casusno.fr/viewtopic.php?p=2341051#p2341051
-- **Discussions JDR • Re: De la motorisation de Pax Elfica** — Casus NO (forum) [fr], 04/12 16:54
-  est ce que je suis à coté de la plaque si je dis against the dark master ? trop lourd ? Statistiques: Publié par polki — ven. déc. 04, 2026 5:54 pm
-  https://www.casusno.fr/viewtopic.php?p=2341050#p2341050
-- **Discussions JDR • Re: Ph'nglui mglw'nqfh Cthulhu R'lyeh wgah'nagl fhtagn : tout, tout, tout vous saurez tout sur les cthulhueries !** — Casus NO (forum) [fr], 04/12 16:48
-  Ou juste qu on garde de bons souvenirs de trucs avec lesquels on a commencé. On devient plus difficile avec l expérience Statistiques: Publié par sk8bcn — ven. déc. 04, 2026 5:48 pm
-  https://www.casusno.fr/viewtopic.php?p=2341049#p2341049
+- **Myranor beim Uhrwerk-Verlag** — Orkenspalter (DE, forum) [de], 04/12 20:05
+  Ich mache hier mal einen neuen Faden auf, für die Myranor-Sachen, die nicht das Crowdfunding betreffen. Review zur Myranor-Starterbox (RollenspielWelten) https://www.youtube.com/watch?v=PJNm1X0tF3o Durchgeblättert-Video zum…
+  https://www.orkenspalter.de/index.php?thread/45282-myranor-beim-uhrwerk-verlag/
