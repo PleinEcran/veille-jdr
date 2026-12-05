@@ -21,6 +21,15 @@ sites:
   - {nom: La Loutre Rôliste, url: "https://laloutreroliste.fr", langue: fr}
   - {nom: Scifi-Universe jeux, url: "https://www.scifi-universe.com/jeux/actualites", langue: fr}
   - {nom: Ludum, url: "https://www.ludum.fr/blog/actu-jeux-de-role", langue: fr}
+  # --- France : ajouts du 05/12 ---
+  - {nom: COPEPS (financement JdR), url: "https://copeps.fr/actualites/", langue: fr}
+  - {nom: Elbakin (fantasy et JdR), url: "https://www.elbakin.net", langue: fr}
+  - {nom: ActuaLitté, url: "https://actualitte.com", langue: fr}
+  - {nom: Sans-Détour, url: "https://www.sans-detour.com", langue: fr}
+  - {nom: Open Sesame Games, url: "https://www.opensesamegames.com", langue: fr}
+  - {nom: Studio Deadcrows, url: "https://studiodeadcrows.com", langue: fr}
+  - {nom: Mnémos, url: "https://www.mnemos.com", langue: fr}
+  - {nom: Zatu FR (blog JdR), url: "https://zatu.com/fr/blogs/news", langue: fr}
   # --- Anglais : actualités ---
   - {nom: Tabletop Gaming News, url: "https://www.tabletopgamingnews.com", langue: en}
   - {nom: Polygon tabletop, url: "https://www.polygon.com/tabletop-games", langue: en}
@@ -87,3 +96,12 @@ bluesky:
   - Le Grog JdR
   - jeu de rôle
   - rôliste
+  - Studio Deadcrows
+  - Open Sesame Games
+  - Les XII Singes
+  - Sans-Détour
+  - Mnémos
+  - Ludovox
+  - Gus & Co
+  - Philibert
+  - Elbakin

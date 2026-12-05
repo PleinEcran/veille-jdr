@@ -34,11 +34,13 @@
   url: https://gusandco.net/feed/
   langue: fr
   rubrique: sorties-fr
+  fenetre_h: 72
   filtre: true
 - nom: Ludovox
   url: https://ludovox.fr/feed/
   langue: fr
   rubrique: sorties-fr
+  fenetre_h: 72
   filtre: true
 
 # --- Autres langues ---
@@ -160,9 +162,10 @@
   rubrique: international
   filtre: strict
 - nom: Google Actualités financements FR
-  url: https://news.google.com/rss/search?q=(%22jeu+de+r%C3%B4le%22+OR+JDR)+(Ulule+OR+Kickstarter+OR+Gamefound+OR+BackerKit)+when:2d&hl=fr&gl=FR&ceid=FR:fr
+  url: https://news.google.com/rss/search?q=("jeu%20de%20r%C3%B4le"%20OR%20JDR)%20(Ulule%20OR%20Kickstarter%20OR%20Gamefound%20OR%20BackerKit%20OR%20"financement%20participatif")%20when:7d&hl=fr&gl=FR&ceid=FR:fr
   langue: fr
   rubrique: financements
+  fenetre_h: 168
   filtre: strict
 - nom: Google News crowdfunding EN
   url: https://news.google.com/rss/search?q=(TTRPG+OR+%22tabletop+RPG%22+OR+%22roleplaying+game%22)+(Kickstarter+OR+Gamefound+OR+BackerKit)+when:1d&hl=en-US&gl=US&ceid=US:en
@@ -179,6 +182,7 @@
   url: https://www.tentacules.net/toc/toc.rss.xml
   langue: fr
   rubrique: sorties-fr
+  fenetre_h: 96
 - nom: Casus NO (forum)
   url: https://www.casusno.fr/app.php/feed
   langue: fr
@@ -189,18 +193,22 @@
   url: https://500nuancesdegeek.fr/feed/
   langue: fr
   rubrique: editeurs
+  fenetre_h: 120
 - nom: Éditions John Doe
   url: https://johndoe-rpg.com/feed/
   langue: fr
   rubrique: editeurs
+  fenetre_h: 240
 - nom: Lapin Marteau
   url: https://www.lapinmarteau.com/feed/
   langue: fr
   rubrique: editeurs
+  fenetre_h: 240
 - nom: PTGPTB
   url: https://ptgptb.fr/rss.xml
   langue: fr
   rubrique: sorties-fr
+  fenetre_h: 240
 
 # --- Anglais : actualités ---
 - nom: Tabletop Gaming News
@@ -375,31 +383,37 @@
   url: https://bsky.app/profile/arkhaneasylum.bsky.social/rss
   langue: fr
   rubrique: editeurs
+  fenetre_h: 72
   max: 5
 - nom: "Éditions John Doe (Bluesky)"
   url: https://bsky.app/profile/johndoejdr.bsky.social/rss
   langue: fr
   rubrique: editeurs
+  fenetre_h: 72
   max: 5
 - nom: "Casus Belli (Bluesky)"
   url: https://bsky.app/profile/casusbelli.bsky.social/rss
   langue: fr
   rubrique: sorties-fr
+  fenetre_h: 72
   max: 5
 - nom: "La Loutre Rôliste (Bluesky)"
   url: https://bsky.app/profile/laloutreroliste.bsky.social/rss
   langue: fr
   rubrique: editeurs
+  fenetre_h: 72
   max: 5
 - nom: "FFJdR (Bluesky)"
   url: https://bsky.app/profile/ffjdr.bsky.social/rss
   langue: fr
   rubrique: sorties-fr
+  fenetre_h: 72
   max: 5
 - nom: "Rôliste TV (Bluesky)"
   url: https://bsky.app/profile/rolistetv.bsky.social/rss
   langue: fr
   rubrique: reseaux
+  fenetre_h: 72
   max: 5
 
 # ======================================================================
@@ -428,4 +442,59 @@
   motif_lien: "philibertnet\\.com/fr/[a-z0-9-]+/\\d+-[^/]+\\.html$"
   langue: fr
   rubrique: sorties-boutique
+  max: 6
+
+# ======================================================================
+# Plus de français (05/12) : financements, sorties, éditeurs
+# ======================================================================
+- nom: Gus & Co (rubrique jeux de rôle)
+  url: https://gusandco.net/category/jeux-de-role/feed/
+  langue: fr
+  rubrique: sorties-fr
+  fenetre_h: 96
+  max: 8
+- nom: Gus & Co (crowdfunding)
+  url: https://gusandco.net/tag/crowdfunding/feed/
+  langue: fr
+  rubrique: financements
+  filtre: true
+  fenetre_h: 96
+  max: 6
+- nom: Gus & Co (financement participatif)
+  url: https://gusandco.net/tag/financement-participatif/feed/
+  langue: fr
+  rubrique: financements
+  filtre: true
+  fenetre_h: 96
+  max: 6
+- nom: "itch.io #jdr"
+  url: https://itch.io/games/newest/tag-jdr.xml
+  langue: fr
+  rubrique: editeurs
+  max: 6
+- nom: "itch.io #jeu-de-role"
+  url: https://itch.io/games/newest/tag-jeu-de-role.xml
+  langue: fr
+  rubrique: editeurs
+  max: 6
+- nom: Google Actualités Ulule
+  url: https://news.google.com/rss/search?q=Ulule+(%22jeu+de+r%C3%B4le%22+OR+JDR+OR+r%C3%B4liste)+when:14d&hl=fr&gl=FR&ceid=FR:fr
+  langue: fr
+  rubrique: financements
+  filtre: strict
+  fenetre_h: 336
+  max: 6
+- nom: Google Actualités sorties JdR
+  url: https://news.google.com/rss/search?q=(%22jeu+de+r%C3%B4le%22+OR+JDR)+(sortie+OR+parution+OR+pr%C3%A9commande+OR+%22vient+de+sortir%22+OR+annonce)+-%22jeu+vid%C3%A9o%22+when:7d&hl=fr&gl=FR&ceid=FR:fr
+  langue: fr
+  rubrique: sorties-fr
+  filtre: strict
+  fenetre_h: 168
+  max: 8
+- nom: Google Actualités éditeurs JdR
+  url: https://news.google.com/rss/search?q=(%22jeu+de+r%C3%B4le%22+OR+JDR)+(%C3%A9diteur+OR+%C3%A9ditions+OR+%22Black+Book%22+OR+Arkhane+OR+%22Open+Sesame%22+OR+%22Les+XII+Singes%22+OR+%22Lapin+Marteau%22+OR+%22John+Doe%22)+when:7d&hl=fr&gl=FR&ceid=FR:fr
+  langue: fr
+  rubrique: editeurs
+  filtre: strict
+  fenetre_h: 168
   max: 6

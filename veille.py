@@ -167,6 +167,25 @@ def lire_source(source):
         return source, None, f"erreur : {type(e).__name__}"
 
 
+def resoudre_liens_google(articles):
+    """Remplace les liens news.google.com par l'adresse réelle de l'article (un seul appel groupé).
+    En cas d'échec, les liens restent tels quels : rien ne casse."""
+    cibles = [a for a in articles if "news.google.com/" in a["lien"]]
+    if not cibles:
+        return
+    try:
+        from googlenewsdecoder import gnewsdecoder
+        resultats = gnewsdecoder([a["lien"] for a in cibles], interval=1, timeout=10)
+        bons = 0
+        for a, r in zip(cibles, resultats):
+            if r.get("success") and r.get("decoded_url"):
+                a["lien"] = r["decoded_url"]
+                bons += 1
+        print(f"Liens Google Actualités résolus : {bons}/{len(cibles)}")
+    except Exception as e:  # réseau, changement côté Google…
+        print(f"Liens Google Actualités non résolus ({type(e).__name__})")
+
+
 def charger_liste_ia():
     fichier = RACINE / "ia-averee.txt"
     if not fichier.exists():
@@ -204,7 +223,8 @@ def main(entrees_test=None):
                 n["vus"] += 1
                 continue
             quand = date_article(e)
-            if (quand is None and premier_passage) or (quand and maintenant - quand > FENETRE):
+            fenetre = timedelta(hours=source.get("fenetre_h", 36))
+            if (quand is None and premier_passage) or (quand and maintenant - quand > fenetre):
                 n["vieux"] += 1
                 continue
             resume = nettoyer(e.get("summary") or e.get("description") or "")
@@ -238,6 +258,7 @@ def main(entrees_test=None):
         ecartes = ", ".join(f"{k} {v}" for k, v in n.items() if v)
         etat.append((source["nom"], statut, gardes, ecartes))
 
+    resoudre_liens_google(articles)
     ecrire(maintenant, articles, etat)
     fichier_vus.parent.mkdir(exist_ok=True)
     fichier_vus.write_text(json.dumps(vus, indent=0, ensure_ascii=False), encoding="utf-8")
