@@ -498,3 +498,47 @@
   filtre: strict
   fenetre_h: 168
   max: 6
+
+# --- Trouvés par la découverte du 05/12 ---
+- nom: Elbakin (fantasy et JdR)
+  url: https://www.elbakin.net/rss
+  langue: fr
+  rubrique: sorties-fr
+  filtre: true
+  fenetre_h: 72
+  max: 5
+- nom: ActuaLitté
+  url: https://actualitte.com/rss-main.rss
+  langue: fr
+  rubrique: sorties-fr
+  filtre: strict
+  fenetre_h: 72
+  max: 5
+- nom: Sans-Détour
+  url: https://sans-detour.com/feed/
+  langue: fr
+  rubrique: editeurs
+  filtre: true
+  fenetre_h: 240
+  max: 5
+- nom: Mnémos
+  url: https://mnemos.com/feed/
+  langue: fr
+  rubrique: editeurs
+  filtre: true
+  fenetre_h: 168
+  max: 5
+- nom: "Open Sesame Games (Bluesky)"
+  url: https://bsky.app/profile/o-pensesamegames.bsky.social/rss
+  langue: fr
+  rubrique: editeurs
+  filtre: true
+  fenetre_h: 96
+  max: 4
+- nom: "Philibert (Bluesky)"
+  url: https://bsky.app/profile/philibertjeux.bsky.social/rss
+  langue: fr
+  rubrique: sorties-boutique
+  filtre: true
+  fenetre_h: 96
+  max: 4
