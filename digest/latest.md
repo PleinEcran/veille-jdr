@@ -1,88 +1,180 @@
 # Veille JdR brute du 2026-12-08
 
-31 nouveaux éléments. Résumés dans la langue d'origine : à traduire. ⚠IA = le texte mentionne l'IA (à vérifier : peut être une annonce « sans IA »).
+65 nouveaux éléments. Résumés dans la langue d'origine : à traduire. ⚠IA = le texte mentionne l'IA (à vérifier : peut être une annonce « sans IA »).
+
+## Annonces des éditeurs (21)
+
+- **DC DROP: BE I.G. - PART 3** — Arc Dream / Delta Green [en], 08/12 16:35
+  With the primary suspect unconscious, T-Cell splits up to observe fellow B.I.G. (Beings In Gradient) in the wilds of Las Vegas.
+  https://www.delta-green.com/dc-drop-be-i-g-part-3/
+- **Eight Stocked Dungeons [Free]** — itch.io jeux papier (nouveautés) [en], 08/12 20:28
+  Free system-neutral dungeon pack: 8 dungeon maps, 80 rooms already keyed, no repeats, blank grid.
+  https://tinkerloom.itch.io/eight-stocked-dungeons
+- **BLACK ARTS PRESS — Modern 5e Core Rulebook & 54-Card Tactical Deck [$11.99]** — itch.io jeux papier (nouveautés) [en], 08/12 19:37
+  BLACK ARTS PRESS 24p Modern 5e rulebook, 303-field fillable sheets, 54 poker tactical cards & 19,200-op solo engine.
+  https://blackartsnick.itch.io/black-arts-press-modern-5e-core-rulebook-54-card-tactical-deck
+- **Starfolk RPG [Free]** — itch.io jeux papier (nouveautés) [en], 08/12 18:51
+  Place where I store accessories and quick start rules for Starfolk RPG
+  https://wer2chosen.itch.io/starfolk-rpg
+- **The Lighthouse That Burns Backwards | Adventure Starter #01 [Free]** — itch.io jeux papier (nouveautés) [en], 08/12 17:39
+  A mysterious lighthouse, a ship in danger and an ancient creature. The beginning of your next adventure.
+  https://loresw21.itch.io/the-lighthouse-that-burns-backwards-adventure-starter-01
+- **The Stepmother [$4.99]** — itch.io jeux papier (nouveautés) [en], 08/12 16:36
+  A solo journaling game for the villain the story needed. Seven fittings, one mirror, three endings.
+  https://wrong-route-games.itch.io/the-stepmother
+- **Pyramid of the Death Shaper [$4.99]** — itch.io jeux papier (nouveautés) [en], 08/12 16:44
+  A level 1-3 OSR adventure site, made for use with Shadowdark!
+  https://goofandgrump.itch.io/pyramid-of-the-death-shaper
+- **The Lantern Oracle: Saltwind Edition [20% Off] [$1.59]** — itch.io jeux papier (nouveautés) [en], 08/12 16:45
+  A system-neutral pirate & seafaring solo oracle and GM toolkit: 450 original random-table entries for any nautical RPG.
+  https://marigoldgrid.itch.io/lantern-oracle-saltwind
+- **Keyper [Free]** — itch.io jeux papier (nouveautés) [en], 08/12 16:17
+  Solo Rpg about Keys and Memories
+  https://arabella93.itch.io/keyper
+- **A Day at the Winter Market [$10.10]** — itch.io jeux papier (nouveautés) [en], 07/12 15:02
+  A cozy solo imagination game about an animal running a booth at a winter market (journaling game).
+  https://plotbunnygames.itch.io/a-day-at-the-winter-market
+- **Ein Tag auf dem Wintermarkt [$10.10]** — itch.io jeux papier (nouveautés) [en], 07/12 14:38
+  Ein cozy Solo-Gedanken-Spiel über ein Tierwesen, das einen Stand auf einem Wintermarkt betreibt (Journaling Game)..
+  https://plotbunnygames.itch.io/ein-tag-auf-dem-wintermarkt
+- **Designing on the Broadside of Life** — Kobold Press [en], 08/12 18:01
+  A Design Diary for Campaign Builder: Pirates & Plunder by Brian Suskind So, when Dot asked me to write a design diary about Campaign Builder: Pirates & Plunder, I said, “Of course!” But now, as I sit down to think about what I was thinking…
+  https://koboldpress.com/designing-on-the-broadside-of-life/
+- **Vorbestellung: Monster-Alphabet und Kleinerer Schlüssel jetzt auch einzeln** — System Matters (DE) [de], 08/12 15:48
+  Das Monster-Alphabet und Der Kleinere Schlüssel der Himmlischen Heerscharen könnt ihr jetzt auch einzeln vorbestellen, zum Subskriptionspreis bis 13. Dezember. Der Beitrag Vorbestellung: Monster-Alphabet und Kleinerer Schlüssel jetzt auch…
+  https://www.system-matters.de/356967/vorbestellung-monster-alphabet-und-kleinerer-schluessel-jetzt-auch-einzeln/
+- **Schlechte Filme – Gute Abenteuer: Endzeit & Postapokalypse** — System Matters (DE) [de], 08/12 10:15
+  In der Con-Vortragsreihe Schlechte Filme – Gute Abenteuer stellen Daniel und ich Filme vor. die sich gut als Inspiration fürs Rollenspiel verwenden lassen. Dabei widmen wir […] Der Beitrag Schlechte Filme – Gute Abenteuer: Endzeit &…
+  https://www.system-matters.de/356988/schlechte-filme-gute-abenteuer-endzeit-postapokalypse/
+- **A wonderful Hardwar unboxing and review by Carl Walmsley! If you’re wanting an overview of the rules, to see…** — Modiphius (Bluesky) [en], 08/12 20:01
+  https://bsky.app/profile/modiphius.bsky.social/post/3n46nc3xiny2q
+- **Before and after! Coming soon - Build-with-me: Avatar of Yog-Sothoth 💚 Available to order now:…** — Modiphius (Bluesky) [en], 08/12 18:02
+  https://bsky.app/profile/modiphius.bsky.social/post/3n46gmzwg4q2m
+- **🌲Octavia, Tadhg, Nashiram, and her beast have emerged as unlikely heroes to take up arms. With the Mythos…** — Modiphius (Bluesky) [en], 08/12 16:01
+  https://bsky.app/profile/modiphius.bsky.social/post/3n467uteb4o2m
+- **The Laundry is pleased to welcome new members of staff. Do not question why all office blinds need to be…** — Cubicle 7 (Bluesky) [en], 08/12 15:50
+  https://bsky.app/profile/cubicle7games.bsky.social/post/3n467a3cszd2z
+- **The Cypher Character Builder, part of MCG’s suite of digital RPG tools, received a big upgrade to its FREE…** — Monte Cook Games (Bluesky) [en], 08/12 15:51
+  https://bsky.app/profile/montecookgames.com/post/3n467d3xhkp2x
+- **The adventure continues in Unstoppable: Outerdark. Explore a new planet, take on three formidable bosses and…** — Renegade Game Studios (Bluesky) [en], 08/12 17:42
+  https://bsky.app/profile/renegadegamestudios.com/post/3n46fi63ibh2t
+- **The night has new secrets to tell, Kindred! Hear directly from FLYOS about bringing Vampire: The Masquerade -…** — World of Darkness (Bluesky) [en], 08/12 14:23
+  https://bsky.app/profile/worldofdarkness.bsky.social/post/3n462ef3e4s2s
 
 ## Financements participatifs (1)
 
-- **Ben 10 Beyond : le jeu de rôle officiel sur Kickstarter - SpiritGamer** — Google Actualités financements FR [fr], 02/12 00:21
-  Ben 10 Beyond : le jeu de rôle officiel sur Kickstarter SpiritGamer
-  https://spiritgamer.fr/ben-10-beyond-jeu-de-role-kickstarter/
+- **That's a wrap! Thank you, Dragonsteel Nexus! 🐉 We loved talking about what it takes to build a lasting…** — BackerKit (Bluesky) [en], 08/12 19:35
+  https://bsky.app/profile/backerkit.com/post/3n46lsqvqbc2m
 
-## France : sorties et actualités (3)
+## France : sorties et actualités (1)
 
-- **D&D et Magic : que négocier après le vote syndical ?** — Gus & Co [fr], 08/12 05:30
-  ✊ Les équipes de D&D et Magic papier votent pour se syndiquer chez Wizards. Que pourrait changer un premier accord sur l’IA, les horaires et les droits d’auteur ? L’article D&D et Magic : que négocier après le vote syndical ? est apparu en…
-  https://gusandco.net/2026/12/08/wizards-dnd-magic-vote-syndicat/
-- **Tielcalys vous parle chaque mois de Jeu de Rôles dans sa Chronique Derrière le Paravent, aujourd’hui elle a…** — Ludovox [fr], 08/12 09:16
-  https://ludovox.fr/quicknews/339849/
-- **D&D et Magic : que négocier après le vote syndical ? - Gus&Co** — Google Actualités FR [fr], 08/12 05:30
-  D&D et Magic : que négocier après le vote syndical ? Gus&Co
-  https://gusandco.net/2026/12/08/wizards-dnd-magic-vote-syndicat/
+- **7 Wonders se met au luxe. Mais a-t-on vraiment besoin de dorures pour s’amuser ?** — Gus & Co [fr], 08/12 17:19
+  ⭐ 7 Wonders Deluxe arrive sur Gamefound. Entre nostalgie, matériel luxueux et stratégie d’Asmodee, pourquoi sommes-nous prêts à racheter nos jeux préférés ? L’article 7 Wonders se met au luxe. Mais a-t-on vraiment besoin de dorures pour…
+  https://gusandco.net/2026/12/08/7-wonders-deluxe-asmodee-luxe/
 
 ## Sorties boutique (Ludum, Philibert) (12)
 
-- **Transmetropolitan - Tome 1 - Vertigo Essentiels** — Ludum (nouveaux JdR) [fr], date inconnue
-  https://www.ludum.fr/comics/transmetropolitan-tome-1-vertigo-essentiels-1014718
-- **Dungeon Crawler Carl Roleplaying Game - Starter Set** — Ludum (nouveaux JdR) [fr], date inconnue
-  https://www.ludum.fr/science-fiction/dungeon-crawler-carl-roleplaying-game-starter-set-16214
-- **Dungeon Crawler Carl Roleplaying Game - GM Screen** — Ludum (nouveaux JdR) [fr], date inconnue
-  https://www.ludum.fr/science-fiction/dungeon-crawler-carl-roleplaying-game-gm-screen-16215
-- **Dungeon Crawler Carl Roleplaying Game - Princess Donut Dice Set** — Ludum (nouveaux JdR) [fr], date inconnue
-  https://www.ludum.fr/science-fiction/dungeon-crawler-carl-roleplaying-game-princess-donut-dice-set-16216
-- **Dungeon Crawler Carl Roleplaying Game - Carl's Smush Dice Set** — Ludum (nouveaux JdR) [fr], date inconnue
-  https://www.ludum.fr/science-fiction/dungeon-crawler-carl-roleplaying-game-carl-s-smush-dice-set-16217
-- **Dungeon Crawler Carl Roleplaying Game - Carl's Enchanted Big Boi Boxers Dice Set** — Ludum (nouveaux JdR) [fr], date inconnue
-  https://www.ludum.fr/science-fiction/dungeon-crawler-carl-roleplaying-game-carl-s-enchanted-big-boi-boxers-dice-set-16218
-- **The First Gate - A Menagerie of Madness** — Philibert (jeux de rôle) [fr], date inconnue
-  https://www.philibertnet.com/fr/5e-et-55e-compatible/187650-the-first-gate-a-mengaerie-of-madness-9798900610894.html
+- **Dungeon Crawler Carl Roleplaying Game - The Royal Court** — Ludum (nouveaux JdR) [fr], date inconnue
+  https://www.ludum.fr/science-fiction/dungeon-crawler-carl-roleplaying-game-the-royal-court-16219
+- **Dungeon Crawler Carl Roleplaying Game - Allies & Ennemies** — Ludum (nouveaux JdR) [fr], date inconnue
+  https://www.ludum.fr/science-fiction/dungeon-crawler-carl-roleplaying-game-allies-ennemies-16220
+- **Dungeon Crawler Carl Roleplaying Game - The Mobs of Mordecai** — Ludum (nouveaux JdR) [fr], date inconnue
+  https://www.ludum.fr/science-fiction/dungeon-crawler-carl-roleplaying-game-the-mobs-of-mordecai-16221
+- **Dungeon Crawler Carl Roleplaying Game - Samantha : Oversized D20** — Ludum (nouveaux JdR) [fr], date inconnue
+  https://www.ludum.fr/science-fiction/dungeon-crawler-carl-roleplaying-game-samantha-oversized-d20-16222
+- **Dungeon Crawler Carl Roleplaying Game - Core Rulebook** — Ludum (nouveaux JdR) [fr], date inconnue
+  https://www.ludum.fr/science-fiction/dungeon-crawler-carl-roleplaying-game-core-rulebook-16213
+- **Tiny : Boîte d'initiation 4 - Doudous & Dragons** — Ludum (nouveaux JdR) [fr], date inconnue
+  https://www.ludum.fr/fantasy/tiny-boite-d-initiation-4-doudous-dragons-16199
+- **Essential RPG Battle Maps - Town Streets** — Philibert (jeux de rôle) [fr], date inconnue
+  https://www.philibertnet.com/fr/tapis-plans-et-cartes/187754-essential-rpg-battle-maps-town-streets-5060703681130.html
+- **Town Designer's Deck** — Philibert (jeux de rôle) [fr], date inconnue
+  https://www.philibertnet.com/fr/aides-au-mj-et-a-l-ambiance/187753-town-designer-s-deck-5060703680997.html
+- **Sewer Designer's Deck** — Philibert (jeux de rôle) [fr], date inconnue
+  https://www.philibertnet.com/fr/aides-au-mj-et-a-l-ambiance/187752-sewer-designer-s-deck-5060703681079.html
+- **Essential RPG Battle Maps - Sewer** — Philibert (jeux de rôle) [fr], date inconnue
+  https://www.philibertnet.com/fr/tapis-plans-et-cartes/187748-essential-rpg-battle-maps-sewer-5060703681147.html
+- **Danse Macabre - Unsunken Paris Below** — Philibert (jeux de rôle) [fr], date inconnue
+  https://www.philibertnet.com/fr/danse-macabre/187632-danse-macabre-unsunken-paris-below-686654719804.html
 - **product.declinaisons** — Philibert (jeux de rôle) [fr], date inconnue
-  https://www.philibertnet.com/fr/5e-et-55e-compatible/187648-the-black-ballad-9798900610344.html
-- **Mothership - Red Shift** — Philibert (jeux de rôle) [fr], date inconnue
-  https://www.philibertnet.com/fr/mothership/187646-mothership-red-shift-9781972292068.html
-- **The Sometimes Kingdom - Zine 1: Monsoon** — Philibert (jeux de rôle) [fr], date inconnue
-  https://www.philibertnet.com/fr/jdr-vo-stand-alone/187644-the-sometimes-kingdom-zine-1-monsoon-686654719767.html
-- **Danse Macabre - The Reliquary** — Philibert (jeux de rôle) [fr], date inconnue
-  https://www.philibertnet.com/fr/danse-macabre/187635-danse-macabre-the-reliquary-686654719798.html
-- **Danse Macabre - Guide To The Abandoned World** — Philibert (jeux de rôle) [fr], date inconnue
-  https://www.philibertnet.com/fr/danse-macabre/187634-danse-macabre-guide-to-the-abandoned-world-686654719811.html
+  https://www.philibertnet.com/fr/danse-macabre/187623-danse-macabre-686654719828.html
 
-## Actualités internationales (2)
+## Actualités internationales (14)
 
-- **Twilight Sword Review - The Zelda TTRPG We Deserve - TechRaptor** — Google News EN [en], 07/12 23:10
-  Twilight Sword Review - The Zelda TTRPG We Deserve TechRaptor
-  https://techraptor.net/tabletop/reviews/twilight-sword-review-zelda-ttrpg-we-deserve
-- **Podcast #426 livestream: D&D acquires Hero Forge, DDB urban druids, Critical Role movie and more #ttrpg #dnd…** — EN World (Bluesky) [en], 07/12 16:32
-  https://bsky.app/profile/enworldrpg.bsky.social/post/3n43r4wknyj23
+- **How No Pun Included made it** — Rascal News [en], 08/12 14:30
+  Going behind the scenes with one of board game media's leading lights.
+  https://www.rascal.news/how-no-pun-included-made-it/
+- **Operation Leading Edge brings Colonial Marines and 28mm miniatures to ALIEN RPG** — Geek Native [en], 08/12 17:12
+  Free League Publishing releases Operation Leading Edge for ALIEN The Roleplaying Game Evolved Edition, plus a 20-miniature set and revised Evolved Edition books.
+  https://www.geeknative.com/248711/operation-leading-edge-brings-colonial-marines-and-28mm-miniatures-to-alien-rpg/
+- **Cosmere RPG gets a multi-year roadmap: 2027 adventures, Elantris in 2028, and Worldhopper in 2029** — Geek Native [en], 08/12 09:37
+  Brotherwise Games has outlined its Cosmere RPG schedule through 2029, adding six 2027 releases, an Elantris sourcebook in 2028, and Worldhopper rules.
+  https://www.geeknative.com/248694/cosmere-rpg-gets-a-multi-year-roadmap-2027-adventures-elantris-in-2028-and-worldhopper-in-2029/
+- **Couples Therapy card game reveals exclusive first-look card designs ahead of January 2027 Kickstarter** — Geek Native [en], 07/12 21:29
+  Get an exclusive first look at Couples Therapy, a 200-card relationship party game for up to four couples launching on Kickstarter in January 2027.
+  https://www.geeknative.com/248668/couples-therapy-card-game-reveals-exclusive-first-look-card-designs-ahead-of-january-2027-kickstarter/
+- **D&D: Five Ways To Make Combat Faster** — Bell of Lost Souls [en], 08/12 18:15
+  Want to speed up combat in your games of D&D? Here are five handy tips that can keep even the sloggiest fight moving. Play D&D long enough, and you’ll run into the dreaded slog. The momentum and pacing of a session are speeding along at a…
+  https://www.belloflostsouls.net/2026/12/dd-five-ways-to-make-combat-faster.html
+- **D&D: WoW Druids Don’t Have A Subclass, But With New Forms And Spells, They Don’t Need One** — Bell of Lost Souls [en], 08/12 17:42
+  It’s true: there is no new subclass for Druids in the WoW book. But between new Beast Forms and spells, Druids are eating good this release. Druids are an iconic part of both D&D and World of Warcraft. And considering what an important…
+  https://www.belloflostsouls.net/2026/12/dd-wow-druids-dont-have-a-subclass-but-with-new-forms-and-spells-they-dont-need-one.html
+- **D&D Accessories: The Right Dice Tower For Your Table** — Bell of Lost Souls [en], 08/12 13:00
+  Whether you’re looking for something straight forward, weird and fun, or a one of a kind piece of art, there’s a dice tower for every table. Dice towers can be a helpful tool on any game table. They give you a way to roll your dice in…
+  https://www.belloflostsouls.net/2026/12/dd-accessories-the-right-dice-tower-for-your-table.html
+- **Neues Anime-RPG wagt Mischung aus Zeitschleifen und Pen-and-Paper-Mechaniken - jpgames.de** — Google News DE [de], 08/12 13:43
+  Neues Anime-RPG wagt Mischung aus Zeitschleifen und Pen-and-Paper-Mechaniken jpgames.de
+  https://jpgames.de/2026/12/neues-anime-rpg-wagt-mischung-aus-zeitschleifen-und-pen-and-paper-mechaniken/
+- **Pen & Paper im Hansemuseum - lübeckverliebt** — Google News DE [de], 08/12 12:28
+  Pen & Paper im Hansemuseum lübeckverliebt
+  https://luebeck-verliebt.de/termin/pen-paper-im-hansemuseum-2/
+- **IKEA corteja a los fans de los juegos de rol con dados inspirados en sus famosas albóndigas - Marketing Directo** — Google News ES [es], 08/12 11:00
+  IKEA corteja a los fans de los juegos de rol con dados inspirados en sus famosas albóndigas Marketing Directo
+  https://www.marketingdirecto.com/creacion/campanas-de-marketing/ikea-corteja-fans-juegos-rol-dados-inspirados-famosas-albondigas
+- **Convicts & Cthulhu: Core Rules 2E – Dove finisce il mondo – Recensione - Serial Gamer Italia** — Google News IT [it], 08/12 09:00
+  Convicts & Cthulhu: Core Rules 2E – Dove finisce il mondo – Recensione Serial Gamer Italia
+  https://www.serialgamer.it/2026/12/08/convicts-cthulhu-core-rules-2e-dove-finisce-il-mondo-recensione/
+- **Second Stone rivendica l’eredità di Jak and Daxter con un nuovo GDR d’azione - Cineblog.it** — Google News IT [it], 08/12 09:46
+  Second Stone rivendica l’eredità di Jak and Daxter con un nuovo GDR d’azione Cineblog.it
+  https://www.cineblog.it/post/second-stone-action-rpg-jak-daxter
+- **Magic: The Gathering Officially Confirms Star Wars Set Releasing in 2027** — Polygon [en], 08/12 18:33
+  The release will likely coincide with the launch of a Star Wars D&D crossover
+  https://www.polygon.com/magic-the-gathering-star-wars-2027/
+- **Dungeons and Dragons and MtG union declares victory - but how close was the vote?** — Wargamer [en], 08/12 10:57
+  United Wizards of the Coast claims a “landmark victory”, but the NLRB website has yet to record the actual result of union elections for D&D.
+  https://www.wargamer.com/dungeons-and-dragons/union-victory
 
-## Réseaux sociaux (Bluesky, Mastodon) (12)
+## Réseaux sociaux (Bluesky, Mastodon) (16)
 
-- **Peak Regency Cthulhu: You can now binge-watch the first six episodes of @geekandsundry.bsky.social's Sagas of…** — Chaosium (Bluesky) [en], 08/12 09:35
-  https://bsky.app/profile/chaosium.bsky.social/post/3n45kbfofrc2u
-- **Can't decide? Nyarla-Ho-Ho-Ho-tep says Give a Chaosium Gift Certificate this holiday season. Gift…** — Chaosium (Bluesky) [en], 08/12 05:14
-  https://bsky.app/profile/chaosium.bsky.social/post/3n453orredc2u
-- **“I’ll cut to the chase: Campfire Tales: Scouts Against Cthulhu is easily my favorite Call of Cthulhu…** — Chaosium (Bluesky) [en], 08/12 02:11
-  https://bsky.app/profile/chaosium.bsky.social/post/3n44ririxmc2u
-- **Cooking in Dungeon https:// arsene-inc.itch.io/cooking-in- dungeon # JdR** — dice.camp #jdr [fr], 08/12 06:00
-  https://ludosphere.fr/@Willie/117749161649076466
-- **Savage Worlds on YouTube - 🎙 Interview jeu du mois : Benjamin Lupu # savageworlds # creation # jdr # kioshe…** — dice.camp #jdr [fr], 07/12 10:32
-  https://savageworlds.social/@swmn/117744568103516944
-- **[Post | LinkedIn] "« Red Blue Purple Teams » : un JdR cyberpunk de 130 pages, où des équipes jouent…** — dice.camp #jdr [fr], 07/12 10:05
-  https://oc.todon.fr/@LeTom/117744463699041570
-- **@ HeyeBodo I've just ordered the Ennie gold medalist "Whispers of the Woods", a Polish folklore horror game…** — dice.camp #ttrpg [en], 08/12 09:37
-  https://archaeo.social/@mrundkvist/117750017279731302
-- **Earlier today I got 8 of my Preparatory English students to play as rebel agents, sent to Bloodtusk Island on…** — dice.camp #ttrpg [en], 08/12 09:33
-  https://dice.camp/@hishgraphics/117750000662662552
-- **Was quite excited by this - a map-projector for # DnD (from RealmRune.com). Bit pricey at £75 but still a…** — dice.camp #ttrpg [en], 08/12 09:31
-  https://beige.party/@BoneHouseWasps/117749992389509890
-- **China O’Brien, la tipa dura ochentera llevada a Savage Worlds Es sheriff, buen poli, rubia, pega como un…** — dice.camp #ttrpg [en], 08/12 09:30
-  https://mastorol.es/@rasczerker/117749989883486839
-- **@ HeyeBodo And I got the weirdest reaction from fans and Free League senior staff when I complained about…** — dice.camp #ttrpg [en], 08/12 09:30
-  https://archaeo.social/@mrundkvist/117749988874167237
-- **@ HeyeBodo I like to let fools build up just a little power, then lure them, get in way over their heads,…** — dice.camp #ttrpg [en], 08/12 09:28
-  https://appdot.net/@mdhughes/117749978626290307
-
-## Communauté (Reddit) (1)
-
-- **Conventions, binouzes et recherche de joueurs • 92 - MJ débutant cherche à monter une table sur Chaville** — Casus NO (forum) [fr], 07/12 22:37
-  Bonjour, Je suis un "jeune" MJ de 47 ans qui cherche à se remettre au Jeu de Rôle. J'ai dans l'idée pour l'année prochaine (2027) de monter une table IRL sur Chaville à mon domicile. Mes disponibilité sont le Week-End en après-midi et le…
-  https://www.casusno.fr/viewtopic.php?p=2341352#p2341352
+- **.@geekandsundry.bsky.social's Darkling Gate brings you a delightfully terrifying cocktail of Jane Austen…** — Chaosium (Bluesky) [en], 08/12 18:35
+  https://bsky.app/profile/chaosium.bsky.social/post/3n46ihu5fuk2q
+- **How No Pun Included made it https://www.rascal.news/how-no-pun-included-made-it/** — Rascal News (Bluesky) [en], 08/12 18:00
+  https://bsky.app/profile/rascal.news/post/3n46gik6ygv2d
+- **Comme j'avais envie d'une pause à l'approche des fêtes et que je ne voulais pas repartir sur 18 archers, j'ai…** — dice.camp #jdr [fr], 08/12 20:14
+  https://ludosphere.fr/@olivier_sgtperry/117752519622166195
+- **[Antre Rôlistes et ZasshemTV] "DnD x Warcraft Cartes ICC - Présentation Critique - Donjons & Dragons 2024…** — dice.camp #jdr [fr], 08/12 20:01
+  https://oc.todon.fr/@LeTom/117752468577400001
+- **Nouvelle illustration pour mon prochain jdr : Épique ! le jdr des aventures légendaires. # jdr #…** — dice.camp #jdr [fr], 08/12 17:19
+  https://toot.portes-imaginaire.org/@alnomcys/117751833089338076
+- **Soldes de Noël sur mes scénarios et aides de jeu ! https:// itch.io/s/231387/soldes-noel-2 026 # jdr** — dice.camp #jdr [fr], 08/12 17:05
+  https://dice.camp/@xapur_rpg/117751777402255004
+- **Notre live spécial Sérial Râlistes, c'est maintenant ! 10 ans de mêmes sur le # jeuderole , expliqués, passés…** — dice.camp #jdr [fr], 08/12 13:01
+  https://ludosphere.fr/@Romaric_Briand/117750817221498678
+- **A 14h, ne ratez pas notre live spécial Sérial Râlistes. 10 ans de mêmes sur le # jeuderole , expliqués,…** — dice.camp #jdr [fr], 08/12 10:50
+  https://ludosphere.fr/@Romaric_Briand/117750303085735022
+- **Tout content d'avoir déjà reçu la première partie de ma commande lulu. Première fois que je tentais un livre…** — dice.camp #jdr [fr], 08/12 10:34
+  https://pouet.chapril.org/@Rodelanuit/117750239334502686
+- **Has anyone had any experience converting B2-Keep on the Borderlands to be used within Shadowdark? #…** — dice.camp #ttrpg [en], 08/12 20:36
+  https://dice.camp/@ruckerworks/117752606406992237
+- **I made a Cthulhu Dark hack for funsies. It’s over on the Patreon right now if you’d like to grab it. It’ll go…** — dice.camp #ttrpg [en], 08/12 20:32
+  https://ttrpg-hangout.social/@hexedpress/117752591804112241
+- **Krynts Logbuch, Teil 9: Mit der River Queen geht es den Vanji hinauf. Ein Tyrannosaurus kommt zum Trinken an…** — dice.camp #ttrpg [en], 08/12 20:23
+  https://rollenspiel.social/@creo_ignem/117752556741118012
+- **What does a spellbook look like in your world? Might it be something more conceptual? You can ask this about…** — dice.camp #ttrpg [en], 08/12 20:19
+  https://writing.exchange/@golgaloth/117752540512655593
+- **If you are in Halifax the next weekend, drop by and say hi! 😃 # RPG # TTRPG # Pathfinder # TCoG # Geequinox** — dice.camp #ttrpg [en], 08/12 20:12
+  https://rollenspiel.social/@RockClanProductions/117752511317360093
+- **"PUSH: expanded rules" is a compilation of rules to mess with and expand on the PUSH system. https://…** — dice.camp #ttrpg [en], 08/12 20:04
+  https://dice.camp/@ttgsbot/117752479386588376
+- **[Multimédia] Ni PJ ni MJ : jouer un motif ou un chœur Pourquoi des personnages, si on a des images ? #…** — dice.camp #jeuderole [fr], 08/12 15:25
+  https://ludosphere.fr/@Thomas_Munier/117751382357908902
