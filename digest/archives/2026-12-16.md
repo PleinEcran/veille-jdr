@@ -1,203 +1,148 @@
 # Veille JdR brute du 2026-12-16
 
-74 nouveaux éléments. Résumés dans la langue d'origine : à traduire. ⚠IA = le texte mentionne l'IA (à vérifier : peut être une annonce « sans IA »).
+53 nouveaux éléments. Résumés dans la langue d'origine : à traduire. ⚠IA = le texte mentionne l'IA (à vérifier : peut être une annonce « sans IA »).
 
-## Annonces des éditeurs (21)
+## Annonces des éditeurs (8)
 
-- **The Bookhound’s Ledger** — Pelgrane Press [en], 15/12 14:22
-  A Random Generator of Bookish Obsessions for 1930s London by Jim McCarthy Introduction Our group is gearing up for a new campaign, The Armitage Files, but to add a little more flavour we’re setting it within Bookhounds of London: a 1930s…
-  https://pelgranepress.com/2026/12/15/the-bookhounds-ledger/
-- **Letters from the Tiny Café — A Solo Journaling Game in Twelve Days [$4.99]** — itch.io jeux papier (nouveautés) [en], 16/12 03:07
-  You inherit a tiny café. Twelve days, twelve letters you'll probably never send.
-  https://amulay.itch.io/letters-from-the-tiny-cafe
-- **HEAT: BETA PLAYTEST [Free]** — itch.io jeux papier (nouveautés) [en], 15/12 23:56
-  A one-night heist RPG for 1 to 4 players and a GM. Pull the job, then run from the heat.
-  https://modbot69.itch.io/heat-no-face-no-case
-- **Vices of Veron [$9.99]** — itch.io jeux papier (nouveautés) [en], 15/12 22:49
-  A D&D 2024 adventure for 2nd to 3rd level characters.
-  https://occidentpress.itch.io/vices-of-veron
-- **The Nexus Engine System [Free]** — itch.io jeux papier (nouveautés) [en], 15/12 23:19
-  A GENRE-AGNOSTIC SURVIVAL & ATTRITION TTRPG SYSTEM
-  https://ninjakittyproductions.itch.io/the-nexus-engine-system
-- **The Waking Crown: Complete 5E Compatible Campaign (Books 0-5, Levels 0-20) [25% Off] [$18.74]** — itch.io jeux papier (nouveautés) [en], 15/12 23:27
-  Complete Waking Crown 5E compatible campaign (Books 0-5, Chapters 1-21, levels 0-20): 267-page PDF + 52-page Maps Pack.
-  https://partygrit.itch.io/waking-crown-complete-campaign
-- **The Waking Crown, Book Five: The Red Throne (5E Compatible Campaign Finale, Levels 17-20) [25% Off] [$5.99]** — itch.io jeux papier (nouveautés) [en], 15/12 23:25
-  Book Five finale of The Waking Crown (5E compatible, levels 17-20): Chapters 18-21, 59-page PDF + 10-page Maps Pack.
-  https://partygrit.itch.io/waking-crown-book-5
-- **The Waking Crown, Book Four: When the Cities Burn (5E Compatible Campaign, Levels 13-16) [25% Off] [$5.99]** — itch.io jeux papier (nouveautés) [en], 15/12 23:24
-  Book Four of The Waking Crown (5E compatible, levels 13-16): Chapters 14-17, 59-page PDF + 10-page Maps Pack.
-  https://partygrit.itch.io/waking-crown-book-4
-- **The Waking Crown, Book Three: Crowns and Allies (5E Compatible Campaign, Levels 9-12) [25% Off] [$5.99]** — itch.io jeux papier (nouveautés) [en], 15/12 23:23
-  Book Three of The Waking Crown (5E compatible, levels 9-12): Chapters 10-13, 59-page PDF + 9-page Maps Pack.
-  https://partygrit.itch.io/waking-crown-book-3
-- **Austerity** — 500 Nuances de Geek [fr], 15/12 15:26
-  https://500nuancesdegeek.fr/austerity/
-- **Monster, Götter, Finanzierungsenden** — System Matters (DE) [de], 15/12 10:41
-  Unsere Vorbestellung ging gestern zu Ende und wir möchten zuerst allen danken, die uns geholfen haben, das Projekt Monster-Alphabet und Der kleinere Schlüssel der himmlischen Heerscharen […] Der Beitrag Monster, Götter, Finanzierungsenden…
-  https://www.system-matters.de/357228/monster-goetter-finanzierungsenden/
-- **🏚️ With the Additional Character Options for Fallout: Wasteland Wanderer, you can choose from one of eight…** — Modiphius (Bluesky) [en], 15/12 16:01
-  https://bsky.app/profile/modiphius.bsky.social/post/3n4pt5c5hzy2x
-- **Cubicle 7's Big Holiday Bash is live! We are throwing a party for your TTRPG party – Get our most popular…** — Cubicle 7 (Bluesky) [en], 15/12 16:22
-  https://bsky.app/profile/cubicle7games.bsky.social/post/3n4pubirazf2p
-- **“Today he would become a god. His mother had told him so.” 🌑 Between Earth & Sky: the Roleplaying Game drops…** — Monte Cook Games (Bluesky) [en], 15/12 21:08
-  https://bsky.app/profile/montecookgames.com/post/3n4qebvxf7t2w
-- **The public beta of the Cypher Character Builder is LIVE! 🧝‍♀️ 🧑‍🚀 🧙 Become a Kind Warrior who Strikes with…** — Monte Cook Games (Bluesky) [en], 15/12 16:42
-  https://bsky.app/profile/montecookgames.com/post/3n4pvfssclm2n
-- **🎲 Have you thought about learning to GM? Join us now, and be a GM by February! ⚔️📚 New Gamemaster Month—an…** — Monte Cook Games (Bluesky) [en], 15/12 14:19
-  https://bsky.app/profile/montecookgames.com/post/3n4pnghurxd2s
-- **"Kobold Press was founded to crowdfund adventures. But while I was writing and playtesting those adventures,…** — Kobold Press (Bluesky) [en], 15/12 18:02
-  https://bsky.app/profile/koboldpress.com/post/3n4pzuoxqa223
-- **'Tis the season to show your Forever GMs just how much you love them! Give back to the masterminds of your…** — Paizo (Bluesky) [en], 15/12 18:30
-  https://bsky.app/profile/paizo.com/post/3n4q3gipysj2a
-- **The Crimson Legacy contest has a winner! From us at White Wolf, we're sending massive congratulations to…** — World of Darkness (Bluesky) [en], 15/12 13:05
-  https://bsky.app/profile/worldofdarkness.bsky.social/post/3n4pjbscb4s2z
-- **VICTOIRE DES VAMPIRES ! Tous les objectifs ont été débloqués ! Maintenant, faites exploser le compteur !…** — La Loutre Rôliste (Bluesky) [fr], 16/12 01:02
-  https://bsky.app/profile/laloutreroliste.bsky.social/post/3n4qreyh3fc2u
-- **Plus que 73€, soit 2 ou 3 contributions et le dernier objectif sera débloqué ! Tournée de O+ !…** — La Loutre Rôliste (Bluesky) [fr], 15/12 10:11
-  https://bsky.app/profile/laloutreroliste.bsky.social/post/3n4p7kti7ys2n
+- **SHOTGUN SCENARIOS 2026: VOTING IS OPEN** — Arc Dream / Delta Green [en], 16/12 15:00
+  The Delta Green community can now vote for the 2026 Shotgun Scenarios contest People's Choice Award.
+  https://www.delta-green.com/shotgun-scenarios-2026-voting-is-open/
+- **Shackleton Expanse Campaign Guide, Revisited** — Modiphius [en], 16/12 16:40
+  By Jim Johnson, Project Manager Art by Tobias Richter When the first edition of Star Trek Adventures was in development in 2016 and early 2017, Modiphius Entertainment provided a series of free adventures, set across the 23rd and 24th…
+  https://modiphius.net/blogs/news/shackleton-expanse-campaign-guide-revisited
+- **The Cypher Character Builder Adept Tier is coming! In addition to its free features, additional new features…** — Monte Cook Games (Bluesky) [en], 16/12 16:25
+  https://bsky.app/profile/montecookgames.com/post/3n4sewddn6i24
+- **It's day 15 of the Kobold Press ADVENTure Calendar, and 12 doors are officially unlocked! Don't forget to…** — Kobold Press (Bluesky) [en], 16/12 18:21
+  https://bsky.app/profile/koboldpress.com/post/3n4slfuyl222m
+- **The @wizkids.bsky.social team are masters at making minis and painting them for every encounter and occasion!…** — Paizo (Bluesky) [en], 16/12 18:30
+  https://bsky.app/profile/paizo.com/post/3n4slvfi5fg2o
+- **Your time in the Outerdark is running out. Venture into the Outerdark, the dark fantasy adventure from…** — Renegade Game Studios (Bluesky) [en], 16/12 17:43
+  https://bsky.app/profile/renegadegamestudios.com/post/3n4sjbhq4mb2w
+- **Check your pull list, as Vampire: The Masquerade: Wake In Hate #2 is out now! As the disappearances continue,…** — World of Darkness (Bluesky) [en], 16/12 15:02
+  https://bsky.app/profile/worldofdarkness.bsky.social/post/3n4sacqzc5k2d
+- **« Tainted Grail : A King Foretold » annoncé comme le dernier jeu de rôle de l'univers de Tainted Grail - EGW.News** — Google Actualités éditeurs JdR [fr], 16/12 12:12
+  « Tainted Grail : A King Foretold » annoncé comme le dernier jeu de rôle de l'univers de Tainted Grail EGW.News
+  https://fr.egw.news/gaming/news/39208/tainted-grail-a-king-foretold-announced-as-the-fin-89e_isHgp
 
-## Financements participatifs (2)
+## Financements participatifs (1)
 
-- **Want your zine in Zinetopia 2027? 📚🎉 Launch alongside this year's lineup of TTRPG zines Feb 2–19 in our…** — BackerKit (Bluesky) [en], 15/12 21:01
-  https://bsky.app/profile/backerkit.com/post/3n4qduwqvms2a
-- **Before you log off for the holidays, submit your Pocketopia 2027 application! 🎁 Got a portable, easy-to-learn…** — BackerKit (Bluesky) [en], 15/12 18:30
-  https://bsky.app/profile/backerkit.com/post/3n4q3hnnbsc2a
+- **Crowdfunding has changed more in the last 12 months than in the five years before that. 🚀 We asked 4 creators…** — BackerKit (Bluesky) [en], 16/12 18:34
+  https://bsky.app/profile/backerkit.com/post/3n4sm5crt7s2u
 
-## Sorties boutique (Ludum, Philibert) (7)
+## France : sorties et actualités (2)
 
-- **Ma Première Aventure : Le Labyrinthe des Nuages** — Ludum (nouveaux JdR) [fr], date inconnue
-  https://www.ludum.fr/avec-des-enfants-5-7-ans/ma-premiere-aventure-le-labyrinthe-des-nuages-16207
-- **L'Appel de Cthulhu - Malleus Monstrorum : Monstres du Mythe** — Philibert (jeux de rôle) [fr], date inconnue
-  https://www.philibertnet.com/fr/appel-de-cthulhu/188309-l-appel-de-cthulhu-malleus-monstrorum-monstres-du-mythe-8435407638556.html
-- **Le Sang des ouvriers** — Philibert (jeux de rôle) [fr], date inconnue
-  https://www.philibertnet.com/fr/s-ziterman/188211-le-sang-des-ouvriers.html
+- **Jeux de rôle jeunesse à la médiathèque Marguerite Duras - Ville de Paris** — Google Actualités FR [fr], 16/12 15:53
+  Jeux de rôle jeunesse à la médiathèque Marguerite Duras Ville de Paris
+  https://www.paris.fr/evenements/jeux-de-role-jeunesse-a-la-mediatheque-marguerite-duras-129724
+- **Dunesday, en 10 jeux de société** — Gus & Co (rubrique jeux de rôle) [fr], 16/12 06:00
+  Le mercredi 16 décembre 2026, Dune: Troisième Partie et Avengers: Doomsday sortent ensemble : c'est Dunesday. Cinq duels entre nos meilleurs jeux Dune et Marvel pour choisir quoi sortir selon le groupe et le temps. L’article Dunesday, en…
+  https://gusandco.net/2026/12/16/dunesday-5-jeux-dune-5-jeux-marvel/
+
+## Sorties boutique (Ludum, Philibert) (8)
+
+- **L'Appel de Cthulhu : Malleus Monstrorum - Divinités du Mythe** — Ludum (nouveaux JdR) [fr], date inconnue
+  https://www.ludum.fr/horreur-gothique/l-appel-de-cthulhu-malleus-monstrorum-divinites-du-mythe-16952
+- **L'Appel de Cthulhu : Malleus Monstrorum - Monstres du Mythe** — Ludum (nouveaux JdR) [fr], date inconnue
+  https://www.ludum.fr/horreur-gothique/l-appel-de-cthulhu-malleus-monstrorum-monstres-du-mythe-16951
+- **Cosmère - Encyclopédie de Roshar - PDF** — Philibert (jeux de rôle) [fr], date inconnue
+  https://www.philibertnet.com/fr/don-t-panic-game/188349-cosmere-encyclopedie-de-roshar-pdf-9782376976493.html
+- **Dungeon Crawler Carl : RPG - Core Book** — Philibert (jeux de rôle) [fr], date inconnue
+  https://www.philibertnet.com/fr/jeux-de-role-en-anglais/188336-dungeon-crawler-carl-rpg-core-book-9781957311869.html
 - **product.declinaisons** — Philibert (jeux de rôle) [fr], date inconnue
-  https://www.philibertnet.com/fr/jeux-de-role-solo/187879-chevalier-solitaire-9782958773168.html
-- **Conan - La Légende du Diable d'Airain - PDF** — Philibert (jeux de rôle) [fr], date inconnue
-  https://www.philibertnet.com/fr/monolith/187878-conan-la-legende-du-diable-d-airain-pdf.html
-- **Conan RPG - Livre de base - PDF** — Philibert (jeux de rôle) [fr], date inconnue
-  https://www.philibertnet.com/fr/monolith/187877-conan-rpg-livre-de-base-pdf.html
-- **Batman™: Gotham City Chronicles - Le Jeu de Rôle - Livre de Base - PDF** — Philibert (jeux de rôle) [fr], date inconnue
-  https://www.philibertnet.com/fr/monolith/187875-batman-gotham-city-chronicles-le-jeu-de-role-livre-de-base-pdf.html
+  https://www.philibertnet.com/fr/logos/188331-logos-mega-pack.html
+- **Campaign Builder: Pirates & Plunder Map Folio** — Philibert (jeux de rôle) [fr], date inconnue
+  https://www.philibertnet.com/fr/tapis-plans-et-cartes/188319-campaign-builder-pirates-plunder-map-folio-9781964506562.html
+- **Campaign Builder: Pirates & Plunder Limited Edition** — Philibert (jeux de rôle) [fr], date inconnue
+  https://www.philibertnet.com/fr/5e-et-55e-compatible/188318-campaign-builder-pirates-plunder-limited-edition-9781964506364.html
+- **Campaign Builder: Pirates & Plunder** — Philibert (jeux de rôle) [fr], date inconnue
+  https://www.philibertnet.com/fr/5e-et-55e-compatible/188316-campaign-builder-pirates-plunder-9781964506357.html
 
-## Actualités internationales (21)
+## Actualités internationales (16)
 
-- **Jackson DiCarlo joins Dungeons & Dragons design team as Associate Game Designer** — EN World [en], 15/12 14:35
-  DiCarlo started this week.
-  https://www.enworld.org/threads/jackson-dicarlo-joins-dungeons-dragons-design-team-as-associate-game-designer.721745/
-- **Free League shares Legends of Stormbringer details** — EN World [en], 15/12 14:33
-  At launch you’ll be able to get the Core Rulebook, along with a campaign called The Weeping Blade.
-  https://www.enworld.org/threads/free-league-shares-legends-of-stormbringer-details.721744/
-- **Over 67% of Dungeons & Dragons employees voted for union** — EN World [en], 15/12 13:23
-  The final tally does not include challenged ballots.
-  https://www.enworld.org/threads/over-67-of-dungeons-dragons-employees-voted-for-union.721743/
-- **Star Wars: Knights of the Old Republic Remake drops Dungeons & Dragons as gameplay engine** — EN World [en], 15/12 12:14
-  The new game won't use 3E or any other version of D&D.
-  https://www.enworld.org/threads/star-wars-knights-of-the-old-republic-remake-drops-dungeons-dragons-as-gameplay-engine.721741/
-- **Secrets of the Tome ends in TWO DAYS! Explore the Wasteland, become a lich, or bind spirits to your will!** — EN World [en], 15/12 11:57
-  A hardcover D&D book of spells, magic treasures, and ancient traditions all lost to time, featuring the full new Pactweaver character class!
-  https://www.enworld.org/threads/secrets-of-the-tome-ends-in-two-days-explore-the-wasteland-become-a-lich-or-bind-spirits-to-your-will.721739/
-- **World of Warcraft Deep Dive - Rogue** — EN World [en], 15/12 11:44
-  The Rogue gets a new subclass and little else.
-  https://www.enworld.org/threads/world-of-warcraft-deep-dive-rogue.721738/
-- **Thirsty Sword Lesbians Isn’t About Any of Those Things** — Rascal News [en], 15/12 15:00
+- **It's Time to VOTE for your MOST ANTICIPATED TTRPG of 2027!** — EN World [en], 16/12 16:17
+  It’s that time of year again!
+  https://www.enworld.org/threads/its-time-to-vote-for-your-most-anticipated-ttrpg-of-2027.721760/
+- **RPG Crowdfunding News – Ben 10, Mace of the Monkey King, Secrets of the Tome, and more** — EN World [en], 16/12 13:47
+  Want to roleplay as Ben 10? I cover that option along with new D&D adventures, sourcebooks, and even a project from Cairn Press.
+  https://www.enworld.org/threads/rpg-crowdfunding-news-%E2%80%93-ben-10-mace-of-the-monkey-king-secrets-of-the-tome-and-more.721749/
+- **World of Warcraft Deep Dive - Shaman** — EN World [en], 16/12 12:00
+  The shaman gains two new Barbarian subclasses.
+  https://www.enworld.org/threads/world-of-warcraft-deep-dive-shaman.721757/
+- **Big wizards don't cry: a 7-part review of 7 Part Pact** — Rascal News [en], 16/12 15:48
   One of the three winners in the 2026 Knowledge Knight Review Jam hosted by Quinns Quest.
-  https://www.rascal.news/thirsty-sword-lesbians-isnt-about-any-of-those-things/
-- **The Weeping Blade headlines Free League’s Legends of Stormbringer BackerKit campaign** — Geek Native [en], 15/12 14:28
-  Free League Publishing launches Legends of Stormbringer on BackerKit on 16 February 2027, pairing Dragonbane roll-under rules with a new magic system, alignment shifts, and a $3 pre-order die.
-  https://www.geeknative.com/249048/the-weeping-blade-headlines-free-leagues-legends-of-stormbringer-backerkit-campaign/
-- **Modiphius Dune RPG digital megabundle encore on Humble Bundle: 17 PDFs for US$15** — Geek Native [en], 15/12 10:39
-  Get ready for Dune: Part Three with 17 Dune: Adventures in the Imperium RPG PDFs in Humble Bundle's encore deal supporting the ACLU Foundation.
-  https://www.geeknative.com/249013/modiphius-dune-rpg-digital-megabundle-encore-on-humble-bundle-17-pdfs-for-us15/
-- **Gamefound Play opens for browser testing: Solo workarounds, beta bugs, and creator questions** — Geek Native [en], 15/12 09:11
-  Gamefound Play brings free browser board games to desktop and mobile, starting with Here to Slay DUNGEONS. Read beta limits, solo tips, and creator details.
-  https://www.geeknative.com/249032/gamefound-play-opens-for-browser-testing-solo-workarounds-beta-bugs-and-creator-questions/
-- **D&D: The Updated Swashbuckler Rogue Proves That You Don’t Need Friends If You’ve Got Flair** — Bell of Lost Souls [en], 15/12 19:40
-  The Swashbuckler Rogue got a 5.5E update recently, and with the new Rogue rules, it holds up surprisingly well. Take a look! Rogues have always had a couple of different archetypes throughout the editions. One is the backstabbing sneak who…
-  https://www.belloflostsouls.net/2026/12/dd-the-updated-swashbuckler-rogue-proves-that-you-dont-need-friends-if-youve-got-flair.html
-- **D&D: Five Spells For Becoming Every Village’s Favorite Adventurers** — Bell of Lost Souls [en], 15/12 16:00
-  Sure, fireball is cool and all, but have you ever tried casting Plant Growth in the agrarian village you stopped in for the night? You can solve just about every problem in D&D with magic. Whether that problem is “angry guy with sword” or…
-  https://www.belloflostsouls.net/2026/12/dd-five-spells-for-becoming-every-villages-favorite-adventurers.html
-- **Stadtbibliothek: Pen & Paper Treff am 21. Dezember - Stadt Göttingen** — Google News DE [de], 15/12 08:04
-  Stadtbibliothek: Pen & Paper Treff am 21. Dezember Stadt Göttingen
-  https://www.goettingen.de/portal/meldungen/stadtbibliothek-pen-paper-treff-am-21-dezember-900005646-25480.html?rubrik=900000005
-- **Puños de la Cosa de 'Vengadores: Doomsday' con sonidos de golpe para disfraz y juego de rol (Hasbro) - eCartelera** — Google News ES [es], 16/12 01:39
-  Puños de la Cosa de 'Vengadores: Doomsday' con sonidos de golpe para disfraz y juego de rol (Hasbro) eCartelera
-  https://www.ecartelera.com/peliculas/vengadores-doomsday/productos/punos-de-la-cosa-de-vengadores-doomsday-con-sonidos-de-golpe-para-disfraz-y-juego-de-rol-hasbro/
-- **Galería multimedia relacionada con La Guerra del Anillo: Segunda Edición (juego de rol) - Elfenomeno.com** — Google News ES [es], 15/12 01:02
-  Galería multimedia relacionada con La Guerra del Anillo: Segunda Edición (juego de rol) Elfenomeno.com
-  https://www.elfenomeno.com/search/multimedia/6909/la-guerra-del-anillo-segunda-edicion-juego-de-rol
-- **Anunciado Tainted Grail: A King Foretold, la tercera y última entrega de la saga de juegos de rol en primera persona - ElOtroLado.net** — Google News ES [es], 15/12 18:12
-  Anunciado Tainted Grail: A King Foretold, la tercera y última entrega de la saga de juegos de rol en primera persona ElOtroLado.net
-  https://www.elotrolado.net/noticias/juegos/tainted-grail-a-king-foretold-anunciado
-- **Torna "Mettiamoci in Gioco" al Ferrone: giochi di ruolo, Subbuteo e cena offerta - Cuneodice.it** — Google News IT [it], 15/12 15:50
-  Torna "Mettiamoci in Gioco" al Ferrone: giochi di ruolo, Subbuteo e cena offerta Cuneodice.it
-  https://www.cuneodice.it/eventi/monregalese/torna-mettiamoci-in-gioco-al-ferrone-giochi-di-ruolo-subbuteo-e-cena-offerta_132045.html
-- **Nasce a Roma il Polo del Fantastico: una rete per cinema, fumetto e gioco di ruolo - Spettacolo.eu** — Google News IT [it], 15/12 14:42
-  Nasce a Roma il Polo del Fantastico: una rete per cinema, fumetto e gioco di ruolo Spettacolo.eu
-  https://www.spettacolo.eu/polo-del-fantastico-roma-cesano-dellamorte-dellamore/
-- **Knights of the Old Republic Remake dice addio alle regole di D&D - TecnoAndroid** — Google News IT [it], 15/12 17:55
-  Knights of the Old Republic Remake dice addio alle regole di D&D TecnoAndroid
-  https://www.tecnoandroid.it/news/knights-of-the-old-republic-remake-dice-addio-alle-regole-di-dd-2033369/
-- **Gavardo, il 19 dicembre in biblioteca appuntamento con Dungeons & Dragons… speciale natalizio - BsNews.it** — Google News IT [it], 15/12 17:48
-  Gavardo, il 19 dicembre in biblioteca appuntamento con Dungeons & Dragons… speciale natalizio BsNews.it
-  https://bsnews.it/2026/12/15/gavardo-il-19-dicembre-in-biblioteca-appuntamento-con-dungeons-dragons-speciale-natalizio/
-- **Critical Role's new episode is one of its most shocking yet, and it proves the power of a D&D character's backstory** — Wargamer [en], 15/12 16:46
-  Look past the surprise twist in the latest episode of Critical Role, and you’ll find some great advice for playing Dungeons and Dragons.
-  https://www.wargamer.com/dnd/critical-role-episode-46-backstory
+  https://www.rascal.news/big-wizards-dont-cry-a-7-part-review-of-7-part-pact/
+- **Baldur’s Gate 3’s Mysterious Artefact becomes a touch-lit D&D desk prop from WizKids** — Geek Native [en], 16/12 14:30
+  WizKids has opened pre-orders for a 5-inch, LED-lit D&D Replicas of the Realms: Baldur's Gate 3 Astral Prism ahead of a 2027 release.
+  https://www.geeknative.com/249036/baldurs-gate-3s-mysterious-artefact-becomes-a-touch-lit-dd-desk-prop-from-wizkids/
+- **BattleTech veterans launch LAND&SEA: Tactical miniatures game on Kickstarter** — Geek Native [en], 16/12 10:39
+  BattleTech veterans Brent Evans and Blaine L. Pardoe launch LAND&SEA: Tactical Miniatures Game on Kickstarter with 5-second impulses and US-made minis.
+  https://www.geeknative.com/249093/battletech-veterans-launch-landsea-tactical-miniatures-game-on-kickstarter/
+- **Genre Police: How far to cut** — Geek Native [en], 15/12 21:29
+  Not every story-focused RPG player wants personal horror. Explore the intensity divide between Narrative Lovers and Emotion Seekers, and learn how GMs can calibrate stakes at the table.
+  https://www.geeknative.com/249001/genre-police-how-far-to-cut/
+- **D&D: Five Magic Items That Will Make You Almost A Demigod** — Bell of Lost Souls [en], 16/12 18:00
+  The right magic items can make almost anyone into a mighty warrior on par with a demigod. As long as they know how to wield them. Stories abound in myth and legend of heroes and their panoply of powerful items. In fact, the word panoply…
+  https://www.belloflostsouls.net/2026/12/dd-five-magic-items-that-will-make-you-almost-a-demigod.html
+- **Christmas Gift Guide 2026: Tabletop Games - CGMagazine** — Google News EN [en], 15/12 22:34
+  Christmas Gift Guide 2026: Tabletop Games CGMagazine
+  https://www.cgmagonline.com/articles/buyers-guides/christmas-2026-tabletop/
+- **31 cosas divertidísimas que hacer en Londres este enero para empezar el 2027 por todo lo alto: desde ferias de arte hasta juegos de rol en vivo, fuegos artificiales, baile y mucho más - Secret London** — Google News ES [es], 16/12 11:55
+  31 cosas divertidísimas que hacer en Londres este enero para empezar el 2027 por todo lo alto: desde ferias de arte hasta juegos de rol en vivo, fuegos artificiales, baile y mucho más Secret London
+  https://secretldn.com/es/cosas-que-hacer-en-londres-en-enero-de-2027/
+- **Clima: come sarà nel 2096? A Monte Porzio un gioco di ruolo per capire la crisi fino in fondo - la Repubblica** — Google News IT [it], 16/12 18:08
+  Clima: come sarà nel 2096? A Monte Porzio un gioco di ruolo per capire la crisi fino in fondo la Repubblica
+  https://www.repubblica.it/solidarieta/cibo-e-ambiente/2026/12/16/news/clima_come_sara_nel_2096_a_monte_porzio_un_gioco_di_ruolo_per_capire_la_crisi_fino_in_fondo-425801123/
+- **Un gioco di ruolo per la memoria della Seconda Guerra Mondiale nel Lungomonte Pisano - PisaToday** — Google News IT [it], 16/12 09:41
+  Un gioco di ruolo per la memoria della Seconda Guerra Mondiale nel Lungomonte Pisano PisaToday
+  https://www.pisatoday.it/cronaca/tempi-di-guerra-gioco-di-ruolo-seconda-guerra-mondiale-lungomonte-pisano.html
+- **Roma, arriva il Polo del Fantastico: il 27 dicembre a Cesano il gioco di ruolo immersivo e l'enigma 03:33 - Leggo.it** — Google News IT [it], 16/12 10:10
+  Roma, arriva il Polo del Fantastico: il 27 dicembre a Cesano il gioco di ruolo immersivo e l'enigma 03:33 Leggo.it
+  https://www.leggo.it/italia/roma/16_dicembre_2026_roma_polo_del_fantastico_cesano_gioco_di_ruolo_03_33-9954905.html
+- **D&D Beyond's new third-party subclasses include an insta-kill Paladin and a pay-to-win Poisoner** — Wargamer [en], 16/12 17:27
+  Dungeons and Dragons’ online marketplace gets a new slew of subclasses, with drastically varied power levels.
+  https://www.wargamer.com/dnd/herbarium-subclasses
+- **Tabletop Simulator's buggy new build fuels fears of AI slop** — Wargamer [en], 16/12 16:35
+  Irate fans faced with broken mods and unplayable digital board games have accused the developer of vibe coding the version 2.0 update
+  https://www.wargamer.com/tabletop-simulator/version-2-update-ai-accusastions
+- **Come Gestire il Combattimento Sott’Acqua in D&D 5e** — Dragons' Lair (IT) [it], 16/12 05:21
+  Articolo di Wade W del 12 luglio 2023 IntroduzioneTalvolta come DM vuoi semplicemente dare una scossa e portare i tuoi giocatori fuori dalla loro zona di comfort. Un gran modo per farlo è il combattimento sott’acqua. Ci sono una marea (NdT…
+  https://www.dragonslair.it/index.html/articles/come-gestire-il-combattimento-sottacqua-in-dd-5e-r3278/
 
-## Réseaux sociaux (Bluesky, Mastodon) (20)
+## Réseaux sociaux (Bluesky, Mastodon) (18)
 
-- **Now available at @foundryvtt.bsky.social VTT! - Pendragon: The Boy King. The Boy King is both an epic…** — Chaosium (Bluesky) [en], 16/12 03:21
-  https://bsky.app/profile/chaosium.bsky.social/post/3n4qz4xx2ks2o
-- **For our @elfquest.bsky.social #TTRPG Classic Kickstarter we created a new World Map of Abode to go along with…** — Chaosium (Bluesky) [en], 16/12 02:24
-  https://bsky.app/profile/chaosium.bsky.social/post/3n4qvwlowrk2o
-- **From ancient gods and terrifying creatures to forbidden tomes and mysterious artifacts, the Encyclopedia…** — Chaosium (Bluesky) [en], 15/12 15:05
-  https://bsky.app/profile/chaosium.bsky.social/post/3n4ppya6nvb2f
-- **Chaosium's Brian Holland is GM, taking the @glasscannonnetwork.bsky.social crew through 'The Mouth of Chaos',…** — Chaosium (Bluesky) [en], 15/12 11:54
-  https://bsky.app/profile/chaosium.bsky.social/post/3n4pfcbvbu22i
-- **Rascal's Bluesky recap thread comes a little late due to Chase's traveling back to the US at the last minute.…** — Rascal News (Bluesky) [en], 15/12 17:45
-  https://bsky.app/profile/rascal.news/post/3n4pyxamghd25
-- **Thirsty Sword Lesbians Isn’t About Any of Those Things…** — Rascal News (Bluesky) [en], 15/12 15:30
-  https://bsky.app/profile/rascal.news/post/3n4prerln4l2b
-- **Rascal has partnered with @itsquinns.bsky.social to publish all three winners of the recent community review…** — Rascal News (Bluesky) [en], 15/12 15:19
-  https://bsky.app/profile/rascal.news/post/3n4pqray3q22n
-- **Mon article (en anglais déso!) sur Seven-Part Pact et comment il fait moins peur qu'il en a l'air, avec une…** — dice.camp #jdr [fr], 16/12 00:41
-  https://toots.niark.nexus/@adrian/117793205327851567
-- **La compagnie de Thorin Oakenshield est terminée avec deux magiciens et quatre elfes de la Lothorien en bonus.…** — dice.camp #jdr [fr], 15/12 20:12
-  https://ludosphere.fr/@olivier_sgtperry/117792150512957379
-- **[Rôliste TV] "Survol ✈️👀 - Chiens de guerre" (Le jeu de rôle des mercenaires de l'armée vaincue) https://www.…** — dice.camp #jdr [fr], 15/12 11:50
-  https://oc.todon.fr/@LeTom/117790176248286986
-- **Cyberespace de Jérôme Darmont aka Mithriel, la migration du site https:// darmont.net/ # jdr** — dice.camp #jdr [fr], 15/12 10:20
-  https://piaille.fr/@darmont/117789819675845801
-- **GROSSE ANNONCE RÔLISTE Nous avons le plaisir de vous annoncer que la campagne ULULE pour LE MAITRE DU JEU -…** — dice.camp #jdr [fr], 15/12 10:14
-  https://dice.camp/@LaLoutreRoliste/117789795502423684
-- **Des fois il faut juste se faire plaisir et dessiner un magnifique aasimar (Un autre croquis pour le noel de…** — dice.camp #jdr [fr], 15/12 07:25
-  https://ludosphere.fr/@elwyn_rain/117789132054100033
-- **Système "semi-narratif" non chifré 1D minar https:// krissounette.itch.io/systme-se…** — dice.camp #jdr [fr], 15/12 06:00
-  https://ludosphere.fr/@Willie/117788797861179804
-- **One pouch. Two moods. 🎲 Top: dark faces, gold edges. Bottom: bright silver, black engraving. Same tray, same…** — dice.camp #ttrpg [en], 16/12 02:54
-  https://dice.camp/@ClackRollDice/117793728441726362
-- **And that's all! That was a fun bonus feature! Now go join our Comradery so we can stay housed and get…** — dice.camp #ttrpg [en], 16/12 02:24
-  https://mastodon.art/@aldercone/117793612076551280
-- **# QuestionOfTheDay what's a fandom discourse that you agree with but are also tired of hearing about? Like I…** — dice.camp #ttrpg [en], 16/12 01:58
-  https://urusai.social/@ami_angelwings/117793507380884931
-- **Traveller First Survey If you were equipping a scout cruiser for a long term exploration deployment, what…** — dice.camp #ttrpg [en], 16/12 01:00
-  https://dice.camp/@deinol/117793280986173956
-- **3663 - I'm thankful that, despite all my fears and anxiety that something won't be fun for them, my players…** — dice.camp #ttrpg [en], 16/12 00:30
-  https://wandering.shop/@adamheine/117793163529434576
-- **That time my brash dwarf Bladesinger forgot about his staff of defense and nearly died, but it least it was…** — dice.camp #ttrpg [en], 16/12 00:25
-  https://dice.camp/@bedirthan/117793144231576717
-
-## Communauté (Reddit) (3)
-
-- **Discussions JDR • Une partie de six heures ou deux de trois heures ?** — Casus NO (forum) [fr], 15/12 23:44
-  On vient de boucler Le Hollandais volant, la campagne de Pavillon Noir qu’on avait commencée juste avant le premier confinement. 8 scénarios, 26 séances, 6 ans… En me mettant à écrire le compte rendu, je me suis demandé si les parties de…
-  https://www.casusno.fr/viewtopic.php?p=2342177#p2342177
-- **Création et Technique • Quête — trois one-shots gratuits en français, écrits par un outil à tester** — Casus NO (forum) [fr], 15/12 22:34
-  Bonjour, Je développe un outil qui écrit des one-shots prêts à jouer pour les MJ pressés : la vérité de l'histoire, quatre scènes clés avec des issues alternatives, quatre PNJ directement utilisables et une carte. En français, pour D&D,…
-  https://www.casusno.fr/viewtopic.php?p=2342176#p2342176
-- **Discussions JDR • Bilan JdR 2026** — Casus NO (forum) [fr], 15/12 17:57
-  Le bilan 2026 Comme MJ: Objectif 1: continuer à maîtriser les modules DCC Finalement, non, rien du tout. Etonnamment, ce sont les joueurs qui n'étaient pas au rendez-vous pour continuer et/ou recommencer une autre série de modules. Je…
-  https://www.casusno.fr/viewtopic.php?p=2342163#p2342163
+- **Pendragon: The Boy King is an epic campaign that takes your knights through the early years of King Arthur's…** — Chaosium (Bluesky) [en], 16/12 15:06
+  https://bsky.app/profile/chaosium.bsky.social/post/3n4sajwq7m72k
+- **This year our friends at @glasscannonnetwork.bsky.social toured the US with Call of Cthulhu Live. And you can…** — Chaosium (Bluesky) [en], 16/12 13:32
+  https://bsky.app/profile/chaosium.bsky.social/post/3n4s3ay32qk2u
+- **Having covered the release of our Tapestry: Age of Conquest #TTRPG earlier this month ("RPG legends Chaosium…** — Chaosium (Bluesky) [en], 16/12 09:26
+  https://bsky.app/profile/chaosium.bsky.social/post/3n4rniqe6gk2u
+- **Our second review published in partnership with @itsquinns.bsky.social of Quinns Quest is Andy Robinson's…** — Rascal News (Bluesky) [en], 16/12 15:56
+  https://bsky.app/profile/rascal.news/post/3n4sdcqfktc26
+- **Pourquoi je perds du temps parfois : pour faire le vaisseau sur l'en-tête de la carte (en haut à droite),…** — dice.camp #jdr [fr], 16/12 18:14
+  https://ludosphere.fr/@ilanthar/117797346739244374
+- **Puisque je suis loin d'avoir fini ma carte de Mars avant la fin de l'année... Tout en continuant à travailler…** — dice.camp #jdr [fr], 16/12 18:12
+  https://ludosphere.fr/@ilanthar/117797337578710098
+- **Un petit truc qui devait être un projet de broderie puis a évolué différemment, je me suis dit que ça serait…** — dice.camp #jdr [fr], 16/12 17:40
+  https://piaille.fr/@NemoJmeno/117797211625930206
+- **[Le Fix] "Manger les Reich" https:// lefix.di6dent.fr/archives/mang er-les-reich/ # EatTheReich # PunchANazi…** — dice.camp #jdr [fr], 16/12 16:47
+  https://oc.todon.fr/@LeTom/117797003016905720
+- **Les choses se précisent... La Veillée d'Hellequin, un jeu de rôle mythique et sauvage de @ Mila paraîtra au…** — dice.camp #jdr [fr], 16/12 10:13
+  https://ludosphere.fr/@eugenie/117795457286507063
+- **LE CERCLE DES EXPLORATEURS VOUS OUVRE SES PORTES ! - YouTube https://www. youtube.com/watch?v=p8S-i1TnAM8 #…** — dice.camp #jdr [fr], 16/12 07:54
+  https://ludosphere.fr/@debellum/117794908059181944
+- **Final Lap https:// gulix.itch.io/final-lap # JdR** — dice.camp #jdr [fr], 16/12 06:00
+  https://ludosphere.fr/@Willie/117794460167712096
+- **Go Around the Table: SlyFlourish YouTube Video https://www. youtube.com/watch?v=qkOWYfd2o0 g # dnd # ttrpg** — dice.camp #ttrpg [en], 16/12 18:45
+  https://chirp.enworld.org/@slyflourish/117797467496272248
+- **Did a quick inking yesterday. I’ve seen artists like David Finch begin their ink process with brush-tips and…** — dice.camp #ttrpg [en], 16/12 18:22
+  https://mastodon.art/@krakencomics/117797377103340487
+- **To make a word for elk, you must first decide what elk you're talking about. # lexember # conlang # language…** — dice.camp #ttrpg [en], 16/12 18:01
+  https://mstdn.social/@gacorley/117797295427272074
+- **LANCER HTP1 - CONCEPTS AND THEMES - I feel like you and I took different lessons from Gattaca- RPGBOT.Podcast…** — dice.camp #ttrpg [en], 16/12 17:51
+  https://dice.camp/@RPGBOT/117797258374112630
+- **S1E04 - 048 - if you HAVE to cascade... MIHN is dangerous... sometimes indiscriminately... # lancerrpg #…** — dice.camp #ttrpg [en], 16/12 17:31
+  https://dice.camp/@Graphical_Ronin/117797179533893271
+- **Hey... are you on your lunch break? Feeling a little frustrated? Aren't we all these days. Enjoy a little…** — dice.camp #ttrpg [en], 16/12 17:07
+  https://dice.camp/@thoughtpunks/117797083554256366
+- **Pour notre vidéo bilan de Rôliste TV, qui sera diffusée le 31 décembre (et @Vieux Geek sera là) au soir, on…** — Rôliste TV (Bluesky) [fr], 16/12 13:13
+  https://bsky.app/profile/rolistetv.bsky.social/post/3n4s26xolys2o
