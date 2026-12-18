@@ -1,113 +1,148 @@
-# Veille JdR brute du 2026-12-17
+# Veille JdR brute du 2026-12-18
 
-36 nouveaux éléments. Résumés dans la langue d'origine : à traduire. ⚠IA = le texte mentionne l'IA (à vérifier : peut être une annonce « sans IA »).
+51 nouveaux éléments. Résumés dans la langue d'origine : à traduire. ⚠IA = le texte mentionne l'IA (à vérifier : peut être une annonce « sans IA »).
 
-## Annonces des éditeurs (13)
+## Annonces des éditeurs (17)
 
-- **The Slumber Beneath the Sands [1.95€]** — itch.io jeux papier (nouveautés) [en], 17/12 15:09
-  A 5e adventure for level 6 characters.
-  https://infininit.itch.io/the-slumber-beneath-the-sands
-- **Cheese Goblins III: The Church of Lavache [1.95€]** — itch.io jeux papier (nouveautés) [en], 17/12 15:07
-  A 5e adventure for level 4 characters.
-  https://infininit.itch.io/cheese-goblins-iii-the-church-of-lavache
-- **A Smart Troll [1.95€]** — itch.io jeux papier (nouveautés) [en], 17/12 15:07
-  A 5e adventure for level 4 characters.
-  https://infininit.itch.io/a-smart-troll
-- **The Hungering Maze [4.99€]** — itch.io jeux papier (nouveautés) [en], 17/12 15:09
-  A 5e adventure for levels 5–7 characters.
-  https://infininit.itch.io/the-hungering-maze
-- **The Paradox Engine [1.95€]** — itch.io jeux papier (nouveautés) [en], 17/12 15:07
-  A 5e adventure for level 5 characters.
-  https://infininit.itch.io/the-paradox-engine
-- **The Circle of Color [1.00€]** — itch.io jeux papier (nouveautés) [en], 17/12 15:07
-  A 5e adventure for level 5 characters. Restore the missing colors of a sacred grove.
-  https://infininit.itch.io/the-circle-of-color
-- **The Rapture of Madness [1.95€]** — itch.io jeux papier (nouveautés) [en], 17/12 15:07
-  A 5e adventure for level 4 characters.
-  https://infininit.itch.io/the-rapture-of-madness
-- **Raiders of Fort Greylock [1.95€]** — itch.io jeux papier (nouveautés) [en], 17/12 15:06
-  A 5e adventure for level 3 characters.
-  https://infininit.itch.io/raiders-of-fort-greylock
-- **Jamrah's Lair [1.95€]** — itch.io jeux papier (nouveautés) [en], 17/12 15:06
-  A 5e adventure for level 3 characters.
-  https://infininit.itch.io/jamrahs-lair
-- **Nursery of the Colossus [1.95€]** — itch.io jeux papier (nouveautés) [en], 17/12 15:06
-  A 5e adventure for level 3 characters.
-  https://infininit.itch.io/nursery-of-the-colossus
-- **Aventuria Orkland Crowdfunding | Jetzt folgen für Follower-Gift!** — Ulisses Spiele (DE) [de], 17/12 11:53
-  The post Aventuria Orkland Crowdfunding | Jetzt folgen für Follower-Gift! appeared first on Ulisses Spiele .
-  https://ulisses-spiele.de/aventuria-orkland-crowdfunding-jetzt-folgen-fuer-follower-gift/
-- **🎲 Have you thought about learning to GM? Join us now, and be a GM by February! ⚔️📚 New Gamemaster Month—an…** — Monte Cook Games (Bluesky) [en], 17/12 15:20
-  https://bsky.app/profile/montecookgames.com/post/3n4urs3245r24
-- **DERNIER JOUR POUR LES PROMOS FLASH DE NOÊL ! https://www.laloutreroliste.com/store/62-promo-flash-noel** — La Loutre Rôliste (Bluesky) [fr], 17/12 13:49
-  https://bsky.app/profile/laloutreroliste.bsky.social/post/3n4umpev5yk2q
+- **The Christmas Witch's Tea Room [20% Off] [$3.59]** — itch.io jeux papier (nouveautés) [en], 18/12 08:59
+  A cozy Christmas solo journaling RPG about magical tea blends, mysterious visitors, and heartwarming winter stories.
+  https://paperbound-worlds.itch.io/the-christmas-witchs-tea-room
+- **Moonflour & Memories [$6.99]** — itch.io jeux papier (nouveautés) [en], 18/12 08:47
+  A cozy solo journaling RPG about a magical woodland bakery, heartwarming friendships, and everyday wonders.
+  https://paperbound-worlds.itch.io/moonflour-memories
+- **The Last Lighthouse Keeper [Free]** — itch.io jeux papier (nouveautés) [en], 18/12 08:33
+  A 30-night solo journaling RPG. One keeper, a sea that remembers.
+  https://b2appsdev-del.itch.io/the-last-lighthouse-keeper
+- **Sluice Six — A Print-and-Play Floodgate Adventure [$1.50]** — itch.io jeux papier (nouveautés) [en], 18/12 06:39
+  A rising flood, two costly routes, and six locations. Includes a GM guide and spoiler-free player map.
+  https://chenleilei90.itch.io/sluice-six-a-print-and-play-floodgate-adventure
+- **100 Cozy Places, Letters & Oracle Tables — Solo Journaling RPG Toolkit (1 Player, d6 + Pen, 112 Pages, Printable PDF) [$8.99]** — itch.io jeux papier (nouveautés) [en], 18/12 06:09
+  A solo journaling RPG toolkit: 40 cozy places, 30 letters and 30 oracle tables for quiet evenings.
+  https://digital-products-shop-336.itch.io/100-cozy-places-letters-oracle-tables
+- **The Night Train Conductor — Cozy Solo Journaling RPG (1 Player, d6 + Pen, 30 Nights, Printable PDF) [$6.99]** — itch.io jeux papier (nouveautés) [en], 18/12 06:04
+  A cozy solo journaling RPG: run the last train of the night through 20 sleeping stations, one shift at a time.
+  https://digital-products-shop-336.itch.io/the-night-train-conductor
+- **Last Light Ledger | A Solo Ferry Dispatch RPG [$4.99]** — itch.io jeux papier (nouveautés) [en], 18/12 05:21
+  Four arrival slips, two carbon sheets, and one night to decide what goes on record.
+  https://wnl-editions.itch.io/last-light-ledger
+- **Drift Signal [$6.99]** — itch.io jeux papier (nouveautés) [en], 18/12 04:50
+  Save an orbital orchard in a solo survival gamebook with seven endings.
+  https://millerlukas.itch.io/drift-signal
+- **The Kintsugi I Ching — 64-Hexagram Printable & Digital Oracle Deck [35% Off] [$6.49]** — itch.io jeux papier (nouveautés) [en], 18/12 04:18
+  64 Obsidian & 24K Gold Kintsugi I Ching Oracle Cards — 300 DPI A4/Letter PDFs, 65 HD PNGs & 34-Page Guidebook.
+  https://huangzhiwei-git.itch.io/kintsugi-iching-64-oracle-deck
+- **Castlevanilla (em português) [Free]** — itch.io jeux papier (nouveautés) [en], 18/12 04:18
+  Criadas monstruosas, um Mestre insuportável e muito romance proibido num RPG gótico de uma sessão.
+  https://beatrixkondo.itch.io/castlevanilla-em-portugues
+- **Saying Goodbye to 2026—and Looking Forward to 2027!** — Monte Cook Games [en], 18/12 00:29
+  As this year comes to a close and we start looking toward the holidays and a brand new year, we […] The post Saying Goodbye to 2026—and Looking Forward to 2027! appeared first on Monte Cook Games .
+  https://www.montecookgames.com/saying-goodbye-to-2026-and-looking-forward-to-2027/
+- **Daggerheart Game Designer Q&A: Transformations** — Darrington Press [en], 17/12 16:50
+  Transformation cards–a new mechanic in Daggerheart: Hope & Fear–are a surefire way to shake up your stories. Offering players both tantalizing new powers and nerve-wracking consequences is an excellent way […]
+  https://darringtonpress.com/daggerheart-dev-qa-transformations/
+- **Jetzt im Shop: Beyond the Wall – Der Thron der Eichenprinzessin** — System Matters (DE) [de], 17/12 18:28
+  Endlich ist es soweit – der langerwartete Erweiterungsband für Beyond the Wall ist da. Der Thron der Eichenprinzessin und andere Abenteuer bringt fantastische Völker in eure […] Der Beitrag Jetzt im Shop: Beyond the Wall – Der Thron der…
+  https://www.system-matters.de/357407/jetzt-im-shop-beyond-the-wall-der-thron-der-eichenprinzessin/
+- **Late Pledges for Cypher—Advanced! are open! 🐉 Evolved character options, genres, and rules inside Cypher…** — Monte Cook Games (Bluesky) [en], 18/12 01:15
+  https://bsky.app/profile/montecookgames.com/post/3n4vsyhbflt2a
+- **Tomorrow is your LAST DAY to get free shipping on orders over $100 in the Kobold Store! Hardcover you or your…** — Kobold Press (Bluesky) [en], 17/12 18:05
+  https://bsky.app/profile/koboldpress.com/post/3n4v2ynhppk2d
+- **Big things are coming to Starfinder Second Edition! We're bringing back some fan-favorite classes, and we…** — Paizo (Bluesky) [en], 17/12 18:00
+  https://bsky.app/profile/paizo.com/post/3n4v2osodci2n
+- **Curious on how transformations came to be in Daggerheart: Hope & Fear? Check out this new interview from our…** — Darrington Press (Bluesky) [en], 17/12 19:30
+  https://bsky.app/profile/darringtonpress.bsky.social/post/3n4v7pqbcbt2b
 
-## Sorties boutique (Ludum, Philibert) (1)
+## France : sorties et actualités (3)
 
-- **Cosmère - Les Marche-pierre - PDF** — Philibert (jeux de rôle) [fr], date inconnue
-  https://www.philibertnet.com/fr/don-t-panic-game/188353-cosmere-les-marche-pierre-pdf-9782376976509.html
+- **DERRIÈRE LE PARAVENT : NEWS, RESSOURCES ET ÉVÉNEMENTS DU MOIS DE DECEMBRE 2026** — Ludovox [fr], 18/12 07:00
+  Chers lecteurs rôlistes, la météo nous étonne tous les jours et il est l’heure de la chronique mensuelle sur l’actualité du JDR : comme chaque mois, j’évoque les sorties prévues ce mois-ci, une ou deux campagnes de financement…
+  https://ludovox.fr/derriere-le-paravent-news-ressources-et-evenements-du-mois-de-decembre-2026/
+- **Spectacle Role With Hope en public : spectacle de jeu de rôle immersif à Chartres, : billets, réservations, dates - jds.fr** — Google Actualités FR [fr], 17/12 18:37
+  Spectacle Role With Hope en public : spectacle de jeu de rôle immersif à Chartres, : billets, réservations, dates jds.fr
+  https://www.jds.fr/chartres/spectacles/theatre/role-with-hope-en-public-spectacle-de-jeu-de-role-immersif-1898033_A
+- **J.A. Bayona réalisera l'Attaque des Titans pour Warner Bros.** — Elbakin (fantasy et JdR) [fr], 18/12 06:32
+  Le studio Warner Bros. prépare une adaptation en prises de vues réelles du manga L'Attaque des Titans d'Hajime Isayama, dont la réalisation a été confiée à J.A. Bayona (L'Orphelinat, Jurassic World: Fallen Kingdom, Le Cercle des neiges,…
+  https://www.elbakin.net/news/1912/j-a-bayona-realisera-l-attaque-des-titans-pour-warner-bros
 
-## Actualités internationales (10)
+## Sorties boutique (Ludum, Philibert) (6)
 
-- **Samantha Soard joins Wizards of the Coast as Associate Game Designer for D&D** — EN World [en], 17/12 12:08
-  Soard was previously a freelance game designer.
-  https://www.enworld.org/threads/samantha-soard-joins-wizards-of-the-coast-as-associate-game-designer-for-d-d.721773/
-- **World of Warcraft Deep Dive - Warlock** — EN World [en], 17/12 11:58
-  The Warlock gains some new spells and new Eldritch Invocations.
-  https://www.enworld.org/threads/world-of-warcraft-deep-dive-warlock.721772/
-- **Twilight Sword: Lands of Radia** — Geek Native [en], 16/12 21:50
-  An honest look at Free League's Twilight Sword RPG and Lands of Radia: great sandbox worldbuilding, frog people, and Hope mechanics let down by unkillable PCs.
-  https://www.geeknative.com/249004/twilight-sword-lands-of-radia/
-- **Ich spiele mich selbst – Wege zur Selbstreflektion** — Teilzeithelden (DE) [de], 17/12 11:42
-  Sicher habt ihr diese Aussage schon mal gehört oder sogar selbst benutzt. “Eigentlich spiele ich mich selbst.” Egal ob Larp oder Pen & Paper: Das eigene Ich - nur in Fantasy-Kluft? Das kann funktionieren, aber eben auch gründlich schief…
-  https://www.teilzeithelden.de/2026/12/17/ich-spiele-mich-selbst-wege-zur-selbstreflektion/
-- **Michael Moorcock’s Elric hits your tabletop in Legends of Stormbringer RPG - Tabletop Gaming** — Google News EN [en], 17/12 13:46
-  Michael Moorcock’s Elric hits your tabletop in Legends of Stormbringer RPG Tabletop Gaming
-  https://www.tabletopgaming.co.uk/news/legends-of-stormbringer-rpg-michael-moorcock-elric/
-- **Del universo de Stranger Things a las reuniones entre amigos: por qué crecen los juegos de rol en Argentina - TotalMedios** — Google News ES [es], 17/12 03:00
-  Del universo de Stranger Things a las reuniones entre amigos: por qué crecen los juegos de rol en Argentina TotalMedios
-  https://www.totalmedios.com/nota/66189/del-universo-de-stranger-things-a-las-reuniones-entre-amigos-por-que-crecen-los-juegos-de-rol-en-argentina
-- **“Tempi di guerra”: il gioco di ruolo dedicato alla Resistenza nel lungomonte pisano - La Nazione** — Google News IT [it], 17/12 12:07
-  “Tempi di guerra”: il gioco di ruolo dedicato alla Resistenza nel lungomonte pisano La Nazione
-  https://www.lanazione.it/pisa/cronaca/tempi-di-guerra-il-gioco-di-ruolo-dedicato-alla-resistenza-nel-lungomonte-pisano-96a0d907
-- **Un Natale in Biblioteca, ad Asti una giornata con libri, letture e giochi di ruolo - La voce di Asti** — Google News IT [it], 17/12 05:55
-  Un Natale in Biblioteca, ad Asti una giornata con libri, letture e giochi di ruolo La voce di Asti
-  https://www.lavocediasti.it/2026/12/17/leggi-notizia/argomenti/cultura-10/articolo/un-natale-in-biblioteca-ad-asti-una-giornata-con-libri-letture-e-giochi-di-ruolo.html
-- **From the archives: Why Lord of the Rings D&D exists, according to its designer** — Wargamer [en], 17/12 11:55
-  Francesco Nepitello, designer of The One Ring tabletop RPG, explains how and why his game got a Dungeons and Dragons port.
-  https://www.wargamer.com/lord-of-the-rings-roleplaying/designer-interview
-- **One hour left to back Secrets of the Tome! A D&D book of spells, magic treasures, and ancient traditions all…** — EN World (Bluesky) [en], 17/12 15:01
-  https://bsky.app/profile/enworldrpg.bsky.social/post/3n4uqoyzngj2p
+- **Worlds of Gary Gygax Volume 10 - Gary Gygax’s Weyland Smith Giant Fun Catalog** — Philibert (jeux de rôle) [fr], date inconnue
+  https://www.philibertnet.com/fr/worlds-of-gary-gygax/188406-worlds-of-gary-gygax-volume-10-gary-gygaxs-weyland-smith-giant-fun-catalog-9781952379963.html
+- **Worlds of Gary Gygax Volume 9 - Gary Gygax’s Essential Places** — Philibert (jeux de rôle) [fr], date inconnue
+  https://www.philibertnet.com/fr/worlds-of-gary-gygax/188405-worlds-of-gary-gygax-volume-9-gary-gygaxs-essential-places-9781952379956.html
+- **Worlds of Gary Gygax Volume 8 - Gary Gygax’s Pantheons** — Philibert (jeux de rôle) [fr], date inconnue
+  https://www.philibertnet.com/fr/worlds-of-gary-gygax/188404-worlds-of-gary-gygax-volume-8-gary-gygaxs-pantheons-9781952379949.html
+- **Worlds of Gary Gygax Volume 7 - Gary Gygax’s Cosmos Builder** — Philibert (jeux de rôle) [fr], date inconnue
+  https://www.philibertnet.com/fr/worlds-of-gary-gygax/188403-worlds-of-gary-gygax-volume-7-gary-gygaxs-cosmos-builder-9781952379932.html
+- **Worlds of Gary Gygax Volume 6 - Gary Gygax’s Nation Builder** — Philibert (jeux de rôle) [fr], date inconnue
+  https://www.philibertnet.com/fr/worlds-of-gary-gygax/188402-worlds-of-gary-gygax-volume-6-gary-gygaxs-nation-builder-9781952379925.html
+- **Worlds of Gary Gygax Volume 5 - Gary Gygax’s Guide to Adventure Writing** — Philibert (jeux de rôle) [fr], date inconnue
+  https://www.philibertnet.com/fr/worlds-of-gary-gygax/188401-worlds-of-gary-gygax-volume-5-gary-gygaxs-guide-to-adventure-writing-9781952379918.html
 
-## Réseaux sociaux (Bluesky, Mastodon) (9)
+## Actualités internationales (12)
 
-- **🌞 Good morning # TTRPG friends! 🌞 Today's # TagDay hashtags are # TTRPGRising to host threads, share goals,…** — dice.camp #jdr [fr], 17/12 14:00
-  https://dice.camp/@thoughtpunks/117802011533388954
-- **Notre # podcast sur la boite de découverte du # jdr Donjons et Chatons est disponible sur # YouTube # ttrpgs…** — dice.camp #jdr [fr], 17/12 12:39
-  https://ludosphere.fr/@Romaric_Briand/117801690703079130
-- **Je repense au # JDR Knight de Antre Monde éditions et je me dis que plutôt que de faire un parallèle avec…** — dice.camp #jdr [fr], 17/12 10:00
-  https://eldritch.cafe/@Flo_Poulpy/117801067477097686
-- **A # PF2e conversion of my older # Pokemon # MagicItems , with a fusion of # Duraludon , # Lucario , #…** — dice.camp #ttrpg [en], 17/12 15:07
-  https://kind.social/@ForesterDesigns/117802275153608459
-- **The week as a list on a phone: a mark for each person, a count, and the night that's booked. That session is…** — dice.camp #ttrpg [en], 17/12 15:00
-  https://dice.camp/@Fateweaver/117802246055128284
-- **Free League's Twilight Sword gives GMs a clever Hope-versus-Despair campaign engine and frog people, though…** — dice.camp #ttrpg [en], 17/12 14:48
-  https://dice.camp/@geeknative/117802197355493294
-- **New Quest: haywire//mother! From Cypher Shorts Sci-fi Vol 1 (Cypher System). Alpha Crew arrives at Akara 7 to…** — dice.camp #ttrpg [en], 17/12 14:01
-  https://dice.camp/@busywyvern/117802014801900696
-- **How often does "we'll sneak past the guards" turn into a bloodbath for your party? #ttrpg #dnd #rpg #meme…** — dice.camp #ttrpg [en], 17/12 13:45
-  https://fed.brid.gy/r/https://bsky.app/profile/did:plc:7lxh3z26naoque24gblpyvcf/post/3n4umi7gw6d2e
-- **A Catfolk Explorer who Walks The Wasteland who seeks Justice Okay Cypher players, what Focus would you give…** — dice.camp #ttrpg [en], 17/12 13:35
-  https://dice.camp/@lostcompanypress/117801910391228702
+- **"These Hills and Hollers" takes players to the end of the line** — Rascal News [en], 18/12 06:42
+  An original narrative by NateyDanger, making his debut on The Bad Ideas channel, “These Hills and Hollers” is a tale soaked in atmosphere with strong themes of horror, mystery, and folklore.
+  https://www.rascal.news/these-hills-and-hollers-takes-players-to-the-end-of-the-line/
+- **D&D: The Freedom Domain Cleric Tries To Pin Down Mobility** — Bell of Lost Souls [en], 17/12 20:07
+  The Freedom Domain Cleric gets a rework in the latest Unearthed Arcana, as, ironically enough, the designers try to nail down “freedom.” The Freedom Domain Cleric is a popular D&D archetype that goes back at least a couple of editions.…
+  https://www.belloflostsouls.net/2026/12/dd-the-freedom-domain-cleric-tries-to-pin-down-mobility.html
+- **D&D: Five Ways To Make Combat Harder** — Bell of Lost Souls [en], 17/12 18:00
+  Want to make your fights harder? There are plenty of ways to turn up the difficulty without making it feel unfair. Here are five. PCs in D&D are notoriously resilient. At least once you get past level 1, where mostly what separates a PC…
+  https://www.belloflostsouls.net/2026/12/dd-five-ways-to-make-combat-harder.html
+- **D&D Team Hires ENNIE-Nominated Designer Jackson DiCarlo - Dungeons & Dragons Fanatics** — Google News EN [en], 17/12 16:53
+  D&D Team Hires ENNIE-Nominated Designer Jackson DiCarlo Dungeons & Dragons Fanatics
+  https://dungeonsanddragonsfan.com/dnd-team-hires-jackson-dicarlo/
+- **StatBlocks, chiusa con successo la prima Multitavolo Diffusa in Italia. “Il gioco di ruolo va forte anche in Provincia” - Key4biz** — Google News IT [it], 18/12 07:30
+  StatBlocks, chiusa con successo la prima Multitavolo Diffusa in Italia. “Il gioco di ruolo va forte anche in Provincia” Key4biz
+  https://www.key4biz.it/statblocks-chiusa-con-successo-la-prima-multitavolo-diffusa-in-italia-il-gioco-di-ruolo-va-forte-anche-in-provincia/595964/
+- **Epic Games Store svela il secondo gioco misterioso gratis delle feste: è un GDR post-apocalittico che simula la vita quotidiana - Notebookcheck.it** — Google News IT [it], 17/12 23:39
+  Epic Games Store svela il secondo gioco misterioso gratis delle feste: è un GDR post-apocalittico che simula la vita quotidiana Notebookcheck.it
+  https://www.notebookcheck.it/Epic-Games-Store-svela-il-secondo-gioco-misterioso-gratis-delle-feste-e-un-GDR-post-apocalittico-che-simula-la-vita-quotidiana.1482018.0.html
+- **All DnD classes and subclasses explained** — Wargamer [en], 17/12 16:53
+  All 13 Dungeons and Dragons classes play differently, but the best one? It's the one you're most excited to try next.
+  https://www.wargamer.com/dnd/classes
+- **Sfide Interpersonali 4: Trattiamoci Bene** — Dragons' Lair (IT) [it], 18/12 05:44
+  Articolo di Bille Boo del 03 febbraio 2022. Nell'episodio precedente ho iniziato a introdurvi il metodo che uso al mio tavolo per gestire le sfide sociali / interpersonali in D&D. In questo episodio continuo a farlo, e nel prossimo…
+  https://www.dragonslair.it/index.html/articles/sfide-interpersonali-4-trattiamoci-bene-r3293/
+- **Marvelowska Godzilla** — Polter.pl (PL) [pl], 18/12 07:19
+  Do gry fabularnej Marvel Multiverse RPG ukazał się suplement Godzilla Sourcebook umożliwiający wprowadzenie do rozgrywki ogromnych monstrów jak sam Król Potworów i jego liczni przeciwnicy. Oprócz tego w podręczniku znajdziemy między innymi…
+  https://polter.pl/Marvelowska-Godzilla-w106655?utm_source=rss&utm_medium=rss&utm_campaign=none
+- **Wybierz najbardziej oczekiwany erpeg 2027 roku** — Polter.pl (PL) [pl], 18/12 07:19
+  W serwisie ENWorld ruszyło głosowanie na najbardziej oczekiwany erpeg, jaki ma ukazać się w nadchodzącym roku. Wśród kandydatów są zarówno nowe edycje znanych systemów (jak 7th Sea i Tunnels & Trolls ) jak i zupełnie nowe produkcje.
+  https://polter.pl/Wybierz-najbardziej-oczekiwany-erpeg-2027-roku-w106654?utm_source=rss&utm_medium=rss&utm_campaign=none
+- **Córki Otchłani dostępne w przedsprzedaży** — Polter.pl (PL) [pl], 17/12 19:29
+  Jak informuje wydawnictwo Cubicle 7, podręcznik Daughters of the Abyss , dodatek do osadzonej w uniwersum Warhammera 40.000 gry fabularnej Imperium Maledictum , jest już dostępny w przedsprzedaży. Drukowaną wersję suplementu można zamawiać…
+  https://polter.pl/Corki-Otchlani-dostepne-w-przedsprzedazy-w106650?utm_source=rss&utm_medium=rss&utm_campaign=none
+- **Koniec koszmaru** — Polter.pl (PL) [pl], 17/12 19:28
+  Jak informuje wydawnictwo Hengal, wyczerpaniu uległ podręcznik podstawowy do gry fabularnej Liminal Horror . Na razie nie ma jeszcze informacji odnośnie jego ewentualnego dodruku.
+  https://polter.pl/Koniec-koszmaru-w106651?utm_source=rss&utm_medium=rss&utm_campaign=none
 
-## Communauté (Reddit) (3)
+## Réseaux sociaux (Bluesky, Mastodon) (13)
 
-- **Création et Technique • Arclyphe — garder le fil d’une campagne avec un MJ IA** — Casus NO (forum) [fr], 17/12 14:47
-  Bonjour à toutes et à tous, Je travaille sur Arclyphe, un prototype indépendant pour les personnes qui jouent sur plusieurs séances avec une IA comme meneur de jeu. Dans mes parties, je finis souvent par relire de vieux échanges pour trier…
-  https://www.casusno.fr/viewtopic.php?p=2342376#p2342376
-- **Actualités et Médias • Mise à jour de D'acier et de sang** — Casus NO (forum) [fr], 17/12 13:59
-  Petit cadeau de Noël pour les amateurs des Terres Extérieures : toutes les cartes du supplément D'acier et de sang ont été entièrement refaites ! Cette nouvelle version bénéficie d'une cartographie renouvelée, plus lisible et plus agréable…
-  https://www.casusno.fr/viewtopic.php?p=2342371#p2342371
-- **Hollow Earth Expedition (HEX)** — Orkenspalter (DE, forum) [de], 17/12 13:22
-  Ich liebäugle seit einiger Zeit mit diesem als pulpig angelegten Rollenspiel, dass in den 30er Jahren spielt und in dem man Abenteuer erlebt, Kämpfe bestreitet, und mit Geheimgesellschaften, Nazis und in der Hohlwelt auch Dinosauriern zu…
-  https://www.orkenspalter.de/index.php?thread/45894-hollow-earth-expedition-hex/
+- **This year our friends at the @glasscannonnetwork.bsky.social toured the US with Call of Cthulhu Live. And you…** — Chaosium (Bluesky) [en], 18/12 07:46
+  https://bsky.app/profile/chaosium.bsky.social/post/3n4witpyvmk2k
+- **DriveThruRPG has a new feature, a recap of the year’s bestselling titles. We've got five out of ten in 'Best…** — Chaosium (Bluesky) [en], 18/12 03:50
+  https://bsky.app/profile/chaosium.bsky.social/post/3n4w3ojqeis2k
+- **Les Chroniques de Nebomore - JDR https:// lcnjdr.itch.io/les-chroniques- de-nebomore-jdr # JdR** — dice.camp #jdr [fr], 18/12 06:00
+  https://ludosphere.fr/@Willie/117805784776675289
+- **Comment intégrer des jours fériés à vos parties de # jdr ? Connie Thomson, alias Ariel Ranx, nous propose…** — dice.camp #jdr [fr], 17/12 19:00
+  https://ludosphere.fr/@ptgptb/117803190236202889
+- **Partie droite (dos de la brochure) faite... Me reste à décider ce que je place à gauche de la légende.…** — dice.camp #jdr [fr], 17/12 18:45
+  https://ludosphere.fr/@ilanthar/117803131490635395
+- **Une petite vidéo pour faire le point sur l'activité d'Empyreal avant les fêtes ! # JDR # JeuDeRôle #…** — dice.camp #jdr [fr], 17/12 18:20
+  https://toot.portes-imaginaire.org/@PirouEmpyreal/117803034240492772
+- **a bit late to the party, but i just late pledged the "core & expansion digital" tier of the monsters & more /…** — dice.camp #ttrpg [en], 18/12 09:35
+  https://mastodon.world/@marcueberall/117806630701554499
+- **Letzter Tag! Ihr wünscht euch noch was von Plotbunny Games für die Feiertage? Zum Beispiel unsere…** — dice.camp #ttrpg [en], 18/12 09:17
+  https://mastodon.pnpde.social/@plotbunnygames/117806558390534293
+- **The good thing about overbooked # ttrpg conventions is that you can start a rather weird game, and you'll…** — dice.camp #ttrpg [en], 18/12 09:14
+  https://tilde.zone/@mhd/117806549212762483
+- **Dolmenwood Session 5: Lankshorn — Lazy RPG Prep: Sly Flourish Podcast https:// slyflourish.podbean.com/e/dolm…** — dice.camp #ttrpg [en], 18/12 07:45
+  https://chirp.enworld.org/@slyflourish/117806196714458615
+- **Hammondal builds itself in knots and layers, and that means I revisit nearly every NPC in multiple contexts.…** — dice.camp #ttrpg [en], 18/12 04:30
+  https://dice.camp/@SJohnRoss/117805431210528081
+- **Goodman Games and Wizards of the Coast are releasing a new Dungeons & Dragons 5.5E edition of the classic…** — dice.camp #ttrpg [en], 18/12 03:14
+  https://dice.camp/@DnDFanatics/117805131937043076
+- **Rendez-vous à 20h30 pour notre live de Noël ! Quizz et cadeaux, un joli moment dans notre bulle à nous, les…** — Rôliste TV (Bluesky) [fr], 17/12 18:18
+  https://bsky.app/profile/rolistetv.bsky.social/post/3n4v3pb74cc2i
