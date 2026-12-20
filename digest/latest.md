@@ -1,57 +1,76 @@
-# Veille JdR brute du 2026-12-19
+# Veille JdR brute du 2026-12-20
 
-17 nouveaux éléments. Résumés dans la langue d'origine : à traduire. ⚠IA = le texte mentionne l'IA (à vérifier : peut être une annonce « sans IA »).
+27 nouveaux éléments. Résumés dans la langue d'origine : à traduire. ⚠IA = le texte mentionne l'IA (à vérifier : peut être une annonce « sans IA »).
 
-## Annonces des éditeurs (4)
+## Annonces des éditeurs (5)
 
-- **One Shot Crawl "DEATH'S LAIR" [Free]** — itch.io jeux papier (nouveautés) [en], 19/12 14:23
-  Pocket Random Dungeon Crawler
-  https://tinypaperquest.itch.io/one-shot-crawl-deaths-lair
-- **RPG Christmas Market / RPG-Weihnachtsmarkt [Free]** — itch.io jeux papier (nouveautés) [en], 19/12 11:14
-  five Christmas themed ttrpg ideas / fünf weihnachtliche Rollenspielideen
-  https://wanda77.itch.io/rpg-christmas-market-rpg-weihnachtsmarkt
-- **3:33 AM — Solo Night Shift at the Diner [$7.99]** — itch.io jeux papier (nouveautés) [en], 19/12 09:47
-  Nobody eats alone on your night shift. 30 nights, 36 guests, one mystery at 3:33. Play 3 nights free in your browser.
-  https://shane168.itch.io/333-am-solo-night-shift-at-the-diner
-- **Have you thought about GMing, but haven’t quite taken the plunge? New Gamemaster Month 2027 is right around…** — Monte Cook Games (Bluesky) [en], 19/12 14:15
-  https://bsky.app/profile/montecookgames.com/post/3n4zp3bvu2d2b
+- **Hernhausen is a small village downriver from Talagaad, patronised by merchants looking for a cheap way to…** — Cubicle 7 (Bluesky) [en], 19/12 17:34
+  https://bsky.app/profile/cubicle7games.bsky.social/post/3n5225w4avi2d
+- **LATE PLEDGES now open! Don't miss your chance to get everything we're making for Between Earth & Sky: the…** — Monte Cook Games (Bluesky) [en], 20/12 00:14
+  https://bsky.app/profile/montecookgames.com/post/3n52qkiriak25
+- **Big Upgrades to the Cypher Character Builder are HERE 🚀 🐲 🎲 A plethora of new, FREE features! Build campaigns…** — Monte Cook Games (Bluesky) [en], 19/12 19:44
+  https://bsky.app/profile/montecookgames.com/post/3n52bgopp752j
+- **The first Kickstarter launch of 2027 from Kobold Press is Dark Halls, an all-new Crawler's Codex, Game…** — Kobold Press (Bluesky) [en], 19/12 21:30
+  https://bsky.app/profile/koboldpress.com/post/3n52hez7n3s2d
+- **There's one day left to subscribe and be the first to get a FREE PDF for Pathfinder Lost Omens The Unseen…** — Paizo (Bluesky) [en], 19/12 18:30
+  https://bsky.app/profile/paizo.com/post/3n525c3xzwd2y
 
-## Actualités internationales (4)
+## France : sorties et actualités (1)
 
-- **News Digest for December 19, 2026** — EN World [en], 19/12 10:58
-  Vote for the Most Anticipated TTRPG of 2027, Goodman Games announces Against the Cult of the Reptile God remake, Free League has details on Legends of Stormbringer, and more!
-  https://www.enworld.org/threads/news-digest-for-december-19-2026.721801/
-- **Routinely Itemised: RPG #392** — Geek Native [en], 18/12 23:09
-  Blood on the Clocktower backlash, Paradox Interactive's White Wolf AI plans, WotC hiring, and EXODUS Traveler's Handbook in Routinely Itemised #392.
-  https://www.geeknative.com/249265/routinely-itemised-rpg-392/
-- **What Wizards of the Coast’s back-to-back designer hires reveal about the 2027 D&D pipeline** — Geek Native [en], 18/12 21:13
-  Wizards of the Coast hired Jackson DiCarlo and Samantha Soard for Dungeons & Dragons. Here is what their credits signal for the 2027 RPG slate.
-  https://www.geeknative.com/249258/what-wizards-of-the-coasts-back-to-back-designer-hires-reveal-about-the-2027-dd-pipeline/
-- **Monster und Mainframes (Barbara Truelove) – Die Reise wird in Kürze fortgesetzt, bitte bleiben Sie so lange am Leben (Kurzcheck)** — Teilzeithelden (DE) [de], 19/12 10:33
-  Mit Monster und Mainframes verfrachtet Barbara Truelove die klassische Schauerliteratur kurzerhand ins Weltall. Zwei leicht überforderte Schiffs-KIs, blutrünstige Vampire und eine denkbar ungewöhnliche Crew sorgen für eine ebenso absurde…
-  https://www.teilzeithelden.de/2026/12/19/monster-und-mainframes-barbara-truelove-die-reise-wird-in-kuerze-fortgesetzt-bitte-bleiben-sie-so-lange-am-leben-kurzcheck/
+- **#CarteFranceAuteursJdR 🗺 Tu crées du Jeu de Rôle ? 👀 👉 Il existe une carte pour te rendre visible ! 📍…** — FFJdR (Bluesky) [fr], 20/12 09:10
+  https://bsky.app/profile/ffjdr.bsky.social/post/3n53oivc2pt2b
 
-## Réseaux sociaux (Bluesky, Mastodon) (8)
+## Actualités internationales (7)
 
-- **BTW, earlier this year several of us had great fun playing a game of Credo at the very site of the First…** — Chaosium (Bluesky) [en], 19/12 12:10
-  https://bsky.app/profile/chaosium.bsky.social/post/3n4zi33lknk2u
-- **Sixteen Call of Cthulhu scenarios by seventeen creators, in two discounted bundles. 60% off until January…** — Chaosium (Bluesky) [en], 19/12 11:04
-  https://bsky.app/profile/chaosium.bsky.social/post/3n4zeg2nvxk2k
-- **Countdown timer is online on @ wfgWorkshop backerkit page! Less than a month before launch! Let's give Wouter…** — dice.camp #ttrpg [en], 19/12 14:15
-  https://chirp.enworld.org/@Raznag/117813395249193681
-- **Come explore a large random selection of forever open source # TTRPG resources, from games to SRDs to art and…** — dice.camp #ttrpg [en], 19/12 14:05
-  https://dice.camp/@thoughtpunks/117813353044308017
-- **New Quest: scorpion’s tail! From More Prepared! The Expanded Collection of One-Shot Adventures (Tales of the…** — dice.camp #ttrpg [en], 19/12 14:00
-  https://dice.camp/@busywyvern/117813336317618298
-- **Saturday, so show off. Games, maps, zines, actual plays, whatever you've been making. Link it below and boost…** — dice.camp #ttrpg [en], 19/12 13:52
-  https://dice.camp/@Fateweaver/117813301769478607
-- **We're doing some more drawing today! We need to work on our Sun Elven pictograms that eventually become the…** — dice.camp #ttrpg [en], 19/12 13:30
-  https://mstdn.social/@gacorley/117813217240884311
-- **Sulphuric smoke roiled off the demon as it peered into my game room. “There are but four humans there! Your…** — dice.camp #ttrpg [en], 19/12 13:03
-  https://dice.camp/@SubplotKudzu/117813111840966882
+- **World of Warcraft Deep Dive - Gathering Professions** — EN World [en], 19/12 14:41
+  The World of Warcraft book has a detailed list of professions, including five gathering professions.
+  https://www.enworld.org/threads/world-of-warcraft-deep-dive-gathering-professions.721806/
+- **Nominate your favourite TTRPG podcast(s)** — EN World [en], 19/12 12:09
+  We haven't done this in a while! Using the form linked below, please nominate your favourite TTRPG podcasts.
+  https://www.enworld.org/threads/nominate-your-favourite-ttrpg-podcast-s.721802/
+- **JAMS!, a Game of Fast-Paced Punk Band Chaos** — Rascal News [en], 19/12 15:36
+  A rules-lite game about a punk band going on their first tour and causing havoc.
+  https://www.rascal.news/jams-a-game-of-fast-paced-punk-band-chaos/
+- **D&D: The Subclasses Of 2026 Reveal An Interesting Trend** — Bell of Lost Souls [en], 19/12 19:00
+  Three big releases have come and gone this year, bringing with them 24 official new subclasses, all of which outline a trend in WotC’s design. 2026 has been a big year for D&D. Not only did it hit the ground running at Gen Con this year,…
+  https://www.belloflostsouls.net/2026/12/dd-the-subclasses-of-2026-reveal-an-interesting-trend.html
+- **RPG: The Complete Dune RPG Digital Megabundle Gets You All Of Dune** — Bell of Lost Souls [en], 19/12 15:00
+  Hey, listen, if that Fremen War Chant song is stuck in your head, you might just want to check out the Complete Dune RPG Digital Megabundle. Dune 3 is upon us, and with it come Lisan Al-Gaib reaction GIFs enough to resand the surface of…
+  https://www.belloflostsouls.net/2026/12/rpg-the-complete-dune-rpg-digital-megabundle-gets-you-all-of-dune.html
+- **Phantasy Star: il GDR di SEGA usciva il 20 dicembre 1987 - www.naturalborngamers.it** — Google News IT [it], 20/12 08:00
+  Phantasy Star: il GDR di SEGA usciva il 20 dicembre 1987 www.naturalborngamers.it
+  https://www.naturalborngamers.it/phantasy-star-usciva-oggi-20-dicembre/
+- **Pragnienie, przygoda, pułapka** — Polter.pl (PL) [pl], 19/12 23:00
+  W momencie, gdy piszę te słowa, do premiery podręczników podstawowych do polskiej edycji Starego Świata pozostało jeszcze nieco czasu, ale już przed ich wydaniem firma Copernicus Corporation wprowadziła...
+  https://polter.pl/Warhammer-the-Old-World-Pragnienie-trzech-c33769?utm_source=rss&utm_medium=rss&utm_campaign=none
 
-## Communauté (Reddit) (1)
+## Réseaux sociaux (Bluesky, Mastodon) (14)
 
-- **Discussions JDR • Projets et envie pour 2027** — Casus NO (forum) [fr], 19/12 11:01
-  Hello, Je me retiens depuis quelques jours de vous poser la question de comment vous voyez votre année Rôliste 2027, mais là, j'tiens plus en voyant les trucs popper de partout. Pour cette année 2027, je vais être : Plutôt MJ ou PJ ou les…
-  https://www.casusno.fr/viewtopic.php?p=2342701#p2342701
+- **Folklorists, the coming game we announced at Chaosium Con EU earlier this year, is NatOne Magazine's's #1…** — Chaosium (Bluesky) [en], 20/12 02:39
+  https://bsky.app/profile/chaosium.bsky.social/post/3n52yndoras2u
+- **🎲 Nouveau scénario pour Tecumah Gulch « Le fourgon cellulaire » par sammael.fr Le scénario n'est pas de moi,…** — dice.camp #jdr [fr], 20/12 08:15
+  https://toot.portes-imaginaire.org/@scenariotheque/117817639714179826
+- **🪪 Nouvelle feuille de personnage pour Tecumah Gulch « Tecumah Gulch : feuille de personnage modifable » par…** — dice.camp #jdr [fr], 20/12 08:15
+  https://toot.portes-imaginaire.org/@scenariotheque/117817639466506279
+- **Les Noces de Malverny https:// kergankergan.itch.io/les-noces -de-malverny # JdR** — dice.camp #jdr [fr], 20/12 06:00
+  https://ludosphere.fr/@Willie/117817109426820283
+- **[LudoVox] "DERRIÈRE LE PARAVENT : NEWS, RESSOURCES ET ÉVÉNEMENTS DU MOIS DE DECEMBRE 2026" https://…** — dice.camp #jdr [fr], 19/12 18:29
+  https://oc.todon.fr/@LeTom/117814394096969644
+- **Nous avons terminé notre campagne de Degenesis il y a deux semaines. C'est parti pour un Post-Mortem ! On…** — dice.camp #jdr [fr], 19/12 15:38
+  https://mastodon.xyz/@anubisvladtepas/117813720091089737
+- **Khamiila Core Subsector Core 1912 Allegiance: Unknown System: M0 V Red Dwarf (Main Sequence) 2 Gas Giants — 1…** — dice.camp #ttrpg [en], 20/12 08:06
+  https://dice.camp/@deinol/117817604032499314
+- **What Me Do? One of the biggest concerns that game masters (GM) have is how much freedom their player…** — dice.camp #ttrpg [en], 20/12 07:00
+  https://asptopia343230824.wordpress.com/2026/12/20/what-me-do/
+- **Facebook sucked me back in this morning, because someone posted a Hot Take on the # Maztica campaign setting…** — dice.camp #ttrpg [en], 20/12 05:36
+  https://mementomori.social/@juergen_hubert/117817014608093424
+- **Been working on a Traveller 5 character generator utility. Got 6 out of 13 careers handled, but of course…** — dice.camp #ttrpg [en], 20/12 03:39
+  https://dice.camp/@deinol/117816554909367941
+- **I think the writer of this has clearly played TTRPG games https:// youtube.com/shorts/il8qvVUouW0 # TTRPG** — dice.camp #ttrpg [en], 20/12 02:34
+  https://dice.camp/@Da_Gut/117816300961054677
+- **Alternate # QuestionOfTheDay what's your favourite overrated fictional character? So somebody you think is…** — dice.camp #ttrpg [en], 20/12 01:37
+  https://urusai.social/@ami_angelwings/117816074273155876
+- **# CarteFranceAuteursJdR 🗺 La FFJdR propose une carte dédiée aux auteur·ices de Jeu de Rôle, pour faciliter…** — dice.camp #jeuderole [fr], 20/12 09:10
+  https://toot.portes-imaginaire.org/@FFJdR/117817858049399454
+- **[Publication] L’Aventure tout de suite ! Ton Père Noël secret a encore frappé... Un # jeuderole de 12 pages…** — dice.camp #jeuderole [fr], 19/12 18:06
+  https://ludosphere.fr/@Thomas_Munier/117814301218253019
