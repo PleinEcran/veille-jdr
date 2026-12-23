@@ -1,124 +1,127 @@
-# Veille JdR brute du 2026-12-22
+# Veille JdR brute du 2026-12-23
 
-41 nouveaux éléments. Résumés dans la langue d'origine : à traduire. ⚠IA = le texte mentionne l'IA (à vérifier : peut être une annonce « sans IA »).
+49 nouveaux éléments. Résumés dans la langue d'origine : à traduire. ⚠IA = le texte mentionne l'IA (à vérifier : peut être une annonce « sans IA »).
 
-## Annonces des éditeurs (13)
+## Annonces des éditeurs (15)
 
-- **RESERVOIR: All the Flesh Edition [$10.00]** — itch.io jeux papier (nouveautés) [en], 22/12 15:37
-  A Horror Puzzle Dungeon for Shadowdark
-  https://cameronmaas.itch.io/reservoir-all-the-flesh-edition
-- **The Last Mail Before Christmas [Free]** — itch.io jeux papier (nouveautés) [en], 22/12 15:39
-  A free solo game in your browser or on one printed sheet: one lamp, two dice and letters nobody can deliver.
-  https://littledungeons.itch.io/last-mail-before-christmas
-- **The Night Sorting Office: Solo Journaling [0% Off] [$4.00]** — itch.io jeux papier (nouveautés) [en], 22/12 15:24
-  52 undeliverable letters, one lamp, seven nights. A quiet solo game with cards and a die.
-  https://littledungeons.itch.io/the-night-sorting-office
-- **The Tide Index | 10 Solo Logic Puzzles in an Orbital Museum [$3.99]** — itch.io jeux papier (nouveautés) [en], 22/12 15:21
-  Solve ten original printable deduction puzzles with only a pencil and paper.
-  https://meridianlumastudio.itch.io/the-tide-index
-- **The Resin Road [20% Off] [$4.00]** — itch.io jeux papier (nouveautés) [en], 22/12 14:45
-  A solo journaling game of trade and starlight on the ancient Incense Route
-  https://ninthknot.itch.io/the-resin-road
-- **Twelve Winter Nights: Solo Roll & Write [0% Off] [$3.00]** — itch.io jeux papier (nouveautés) [en], 22/12 14:47
-  Two dice, a pencil, a picture in the stars. 12 printable sheets for one player.
-  https://littledungeons.itch.io/twelve-winter-nights
-- **Christmas Dinner Secret Missions [$4.99]** — itch.io jeux papier (nouveautés) [en], 22/12 14:31
-  60 secret mission cards for the Christmas dinner table. Ages 6+. Printable PDF, US Letter + A4.
-  https://vivaminima.itch.io/christmas-dinner-secret-missions
-- **Friendsmas Secret Missions [$4.99]** — itch.io jeux papier (nouveautés) [en], 22/12 14:18
-  60 secret mission cards that run in the background of your party. Teens + adults. Printable PDF.
-  https://vivaminima.itch.io/friendsmas-secret-missions
-- **The Lantern Oracle — Solo RPG Toolkit [$7.99]** — itch.io jeux papier (nouveautés) [en], 22/12 13:59
-  An offline oracle, generators, dice & journal for solo roleplaying — one file, no account, play anywhere.
-  https://lantern-and-ledger.itch.io/the-lantern-oracle-solo-rpg-toolkit
-- **SMPL [Free]** — itch.io jeux papier (nouveautés) [en], 22/12 13:15
-  a Simple 2d6 RPG engine
-  https://toucantsam.itch.io/smpl
-- **👽 We've teamed up with the wonderful Peachy to play XCOM: The Miniatures Game! @peachytips.bsky.social Full…** — Modiphius (Bluesky) [en], 22/12 16:03
-  https://bsky.app/profile/modiphius.bsky.social/post/3n5bgj4a3sw2j
-- **🐉 Dragonbane revient bientôt en stock ! Un jeu de rôle complet, une campagne, des dés et des silhouettes pour…** — Arkhane Asylum (Bluesky) [fr], 22/12 11:39
-  https://bsky.app/profile/arkhaneasylum.bsky.social/post/3n5axpytahs2g
-- **C’est avec grand plaisir qu’Open Sesame Games vous annonce sa collaboration avec l’auteur de Stabat Mater,…** — Open Sesame Games (Bluesky) [fr], 22/12 12:04
-  https://bsky.app/profile/o-pensesamegames.bsky.social/post/3n5az5escyu2o
+- **Last Post to the Interior — a solo map-drawing journaling game [$5.00]** — itch.io jeux papier (nouveautés) [en], 23/12 09:32
+  Six stops into the dark: draw the route, sort the parcels, collect the postmarks.
+  https://saltandsignalstudio.itch.io/last-post-to-the-interior
+- **The Lighthouse Keeper's Log — a solo journaling RPG [$7.00]** — itch.io jeux papier (nouveautés) [en], 23/12 06:13
+  Seven nights alone in a lighthouse: roll the weather, tend the lamp, write one honest page a night.
+  https://saltandsignalstudio.itch.io/the-lighthouse-keepers-log-a-solo-journaling-rpg
+- **Witch aiding magical little critters journaling rpg [Free]** — itch.io jeux papier (nouveautés) [en], 23/12 04:37
+  Help little magical critters to new a safe places to live
+  https://tyhulse.itch.io/witch-aiding-magical-little-critters-journaling-rpg
+- **The Midnight Clock: a free one-page solo dungeon [Free]** — itch.io jeux papier (nouveautés) [en], 23/12 04:34
+  It has been 11:59 for three hours. A free New Year's Eve dungeon for one player, one d6 and a pencil.
+  https://cozyborough.itch.io/the-midnight-clock
+- **THE D20 PRISON [Free]** — itch.io jeux papier (nouveautés) [en], 23/12 02:13
+  dice as dungeon
+  https://vycos.itch.io/the-d20-prison
+- **Left Luggage at Wrenfold Junction [20% Off] [$5.60]** — itch.io jeux papier (nouveautés) [en], 23/12 02:33
+  A print-and-play solo mystery. A suitcase was left at Wrenfold Junction — follow the evidence and name who took it.
+  https://olivelleprints.itch.io/left-luggage
+- **The Seven Miracles of Saint Gibbe [Free]** — itch.io jeux papier (nouveautés) [en], 23/12 02:04
+  An abbey cat has nine lives to commit all seven deadly sins. A solo dice game.
+  https://inner-alchemy-games.itch.io/the-seven-miracles-of-saint-gibbe
+- **Crossings & Terrains [Free]** — itch.io jeux papier (nouveautés) [en], 23/12 02:19
+  Roll your path. Beat the clock. Survive the dungeon.
+  https://christiandavidjogos.itch.io/crossings-terrains
+- **Travessias e Terrenos (Português) [Free]** — itch.io jeux papier (nouveautés) [en], 23/12 02:09
+  Um Dungeon Crawl Roll & Write Print-and-Play
+  https://christiandavidjogos.itch.io/travessias-e-terrenos-portugus
+- **Our quickest build-with-me yet? Heroic Roman Legionnaire included in the Cohors Cthulhu: Tactics - Prologue…** — Modiphius (Bluesky) [en], 22/12 18:05
+  https://bsky.app/profile/modiphius.bsky.social/post/3n5bnc4b5xx26
+- **Looking to dive into a new tabletop RPG or expand your existing adventures? We’ve got you covered! Our…** — Cubicle 7 (Bluesky) [en], 22/12 16:19
+  https://bsky.app/profile/cubicle7games.bsky.social/post/3n5bheoeqgv2d
+- **"Fleshed-out cultures (I am a sucker for good world building), plenty of mysteries to explore, and fun…** — Monte Cook Games (Bluesky) [en], 22/12 20:30
+  https://bsky.app/profile/montecookgames.com/post/3n5bvfpmdx52a
+- **The countdown to the holiday continues, have you finished all your shopping? Find us on Amazon for any last…** — Kobold Press (Bluesky) [en], 22/12 19:26
+  https://bsky.app/profile/koboldpress.com/post/3n5bru47dck2g
+- **From brand new spirits to spells of old, the new Pathfinder Lost Omens The Unseen World has a little bit of…** — Paizo (Bluesky) [en], 22/12 22:00
+  https://bsky.app/profile/paizo.com/post/3n5c2gjjnxa2x
+- **The campaign may be over, but it's better late than never, right? Get 13 Omens by late pledging on…** — Paizo (Bluesky) [en], 22/12 17:00
+  https://bsky.app/profile/paizo.com/post/3n5bjobjo5z2p
 
-## Sorties boutique (Ludum, Philibert) (2)
+## Sorties boutique (Ludum, Philibert) (6)
 
-- **Cowboy Bebop - Livre de base - PDF** — Philibert (jeux de rôle) [fr], date inconnue
-  https://www.philibertnet.com/fr/don-t-panic-game/188588-cowboy-bebop-livre-de-base-pdf.html
-- **Cowboy Bebop - Ecran du meneur - PDF** — Philibert (jeux de rôle) [fr], date inconnue
-  https://www.philibertnet.com/fr/don-t-panic-game/188586-cowboy-bebop-ecran-du-meneur-pdf-9782376974680.html
+- **Dungeon Crawl Classics - 3P N°02 : Le Vertbois du Petit Peuple Souverain** — Ludum (nouveaux JdR) [fr], date inconnue
+  https://www.ludum.fr/fantasy/dungeon-crawl-classics-3p-n-02-le-vertbois-du-petit-peuple-souverain-16967
+- **Dungeon Crawl Classics - 3P N°03 : 101 Rencontres Urbaines** — Ludum (nouveaux JdR) [fr], date inconnue
+  https://www.ludum.fr/fantasy/dungeon-crawl-classics-3p-n-03-101-rencontres-urbaines-16968
+- **Dungeon Crawl Classics - 3P N°01 : Étrange Nuit à l'Auberge La Pinte et le Poney** — Ludum (nouveaux JdR) [fr], date inconnue
+  https://www.ludum.fr/fantasy/dungeon-crawl-classics-3p-n-01-etrange-nuit-a-l-auberge-la-pinte-et-le-poney-16966
+- **Sans Cœur (édition en noir et blanc)** — Philibert (jeux de rôle) [fr], date inconnue
+  https://www.philibertnet.com/fr/les-jdrs-stand-alone/188615-sans-coeur-edition-en-noir-et-blanc-9782494351028.html
+- **Lore & Legacy - L'Écho Éthérique : Almanach 2026** — Philibert (jeux de rôle) [fr], date inconnue
+  https://www.philibertnet.com/fr/lore-legacy/188613-lore-legacy-l-echo-etherique-almanach-2026-9782494351103.html
+- **Sans Cœur (édition en couleurs)** — Philibert (jeux de rôle) [fr], date inconnue
+  https://www.philibertnet.com/fr/les-jdrs-stand-alone/188612-sans-coeur-edition-en-couleurs-9782494351011.html
 
-## Actualités internationales (15)
+## Actualités internationales (10)
 
-- **D&D Beyond releases errata for D&D Beyond Drops content** — EN World [en], 22/12 11:43
-  Over a dozen pieces of content were adjusted.
-  https://www.enworld.org/threads/d-d-beyond-releases-errata-for-d-d-beyond-drops-content.721836/
-- **You can get miniatures from the 1980s D&D cartoon!** — EN World [en], 22/12 10:10
-  The heroes and villains of the 1980s Dungeons & Dragons cartoon will be available as metal miniatures in February 2027.
-  https://www.enworld.org/threads/you-can-get-miniatures-from-the-1980s-d-d-cartoon.721832/
-- **Draw Steel’s virtual tabletop is at the center of a generative AI dispute** ⚠IA — Rascal News [en], 22/12 14:15
-  MCDM and DMHub claimed that the Codex VTT is not vibecoded.
-  https://www.rascal.news/draw-steels-virtual-tabletop-is-at-the-center-of-a-generative-ai-dispute/
-- **How Strata Weaver turns existing fantasy maps into living worlds with zero generative AI** ⚠IA — Geek Native [en], 21/12 21:36
-  Strata Weaver v1.0 simulates 365-day weather, A* travel, and faction ecology on existing RPG maps without LLMs, plus a Foundry VTT bridge.
-  https://www.geeknative.com/249448/how-strata-weaver-turns-existing-fantasy-maps-into-living-worlds-with-zero-generative-ai/
-- **Beyond Common: Five Languages for Your Table brings phrasebooks and custom fonts to fantasy RPGs** — Geek Native [en], 21/12 21:08
-  Five pocket RPG language guides, custom script fonts, and handouts headline Beyond Common on Kickstarter ahead of its January 2027 deadline.
-  https://www.geeknative.com/249443/beyond-common-five-languages-for-your-table-brings-phrasebooks-and-custom-fonts-to-fantasy-rpgs/
-- **Sirius Dice turns the 1980s Dungeons & Dragons cartoon into $79.99 metal miniatures** — Geek Native [en], 21/12 20:13
-  Sirius Dice plans two antique metal Dungeons & Dragons animated series miniature sets for February 2027 at $79.99 each, featuring Heroes and Villains lineups.
-  https://www.geeknative.com/249434/sirius-dice-turns-the-1980s-dungeons-dragons-cartoon-into-79-99-metal-miniatures/
-- **D&D: Five Ways To Deal With Too Many Players** — Bell of Lost Souls [en], 22/12 16:00
-  Believe it or not, it’s entirely possible to have too many people to play D&D. And yeah, sometimes your lobster can be too buttery. There is actually such a thing as having too many people wanting to play D&D with you. Sure, it’s a…
-  https://www.belloflostsouls.net/2026/12/dd-five-ways-to-deal-with-too-many-players.html
-- **This indie TTRPG lets you change the fate of the world with shadow puppets - Wargamer** — Google News EN [en], 22/12 15:38
-  This indie TTRPG lets you change the fate of the world with shadow puppets Wargamer
-  https://news.google.com/rss/articles/CBMib0FVX3lxTE1QdmJyZWFFTTE2ZzhKelRTQ1dHRm54YkhoaTMxMzZlOWZCejR5VUhtMnNhRzZ1eVV3MmpJZFBuVWtHeDRqMU1qRE1MckhhQ0N3X0U1QUZCMTRVX1NjRlVIdGJXeWRMNzY5UTR0aXRERQ?oc=5
-- **Dungeons & Dragons Drops Free Download For The Holidays, No Subscription Needed - IMDb** — Google News EN [en], 22/12 10:56
-  Dungeons & Dragons Drops Free Download For The Holidays, No Subscription Needed IMDb
-  https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1tNW9qSkgza2U4d3FjT05YZlF6djl2ZnhHSHBoV2RPR0g3cTgzVTZkRS04cnY1RlNaYTR5UGtiSG5CeEFuZEM5djlLRmxadS01RDhXY3pGNWpsVmpqMFJZSW1rUnM4U0E?oc=5
-- **World Smith Shares Prep Resources for Holiday D&D One-Shots - Big News Network.com** — Google News EN [en], 22/12 14:44
-  World Smith Shares Prep Resources for Holiday D&D One-Shots Big News Network.com
-  https://www.bignewsnetwork.com/news/279518862/world-smith-shares-prep-resources-for-holiday-dd-one-shots
-- **This indie TTRPG lets you change the fate of the world with shadow puppets** — Wargamer [en], 22/12 15:38
-  Mace of the Monkey King is a self-contained TTRPG and campaign in an industrial-age fantasy world inspired by Southeast Asian myth.
-  https://www.wargamer.com/tabletop-rpgs/mace-of-the-monkey-king
-- **Winter adventures in D&D - how to make tundra survival truly terrifying** — Wargamer [en], 22/12 12:46
-  Here’s how to turn an expedition into a frozen landscape into an epic struggle for survival your Dungeons and Dragons players won’t ever forget.
-  https://www.wargamer.com/dnd/adventures-in-ice
-- **From the archives: 6 things the D&D movie gets wrong about Dungeons and Dragons** — Wargamer [en], 22/12 10:39
-  The Dungeons and Dragons movie, Honor Among Thieves, is a real tabletop RPG romp – but it gets more than a few 5e rules wrong.
-  https://www.wargamer.com/dnd/movie-mistakes
-- **World of Warcraft Deep Dive - Production Professions #ttrpg #dnd https://twp.ai/Ilxv4C** — EN World (Bluesky) [en], 22/12 15:21
-  https://bsky.app/profile/enworldrpg.bsky.social/post/3n5be5vlrak2e
-- **In 2027 it's time for Steel & Skill: The Complete Fighter's Field Guide #ttrpg #dnd https://twp.ai/Ilxv4G** — EN World (Bluesky) [en], 22/12 14:03
-  https://bsky.app/profile/enworldrpg.bsky.social/post/3n5b7sbegbi2x
+- **2026 Wrapped: Chase Taylor-Carter** — Rascal News [en], 22/12 17:00
+  Out of the frying pan.
+  https://www.rascal.news/2026-wrapped-chase-taylor-carter/
+- **D&D: The Imaskarcanist Gets An Irradiant Update In The New UA** — Bell of Lost Souls [en], 22/12 20:20
+  The last of the updated Underdark Options 3 Unearthed Arcana is an updated Imaskarcanist Wizard. Now with more explosions. In the Underdark, the Deep Imaskari are rearing their heads to once more be a problem for all of Faerun. Though now,…
+  https://www.belloflostsouls.net/2026/12/dd-the-imaskarcanist-gets-an-irradiant-update-in-the-new-ua.html
+- **Dazzling Dungeon Decks Has Three Sets To Prompt TTRPG Actions - Bleeding Cool News** — Google News EN [en], 23/12 03:42
+  Dazzling Dungeon Decks Has Three Sets To Prompt TTRPG Actions Bleeding Cool News
+  https://bleedingcool.com/games/dazzling-dungeon-decks-has-three-sets-to-prompt-ttrpg-actions/
+- **Cyberpunk Red TTRPG Releases Free 12 Days of Progmas Content - Bleeding Cool News** — Google News EN [en], 23/12 00:42
+  Cyberpunk Red TTRPG Releases Free 12 Days of Progmas Content Bleeding Cool News
+  https://bleedingcool.com/games/cyberpunk-red-ttrpg-releases-free-12-days-of-progmas-content/
+- **Fairytale Horror! A glimpse into the world of Fatherfog, a new TTRPG from the creators of Mothership - YouTube** — Google News EN [en], 22/12 20:16
+  Fairytale Horror! A glimpse into the world of Fatherfog, a new TTRPG from the creators of Mothership YouTube
+  https://youtu.be/8yq2lb2CUH4
+- **Nominate your favourite TTRPG podcast(s) #ttrpg #dnd https://twp.ai/Ilxv4I** — EN World (Bluesky) [en], 22/12 23:10
+  https://bsky.app/profile/enworldrpg.bsky.social/post/3n5c6e662fx2n
+- **World of Warcraft Deep Dive - Gathering Professions #ttrpg #dnd https://twp.ai/Ilxv4B** — EN World (Bluesky) [en], 22/12 21:40
+  https://bsky.app/profile/enworldrpg.bsky.social/post/3n5bzdrsmad2o
+- **Freebies, Sales, and Charity Bundles for December 21, 2026 #ttrpg #dnd https://twp.ai/Ilxv4D** — EN World (Bluesky) [en], 22/12 20:05
+  https://bsky.app/profile/enworldrpg.bsky.social/post/3n5btzr5sld2z
+- **RPG Evolution: Last Minute Stocking Stuffers (2026) #ttrpg #dnd https://twp.ai/Ilxv47** — EN World (Bluesky) [en], 22/12 18:28
+  https://bsky.app/profile/enworldrpg.bsky.social/post/3n5bolzbdgc2u
+- **News Digest for December 19, 2026 #ttrpg #dnd https://twp.ai/Ilxv4H** — EN World (Bluesky) [en], 22/12 17:34
+  https://bsky.app/profile/enworldrpg.bsky.social/post/3n5blkrn2252w
 
-## Réseaux sociaux (Bluesky, Mastodon) (10)
+## Réseaux sociaux (Bluesky, Mastodon) (18)
 
-- **Attention all Game Masters! Chaosium is currently recruiting GMs for conventions in the first half of 2027!…** — Chaosium (Bluesky) [en], 22/12 15:07
-  https://bsky.app/profile/chaosium.bsky.social/post/3n5bde6irt42m
-- **A deep dive into the github repository for MCDM's proprietary VTT shows extensive use of Claude and ChatGPT,…** — Rascal News (Bluesky) [en], 22/12 14:41
-  https://bsky.app/profile/rascal.news/post/3n5bbvkrxro2b
-- **La beta de mon framework # Godot pour faire du jdr multi en mode texte est enfin publié = il y a une démo…** — dice.camp #jdr [fr], 22/12 10:53
-  https://framapiaf.org/@Nomys_Tempar/117829588533963122
-- **🌞 Good morning all my lovely # TTRPG friends! 🌞 The hashtags of the day are # TabletopTuesday to share promos…** — dice.camp #ttrpg [en], 22/12 16:01
-  https://dice.camp/@thoughtpunks/117830799089391289
-- **Doodling a possible Gnoll rogue to play for a future campaign before I Starr my shift today. # TTRPG # Sketch…** — dice.camp #ttrpg [en], 22/12 15:47
-  https://mastodon.art/@Tealfuleyes/117830741171071136
-- **RPG tip: Balance magic item rewards so everyone has a cool one coming eventually. # dnd # ttrpg** — dice.camp #ttrpg [en], 22/12 15:45
-  https://chirp.enworld.org/@slyflourish/117830733362642753
-- **I am a Vicious Crysallis, a Shriker who Works The Gutter. Who are you? Build your perfect gatherer and find…** — dice.camp #ttrpg [en], 22/12 15:41
-  https://dice.camp/@UOPublishing/117830721065267985
-- **World of Warcraft Deep Dive - Production Professions # ttrpg # dnd https:// twp.ai/E5Ifs8** — dice.camp #ttrpg [en], 22/12 15:21
-  https://chirp.enworld.org/@morrus/117830640892349142
-- **A # PF2e conversion of my older # Pokemon # MagicItems , with a fusion of # Naganadel , # Kingdra , #…** — dice.camp #ttrpg [en], 22/12 15:04
-  https://kind.social/@ForesterDesigns/117830572982523765
-- **[Multimédia] Comment jouer un donjon sans mécaniques Partir à l'aventure, oui, en narratif pur ! # article #…** — dice.camp #jeuderole [fr], 22/12 13:57
-  https://ludosphere.fr/@Thomas_Munier/117830308504917357
-
-## Communauté (Reddit) (1)
-
-- **DiceCharacters: DnD Charaktererstellung Tool auf Deutsch (v1.0)** — Orkenspalter (DE, forum) [de], 22/12 14:40
-  Hallo zusammen! Gerne möchte ich der Community ein kostenloses Charaktererstellungstool für DnD (2024/5.5e) 🐉⚔️ zur Verfügung stellen. Die Alpha-Phase meines Herzensprojekts ist offiziell abgeschlossen und die Version 1.0 ist ab sofort…
-  https://www.orkenspalter.de/index.php?thread/45442-dicecharacters-dnd-charaktererstellung-tool-auf-deutsch-v1-0/
+- **‘If you want to know a person, place, book, spell, God, monster or artefact it will be in here… It says it…** — Chaosium (Bluesky) [en], 22/12 23:29
+  https://bsky.app/profile/chaosium.bsky.social/post/3n5c7g32e7k2l
+- **"No #TTRPG system is perfect... However it’s comforting and useful to have new official material to clarify…** — Chaosium (Bluesky) [en], 22/12 23:13
+  https://bsky.app/profile/chaosium.bsky.social/post/3n5c6iuae622u
+- **Between Stops is a trucking safety podcast, but in this episode the host discusses how he taught his…** — Chaosium (Bluesky) [en], 22/12 22:07
+  https://bsky.app/profile/chaosium.bsky.social/post/3n5c2tpafkk2u
+- **2026 Wrapped: Chase Taylor-Carter https://www.rascal.news/2026-wrapped-chase-taylor-carter/** — Rascal News (Bluesky) [en], 22/12 17:30
+  https://bsky.app/profile/rascal.news/post/3n5ble6mq7y2s
+- **Celles qui sont nées dans les étoiles https:// roca-bleu.itch.io/celles-qui-s ont-nees-dans-les-etoiles # JdR** — dice.camp #jdr [fr], 23/12 06:00
+  https://ludosphere.fr/@Willie/117834096288957538
+- **[Antre Rôlistes] "Présentation Critique - Blades in the Dark" https://www. youtube.com/watch?v=0l9lpK_WdTk #…** — dice.camp #jdr [fr], 22/12 20:53
+  https://oc.todon.fr/@LeTom/117831945331617589
+- **🧭 Nouvelle aide de jeu pour Argyropée « Cheat sheet pour conteur » par Alexandre du Terrier Une cheat sheet…** — dice.camp #jdr [fr], 22/12 20:45
+  https://toot.portes-imaginaire.org/@scenariotheque/117831914147317589
+- **🧭 Nouvelle aide de jeu pour Argyropée « Cheat sheet pour joueurs » par Alexandre du Terrier Une cheat sheet a…** — dice.camp #jdr [fr], 22/12 20:45
+  https://toot.portes-imaginaire.org/@scenariotheque/117831914078578118
+- **En réalité c’est vraiment pas mal, et c’est très fun. Le système de PbtA est suuuper bien expliqué, le livre…** — dice.camp #jdr [fr], 22/12 19:26
+  https://toots.niark.nexus/@adrian/117831605190614055
+- **12. Stonetop Un des plus gros clash avec mon style de MJ malgré mes très grosses attentes et la hype. C’est…** — dice.camp #jdr [fr], 22/12 19:16
+  https://toots.niark.nexus/@adrian/117831564845148509
+- **11. Call of Cthulhu Première fois que je jouais à celui là, en one shot uniquement et + pour du western que…** — dice.camp #jdr [fr], 22/12 19:06
+  https://toots.niark.nexus/@adrian/117831527075305900
+- **10. Ultraviolet Grasslands Un des meilleurs one shots auxquels j’ai participé cette année, la MJ était…** — dice.camp #jdr [fr], 22/12 19:02
+  https://toots.niark.nexus/@adrian/117831509081913134
+- **I am very slowly rebuilding the world map of my fantasy # ttrpg setting with # QGIS . I started out with an…** — dice.camp #ttrpg [en], 23/12 09:38
+  https://mementomori.social/@juergen_hubert/117834952823602214
+- **2027 wird eine # EiserneZeit mit @ Gazer für uns am Spieltisch! 🤠 # pnpde # osr # ttrpg** — dice.camp #ttrpg [en], 23/12 09:16
+  https://mastodon.pnpde.social/@tintenteufel/117834868524713775
+- **Handycon, January 15 - January 17 2027, Daventry, UK. A three-day board gaming convention held fours times a…** — dice.camp #ttrpg [en], 23/12 07:15
+  https://dice.camp/@tabletopsentinel/117834391206038571
+- **Worldbuilding Wednesday: What If? I said, “Peace on Earth. Good Will Toward Men.” Photo by Cristina Tiris on…** — dice.camp #ttrpg [en], 23/12 07:07
+  https://jeffsgamebox.blog/2026/12/23/worldbuilding-wednesday-what-if/
+- **Come explore a large random selection of forever open source # TTRPG resources, from games to SRDs to art and…** — dice.camp #ttrpg [en], 23/12 03:02
+  https://dice.camp/@thoughtpunks/117833396591735616
+- **Same roll. Two ways there. 🎲 Top: flick the Gilded Hex wheel and watch the numbers blur. Bottom: throw the…** — dice.camp #ttrpg [en], 23/12 01:48
+  https://dice.camp/@ClackRollDice/117833104859298204
