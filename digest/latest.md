@@ -1,75 +1,111 @@
-# Veille JdR brute du 2026-12-27
+# Veille JdR brute du 2026-12-28
 
-26 nouveaux éléments. Résumés dans la langue d'origine : à traduire. ⚠IA = le texte mentionne l'IA (à vérifier : peut être une annonce « sans IA »).
+40 nouveaux éléments. Résumés dans la langue d'origine : à traduire. ⚠IA = le texte mentionne l'IA (à vérifier : peut être une annonce « sans IA »).
 
-## Annonces des éditeurs (4)
+## Annonces des éditeurs (15)
 
-- **Entropic Momentum [$1.00]** — itch.io jeux papier (nouveautés) [en], 27/12 13:58
-  Journaling in the ruins of civilization while riding a train.
-  https://almaextolism.itch.io/entropic-momentum
-- **The Cistern of Seven Tiles [17% Off] [$4.14]** — itch.io jeux papier (nouveautés) [en], 27/12 13:26
-  A system-neutral 8-page mystery adventure about water, tiles and a thirsty garden.
-  https://cozytilestudio.itch.io/the-cistern-of-seven-tiles
-- **Yokai Hunters Society - Complete Edition [$22.00]** — itch.io jeux papier (nouveautés) [en], 27/12 07:54
-  A rules-light pen & paper RPG about monster hunters in Meiji Japan.
-  https://punkpadour.itch.io/yokai-hunters-society-complete-edition
-- **Tired of holiday whimsy? Get heretical with our Warhammer 40,000: Black Crusade offer at Bundle of Holding -…** — Cubicle 7 (Bluesky) [en], 27/12 15:24
-  https://bsky.app/profile/cubicle7games.bsky.social/post/3n5nwmtpt452q
+- **The Borrowed Names Ledger [$5.00]** — itch.io jeux papier (nouveautés) [en], 28/12 07:58
+  A cozy solo journaling game in twelve borrowed names — and twelve true sentences of your own.
+  https://nightledgergames.itch.io/the-borrowed-names-ledger
+- **Ten Crossings by Lamplight - Solo Roll-and-Write Game [$3.00]** — itch.io jeux papier (nouveautés) [en], 28/12 07:52
+  A solo paper-and-pencil ferry game: manage oil, hull and fares across ten crossings.
+  https://sundaybolt.itch.io/ten-crossings-by-lamplight-solo-roll-and-write-game
+- **The Night Desk [$4.00]** — itch.io jeux papier (nouveautés) [en], 28/12 06:42
+  A cozy solo journaling game about the night shift in a hotel with one room too many
+  https://thewintersignal.itch.io/the-night-desk
+- **Printable Tabletop One-Page Solo RPG Adventure Pack [Free]** — itch.io jeux papier (nouveautés) [en], 28/12 06:24
+  Printable solo RPG pack with 2d6 rules, five one-page adventures, character sheet, maps, and oracle tables.
+  https://secondmilefaith.itch.io/printable-tabletop-one-page-solo-rpg-adventure-pack
+- **Gloomtide One-Shot Collection — Three System-Neutral One-Shot Adventures with Battle Maps [$29.99]** — itch.io jeux papier (nouveautés) [en], 28/12 05:11
+  Three system-neutral one-shot adventures with 12 battle maps — the first Gloomtide shelf in one download.
+  https://streamsprig.itch.io/gloomtide-one-shot-collection-three-system-neutral-one-shot-adventures-with-bat
+- **The Ironmarsh Solo Hex Crawl [$5.99]** — itch.io jeux papier (nouveautés) [en], 28/12 04:50
+  A System-Agnostic 2d6 Solo Tabletop Zine with 19 Keyed Hexes and 3 Printable Vector Battle Maps
+  https://compassmarkpress.itch.io/the-ironmarsh-solo-hex-crawl
+- **Tabletop Campaign Toolkit — Session, NPC & Faction Trackers + Random Tables [$9.00]** — itch.io jeux papier (nouveautés) [en], 28/12 04:37
+  System-neutral trackers, random tables, printable cards & solo prompts.
+  https://kumadono.itch.io/tabletop-campaign-toolkit
+- **The Clockwork Catacombs - A One-Page Tabletop RPG [Free]** — itch.io jeux papier (nouveautés) [en], 28/12 04:29
+  Steal the Heart-Gear from the clockwork dead. Solo-friendly micro RPG - just 2d6.
+  https://haithemgames.itch.io/the-clockwork-catacombs
+- **Supyr Symple System [$5.00]** — itch.io jeux papier (nouveautés) [en], 28/12 03:36
+  Rules-lite post-modern fantasy TTRPG
+  https://swanandravenstudio.itch.io/supyr-symple-system
+- **More of the amazing pieces of work from hobbyists featured in our Community Painters Spotlights this year!…** — Modiphius (Bluesky) [en], 27/12 16:05
+  https://bsky.app/profile/modiphius.bsky.social/post/3n5nywbdfk52l
+- **‘A patient mind can be much more effective as a weapon.’ The Macharian Sector holds dangers beyond the…** — Cubicle 7 (Bluesky) [en], 27/12 23:55
+  https://bsky.app/profile/cubicle7games.bsky.social/post/3n5ot6ldslg2l
+- **The brand-new Cypher is the fast, flexible, and easy-to-GM RPG for any campaign you want to run. We've taken…** — Monte Cook Games (Bluesky) [en], 27/12 19:30
+  https://bsky.app/profile/montecookgames.com/post/3n5oeeoy65l2j
+- **Join EmperorPravus and his crew on Monday in the expansive Star Citizen Universe for an Actual Play powered…** — Monte Cook Games (Bluesky) [en], 27/12 16:19
+  https://bsky.app/profile/montecookgames.com/post/3n5nzqtnzra2t
+- **The third Krampus in our collection has found a dark, dark place within the AGE system. OH NOES!…** — Kobold Press (Bluesky) [en], 27/12 17:49
+  https://bsky.app/profile/koboldpress.com/post/3n5o6rscyy22l
+- **The beautiful art of Pathfinder should be cherished every day of the year! Celebrate the art of Golarion in…** — Paizo (Bluesky) [en], 27/12 17:00
+  https://bsky.app/profile/paizo.com/post/3n5o3ysxhkq27
+
+## France : sorties et actualités (2)
+
+- **Unif’ d’Or 2026 : Et le Prix de la meilleure campagne de JdR est décerné à... - Unification France** — Google Actualités FR [fr], 28/12 07:00
+  Unif’ d’Or 2026 : Et le Prix de la meilleure campagne de JdR est décerné à... Unification France
+  https://www.unificationfrance.com/article93185.html
+- **SEGA développe secrètement un jeu de rôle tactique crossover entre les séries Persona et Yakuza. - GameGPU** — Google Actualités sorties JdR [fr], 28/12 04:16
+  SEGA développe secrètement un jeu de rôle tactique crossover entre les séries Persona et Yakuza. GameGPU
+  https://fr.gamegpu.com/news/igry/sega-tajno-razrabatyvaet-takticheskuyu-rpg-krossover-serij-persona-i-yakuza
 
 ## Sorties boutique (Ludum, Philibert) (7)
 
-- **BD, Mangas & Comics** — Ludum (actu JdR) [fr], date inconnue
-  https://www.ludum.fr/blog/dossiers-bd-mangas-comics
-- **La Saga de Dagda - Tome 1 : La Harpe des quatre saisons** — Ludum (nouveaux JdR) [fr], date inconnue
-  https://www.ludum.fr/fantasy/la-saga-de-dagda-tome-1-la-harpe-des-quatre-saisons-1017891
-- **Cthulhu Hack : Ce qui à Jamais Dort** — Ludum (nouveaux JdR) [fr], date inconnue
-  https://www.ludum.fr/horreur-gothique/cthulhu-hack-ce-qui-a-jamais-dort-16807
-- **Cthulhu Hack : Aides de jeu - N'est pas Mort / Ce qui à Jamais Dort** — Ludum (nouveaux JdR) [fr], date inconnue
-  https://www.ludum.fr/horreur-gothique/cthulhu-hack-aides-de-jeu-n-est-pas-mort-ce-qui-a-jamais-dort-16808
-- **Cthulhu Hack : Livrets et Écran - N'est pas Mort / Ce qui à Jamais Dort** — Ludum (nouveaux JdR) [fr], date inconnue
-  https://www.ludum.fr/horreur-gothique/cthulhu-hack-livrets-et-ecran-n-est-pas-mort-ce-qui-a-jamais-dort-16809
-- **Cthulhu Hack : Journal de Z - N'est pas Mort / Ce qui à Jamais Dort** — Ludum (nouveaux JdR) [fr], date inconnue
-  https://www.ludum.fr/horreur-gothique/cthulhu-hack-journal-de-z-n-est-pas-mort-ce-qui-a-jamais-dort-16810
-- **Cthulhu Hack : N'est pas Mort** — Ludum (nouveaux JdR) [fr], date inconnue
-  https://www.ludum.fr/horreur-gothique/cthulhu-hack-n-est-pas-mort-16806
+- **Le Grand Mort - Intégrale Tomes 1 à 4** — Ludum (nouveaux JdR) [fr], date inconnue
+  https://www.ludum.fr/bd/le-grand-mort-integrale-tomes-1-a-4-1016917
+- **Le Grand Mort - Tome 8 : Renaissance** — Ludum (nouveaux JdR) [fr], date inconnue
+  https://www.ludum.fr/bd/le-grand-mort-tome-8-renaissance-1016916
+- **Le Grand Mort - Tome 7 : Dernières migrations** — Ludum (nouveaux JdR) [fr], date inconnue
+  https://www.ludum.fr/bd/le-grand-mort-tome-7-dernieres-migrations-1016915
+- **Le Grand Mort - Tome 6 : Brèche** — Ludum (nouveaux JdR) [fr], date inconnue
+  https://www.ludum.fr/bd/le-grand-mort-tome-6-breche-1016914
+- **Le Grand Mort - Tome 5 : Panique** — Ludum (nouveaux JdR) [fr], date inconnue
+  https://www.ludum.fr/bd/le-grand-mort-tome-5-panique-1016913
+- **Le Grand Mort - Coffret Tomes 3 et 4** — Ludum (nouveaux JdR) [fr], date inconnue
+  https://www.ludum.fr/bd/le-grand-mort-coffret-tomes-3-et-4-1016912
+- **Thorgal Le Jeu de Rôle - Livre de Base** — Philibert (jeux de rôle) [fr], date inconnue
+  https://www.philibertnet.com/fr/medieval-et-fantastique/188706-thorgal-le-jeu-de-role-livre-de-base-9782376976349.html
 
-## Actualités internationales (6)
+## Actualités internationales (3)
 
-- **Army of Darkness gets a Mork Borg-compatible TTRPG** — EN World [en], 27/12 12:42
-  The game will be launched via crowdfunding campaign.
-  https://www.enworld.org/threads/army-of-darkness-gets-a-mork-borg-compatible-ttrpg.721906/
-- **Couples Therapy adds UK and EU reward shipping alongside first box photos** — Geek Native [en], 27/12 11:23
-  UK and EU backers will be able to select physical game tiers in the January 2027 Kickstarter for Couples Therapy, paired with early photos of the box and scoring card.
-  https://www.geeknative.com/249770/couples-therapy-adds-uk-and-eu-reward-shipping-alongside-first-box-photos/
-- **Inside DriveThruRPG’s 2026 Recap: Cyberpunk leads, Delta Green owns horror, and 15 picks have no badge** — Geek Native [en], 26/12 20:51
-  Audit of all 140 slots and 109 unique titles in DriveThruRPG's 2026 Recap, covering fixed pricing, metal medals, and DMsGuild or Storytellers Vault credits.
-  https://www.geeknative.com/249724/inside-drivethrurpgs-2026-recap-cyberpunk-leads-delta-green-owns-horror-and-15-picks-have-no-badge/
-- **D&D Accessories: Get Something You Actually Want With Your Holiday Cash** — Bell of Lost Souls [en], 27/12 15:00
-  The holiday season took it out of all of us. So now it’s time to treat ourselves to a few D&D goodies we’ve picked out for ourselves. The holidays are over, and between gift cards and returns, it’s time to go shopping for ourselves. And…
-  https://www.belloflostsouls.net/2026/12/dd-accessories-now-that-the-holidays-are-over-get-something-you-actually-want.html
-- **Uważaj, czego sobie życzysz...** — Polter.pl (PL) [pl], 27/12 12:02
-  Rozmaite gry dawno już weszły do kulturowego mainstreamu. Twórcy fabuł komputerowych przebojów odpowiadają za scenariusze nagradzanych komiksów a uznani literaci budują systemy RPG i paragrafówki. ...
-  https://polter.pl/Przeklete-Licho-c33776?utm_source=rss&utm_medium=rss&utm_campaign=none
-- **EN Publishing Update | December 2026 https://twp.ai/E5Ifuj** — EN World (Bluesky) [en], 26/12 16:10
-  https://bsky.app/profile/enworldrpg.bsky.social/post/3n5lirqu6fr2p
+- **Monster ENCyclopedia: Xorn** — EN World [en], 27/12 21:47
+  An X monster for Xmas! The Monster ENCyclopedia is a series of articles about D&D monsters. Each entry takes a look at the origin of one D&D creature, and tracks its evolution and appearances across different editions, settings and media.…
+  https://www.enworld.org/threads/monster-encyclopedia-xorn.721886/
+- **Shakespeare & Hathaway: Investigatori Privati-Il gioco di ruolo su Giallo - Quotidiano Nazionale** — Google News IT [it], 27/12 23:24
+  Shakespeare & Hathaway: Investigatori Privati-Il gioco di ruolo su Giallo Quotidiano Nazionale
+  https://guidatv.quotidiano.net/shakespeare-hathaway-investigatori-privati-il-gioco-di-ruolo/30-12-2026/giallo/22540960/
+- **Army of Darkness gets a Mork Borg-compatible TTRPG #ttrpg #dnd https://twp.ai/Ily1w7** — EN World (Bluesky) [en], 27/12 17:30
+  https://bsky.app/profile/enworldrpg.bsky.social/post/3n5o5plme5l2p
 
-## Réseaux sociaux (Bluesky, Mastodon) (9)
+## Réseaux sociaux (Bluesky, Mastodon) (13)
 
-- **This year our friends at the @glasscannonnetwork.bsky.social toured the US with Call of Cthulhu Live. And you…** — Chaosium (Bluesky) [en], 27/12 13:32
-  https://bsky.app/profile/chaosium.bsky.social/post/3n5nqfuboks2f
-- **It's been a busy 2026 for Chaosium. In case you've missed something, here's everything new we've released…** — Chaosium (Bluesky) [en], 27/12 10:17
-  https://bsky.app/profile/chaosium.bsky.social/post/3n5nfjdr7r22f
-- **Voici mon général Roi des Tombes sur Char terminé, vernis et floqué. http:// perrysheroes.free.fr/spip.php?…** — dice.camp #jdr [fr], 27/12 13:25
-  https://ludosphere.fr/@olivier_sgtperry/117858494617293332
-- **Get a free, ready to use # ObsidianMD vault sample with a # TTRPG adventure when you join 700+ game masters…** — dice.camp #ttrpg [en], 27/12 15:38
-  https://dice.camp/@phd20/117859017116617417
-- **This came in a few weeks ago… #ttrpg #rpg #indierpg** — dice.camp #ttrpg [en], 27/12 15:18
-  https://fed.brid.gy/r/https://bsky.app/profile/did:plc:oksnhl3yzqkndzyftsayscu3/post/3n5nwcbmvas2f
-- **I've heard you like maps? Here's East Anglia and Essex, Anno Domini 1645, as drawn by Master John T.…** — dice.camp #ttrpg [en], 27/12 14:48
-  https://mastodon.pnpde.social/@Jens/117858820634326662
-- **One more time in English. I have a # ttrpg character who deserves a # moodboard and I don't know where to…** — dice.camp #ttrpg [en], 27/12 14:19
-  https://neopaquita.es/@laguiri/117858706955440691
-- **New Quest: flooded crypt of the necromancer! From Shots in the Dark (Shadowdark). Explore a flooded,…** — dice.camp #ttrpg [en], 27/12 14:00
-  https://dice.camp/@busywyvern/117858632879407580
-- **Want to run your # ttrpg table through: 💻 A game of cat and mouse with a rogue AI? 🦖 An exploration of an…** — dice.camp #ttrpg [en], 27/12 13:35
-  https://dice.camp/@UOPublishing/117858534404614370
+- **Iltra https:// adrau.itch.io/iltra # JdR** — dice.camp #jdr [fr], 28/12 06:00
+  https://ludosphere.fr/@Willie/117862407898044547
+- **Vista la película En la zona gris, de Guy Ritchie, puedo decir que como obra fílmica es normalita, una cinta…** — dice.camp #jdr [fr], 27/12 22:42
+  https://mastorol.es/@frankenrol/117860687727276780
+- **[Rafiot Fringant] "La Boîte à outils du Meneur : tout Arkeos dans la poche" https://…** — dice.camp #jdr [fr], 27/12 22:15
+  https://oc.todon.fr/@LeTom/117860579549401103
+- **@ ptgptb@bird.makeup @ ptgptb@ludosphere.fr Gagnant du défi : A la poursuite du Lapin Blanc d’ @ pampapoulpe…** — dice.camp #jdr [fr], 27/12 20:05
+  https://toot.portes-imaginaire.org/@elrikmelny/117860067905362262
+- **Petit tour d’horizon de mes dernières lectures # jdr issues du défi 3 fois forgé # 3ff # ptgptb_fr : Office…** — dice.camp #jdr [fr], 27/12 18:36
+  https://toot.portes-imaginaire.org/@elrikmelny/117859718636871453
+- **Le bilan rôliste de cette année c'est avant tout une décélération. Achever tout doucement mes derniers…** — dice.camp #jdr [fr], 27/12 18:25
+  https://ludosphere.fr/@LamSon/117859676971770886
+- **The Two Goldilockses and Six Beds: SlyFlourish.com https:// slyflourish.com/two_goldilocks…** — dice.camp #ttrpg [en], 28/12 09:45
+  https://chirp.enworld.org/@slyflourish/117863291769373417
+- **En lo que no es infierno hoy (y ayer) la partida de rol "Cuento de Navichad" fue todo un éxito. Se lo pasó…** — dice.camp #ttrpg [en], 28/12 09:13
+  https://mastorol.es/@rasczerker/117863169038289008
+- **2026 RPG Year in Review — Lazy RPG Talk Show: Sly Flourish Podcast https:// slyflourish.podbean.com/e/2026…** — dice.camp #ttrpg [en], 28/12 08:45
+  https://chirp.enworld.org/@slyflourish/117863055704890580
+- **# Ttrpg at the # 40c3 : today 2300 at SoS Workshop A1.a. ...look for the shipping containers. # solarpunk2050…** — dice.camp #ttrpg [en], 28/12 08:35
+  https://dice.camp/@solarpunk2050/117863019127378059
+- **Cogwheel Creations S1 E01: Kindergarten Student https:// aaronbsmith.com/cogwheel/2026/…** — dice.camp #ttrpg [en], 28/12 08:00
+  https://is.aaronbsmith.com/@cogwheel/117862880851534265
+- **Gerade eine kleine Bestellung bei Lulu getätigt Cairn Warden's Guide als Hardcover. Cairn Barebones Edition…** — dice.camp #ttrpg [en], 28/12 07:09
+  https://troet.cafe/@yourlocalhost/117862681096620275
+- **Les Éleveurs d’univers, pour DuDi! Coucou mes p’tites patates universelles ! Et si explorer ne consistait…** — dice.camp #jeuderole [fr], 27/12 19:58
+  https://patatedestenebres.wordpress.com/2026/12/27/les-eleveurs-dunivers-pour-dudi/
