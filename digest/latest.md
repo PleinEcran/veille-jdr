@@ -1,127 +1,101 @@
-# Veille JdR brute du 2026-12-28
+# Veille JdR brute du 2026-12-29
 
-48 nouveaux éléments. Résumés dans la langue d'origine : à traduire. ⚠IA = le texte mentionne l'IA (à vérifier : peut être une annonce « sans IA »).
+31 nouveaux éléments. Résumés dans la langue d'origine : à traduire. ⚠IA = le texte mentionne l'IA (à vérifier : peut être une annonce « sans IA »).
 
-## Annonces des éditeurs (13)
+## Annonces des éditeurs (11)
 
-- **DG DOSSIER: DER LETZTE BISCHOF** — Arc Dream / Delta Green [en], 28/12 15:00
-  A Delta Green dossier on August Eichinger, last survivor of the Karotechia Bishops.
-  https://www.delta-green.com/dg-dossier-der-letzte-bischof/
-- **The Sunken Lighthouse - A One-Page Tabletop RPG [Free]** — itch.io jeux papier (nouveautés) [en], 28/12 19:03
-  Dive into a flooded lighthouse, steal the drowned light, and surface before your air runs out. Solo RPG - just 2d6.
-  https://haithemgames.itch.io/the-sunken-lighthouse
-- **THE PRINCESS OF HEAVEN [Free]** — itch.io jeux papier (nouveautés) [en], 28/12 15:09
-  A system-neutral dungeon
-  https://fedmar.itch.io/the-princess-of-heaven
-- **Dying Among the Stars [$8.00]** — itch.io jeux papier (nouveautés) [en], 28/12 15:21
-  A sci-fi horror survival TTRPG inspired by Dead Space and Alien.
-  https://ajxman02.itch.io/dying-among-the-stars
-- **CYBERSOMATIC [Free]** — itch.io jeux papier (nouveautés) [en], 28/12 14:57
-  A CyberPUNK TTRPG in a world where everyone is a cyborg
-  https://professionalattackenby.itch.io/cybersomatic
-- **Big Hunt: a Monster Hunter hack for Ironsworn [Free]** — itch.io jeux papier (nouveautés) [en], 28/12 13:21
-  Track it, learn its tell, break its horns: monster hunts for solo, co-op, or guided play
-  https://ybogomolov.itch.io/big-hunt-ironsworn
-- **Delve Sheets [$2.00]** — itch.io jeux papier (nouveautés) [en], 28/12 15:15
-  Printable solo dungeon-crawl mapping pack: grids, room log and d66 tables.
-  https://tyosu.itch.io/delve-sheets
-- **More of the amazing pieces of work from hobbyists featured in our Community Painters Spotlights this year!…** — Modiphius (Bluesky) [en], 28/12 16:06
-  https://bsky.app/profile/modiphius.bsky.social/post/3n5qjiazwlc26
-- **Guardsman, hop to it! Our Warhammer 40,000: Only War RPG Bundle of Holding ends soon, so get an entire…** — Cubicle 7 (Bluesky) [en], 28/12 16:25
-  https://bsky.app/profile/cubicle7games.bsky.social/post/3n5qkiw3b2s2s
-- **Have you thought about GMing, but haven’t quite taken the plunge? New Gamemaster Month 2027 is right around…** — Monte Cook Games (Bluesky) [en], 28/12 17:30
-  https://bsky.app/profile/montecookgames.com/post/3n5qo6klk4e2g
-- **All doors to the Kobold Press ADVENTure Calendar are now unlocked! You only have a few days left to take…** — Kobold Press (Bluesky) [en], 28/12 18:35
-  https://bsky.app/profile/koboldpress.com/post/3n5qrsuc7mc2v
-- **The Runelords are back in town! Revisit the Adventure Path that started it all with our 20th Anniversary…** — Paizo (Bluesky) [en], 28/12 19:00
-  https://bsky.app/profile/paizo.com/post/3n5qt6ev3hr2r
-- **Nous continuons la série de vidéo de présentation de l'univers de Stabat Mater, avec une vue du ciel qui…** — Open Sesame Games (Bluesky) [fr], 28/12 17:00
-  https://bsky.app/profile/o-pensesamegames.bsky.social/post/3n5qmj3q37r2c
+- **The Dragon Stopped Snoring: a pencil dungeon in 72 puzzles [40% Off] [$4.19]** — itch.io jeux papier (nouveautés) [en], 29/12 09:12
+  Six floors, 72 rooms, one sleepless dragon. Print it, take a pencil, wear a vest.
+  https://superbug871.itch.io/the-dragon-stopped-snoring
+- **Mundus Quadrifrons: 764 [$15.00]** — itch.io jeux papier (nouveautés) [en], 29/12 08:47
+  A solo tarot game of adventure, skirmish, and battle, in a world whose year wears four faces.
+  https://charybdislaboratories.itch.io/mundus-quadrifrons-764
+- **Last Ferry — 36 Solo Route Puzzles [$3.00]** — itch.io jeux papier (nouveautés) [en], 29/12 08:33
+  One pencil, one continuous route, every stop in order. Printable A4 and US Letter puzzles. Four free charts.
+  https://rigtilestudio.itch.io/last-ferry
+- **Pocket Realms — 16 One-Page Solo RPGs [$9.99]** — itch.io jeux papier (nouveautés) [en], 29/12 07:49
+  16 complete one-page solo RPGs. Print one page, roll 1d6, play anywhere in 15-30 minutes.
+  https://zorvidigital.itch.io/pocket-realms
+- **The Seventh Bell Inn — a solo journaling game of keeping an inn for yōkai [$10.00]** — itch.io jeux papier (nouveautés) [en], 29/12 07:40
+  Keep a mountain inn whose guests are yōkai. One deck of cards, 21 nights, a journal only you could write.
+  https://noterbrew.itch.io/the-seventh-bell-inn-a-solo-journaling-game-of-keeping-an-inn-for-ykai
+- **NEO MECH - Solo Mecha RPG [$2.00]** — itch.io jeux papier (nouveautés) [en], 29/12 03:43
+  Pilot a giant mech and fight kaiju in Tokyo. A solo sci-fi tabletop RPG on one sheet. No GM required.
+  https://belmonth.itch.io/neo-mech-solo-mecha-rpg
+- **Last Light at Morrowshoal [$8.99]** — itch.io jeux papier (nouveautés) [en], 29/12 03:15
+  Six stations. One lighthouse. Restore the lantern in a ready-to-print tabletop puzzle adventure.
+  https://morrowshoal-workshop.itch.io/last-light-at-morrowshoal
+- **A Room at the Evermoon [Free]** — itch.io jeux papier (nouveautés) [en], 29/12 01:21
+  A free solo journaling RPG. One night, one die, and a grand hotel where every door opens into another story.
+  https://popartcorral.itch.io/evermoon
+- **Looking for the perfect gift for a fellow RPG lover in your life? Or maybe you’re keeping your powder dry for…** — Cubicle 7 (Bluesky) [en], 28/12 23:41
+  https://bsky.app/profile/cubicle7games.bsky.social/post/3n5rcuhp4w625
+- **MCG is excited to announce the public beta release of the Cypher Character Builder, a world-class tool for…** — Monte Cook Games (Bluesky) [en], 28/12 19:49
+  https://bsky.app/profile/montecookgames.com/post/3n5qvwy4ogi2e
+- **« Wei Qing ». Gratesca dévoile un jeu de rôle historique entre guerre et politique impériale - Actua** — Google Actualités éditeurs JdR [fr], 29/12 08:55
+  « Wei Qing ». Gratesca dévoile un jeu de rôle historique entre guerre et politique impériale Actua
+  https://actua.blog/wei-qing-jeu-de-role-historique-pc/
 
-## Sorties boutique (Ludum, Philibert) (10)
+## France : sorties et actualités (2)
 
-- **Le Grand Mort - Tome 4 : Sombre** — Ludum (nouveaux JdR) [fr], date inconnue
-  https://www.ludum.fr/bd/le-grand-mort-tome-4-sombre-1016911
-- **Le Grand Mort - Tome 3 : Blanche** — Ludum (nouveaux JdR) [fr], date inconnue
-  https://www.ludum.fr/bd/le-grand-mort-tome-3-blanche-1016910
-- **Le Grand Mort - Tome 1 : Larmes d'abeille** — Ludum (nouveaux JdR) [fr], date inconnue
-  https://www.ludum.fr/bd/le-grand-mort-tome-1-larmes-d-abeille-1016908
-- **Le Grand Mort - Tome 2 : Pauline...** — Ludum (nouveaux JdR) [fr], date inconnue
-  https://www.ludum.fr/bd/le-grand-mort-tome-2-pauline--1016909
-- **X - Tome 3 - Collection Clamp Universe** — Ludum (nouveaux JdR) [fr], date inconnue
-  https://www.ludum.fr/bd/x-tome-3-collection-clamp-universe-1016904
-- **X - Tome 2 - Collection Clamp Universe** — Ludum (nouveaux JdR) [fr], date inconnue
-  https://www.ludum.fr/bd/x-tome-2-collection-clamp-universe-1016902
-- **Thorgal Le Jeu de Rôle - Ecran du Meneur** — Philibert (jeux de rôle) [fr], date inconnue
-  https://www.philibertnet.com/fr/thorgal/188723-thorgal-le-jeu-de-role-ecran-du-meneur-9782376976363.html
-- **Thorgal Le Jeu de Rôle - Cartes Aides de Jeu** — Philibert (jeux de rôle) [fr], date inconnue
-  https://www.philibertnet.com/fr/thorgal/188722-thorgal-le-jeu-de-role-cartes-aides-de-jeu-0366341131270.html
-- **Thorgal Le Jeu de Rôle - Récits du Northland** — Philibert (jeux de rôle) [fr], date inconnue
-  https://www.philibertnet.com/fr/thorgal/188720-thorgal-le-jeu-de-role-recits-du-northland-9782376976356.html
-- **Thorgal Le Jeu de Rôle - Livre de Base** — Philibert (jeux de rôle) [fr], date inconnue
-  https://www.philibertnet.com/fr/thorgal/188706-thorgal-le-jeu-de-role-livre-de-base-9782376976349.html
+- **Unif’ d’Or 2026 : Et le Prix du meilleur petit JdR indépendant est décerné à... - Unification France** — Google Actualités FR [fr], 29/12 07:00
+  Unif’ d’Or 2026 : Et le Prix du meilleur petit JdR indépendant est décerné à... Unification France
+  https://www.unificationfrance.com/article93186.html
+- **Le jubensha chinois pourrait-il changer nos soirées enquête ?** — Gus & Co (rubrique jeux de rôle) [fr], 29/12 06:00
+  🎭 Cinq personnes, cinq secrets, et le suspect, c’est vous. Le jubensha chinois arrive en boîte. De quoi bousculer nos soirées enquête ? L’article Le jubensha chinois pourrait-il changer nos soirées enquête ? est apparu en premier sur Gus &…
+  https://gusandco.net/2026/12/29/jubensha-chine-jeu-enquete-immersif/
 
-## Actualités internationales (11)
+## Sorties boutique (Ludum, Philibert) (1)
 
-- **RPG Evolution: Reviewing my 2026 goals** — EN World [en], 28/12 13:30
-  It’s the end of 2026, and the Year of the Fire Horse is drawing to a close. It's time to take a deep breath and face that galloping equine head on when everything (including the horse!) seems to be on fire.
-  https://www.enworld.org/threads/rpg-evolution-reviewing-my-2026-goals.721896/
-- **Nemesis board game gets a TTRPG** — EN World [en], 28/12 12:24
-  The crowdfunder for the game launches next month.
-  https://www.enworld.org/threads/nemesis-board-game-gets-a-ttrpg.721923/
-- **2026 Wrapped: Thomas Manuel** — Rascal News [en], 28/12 15:00
-  Don't look back now.
-  https://www.rascal.news/2026-wrapped-thomas-manuel/
-- **Groupfinder’s 2026 State of Tabletop data: Why OSR leads families while horror starves for GMs** — Geek Native [en], 27/12 20:33
-  Groupfinder's 2026 data shows where TTRPG bottlenecks sit, why OSR families rival Pathfinder 2E, and how GMs can fill tables.
-  https://www.geeknative.com/249802/groupfinders-2026-state-of-tabletop-data-why-osr-leads-families-while-horror-starves-for-gms/
-- **All 10 of DriveThruRPG’s top physical RPG books ship US-only, and 7 include the PDF free** — Geek Native [en], 27/12 19:39
-  See how POD PDFs compare with publisher-fulfilled retail books, where 2026 Recap prices cluster, and which late-year RPGs beat the calendar tax.
-  https://www.geeknative.com/249794/all-10-of-drivethrurpgs-top-physical-rpg-books-ship-us-only-and-7-include-the-pdf-free/
-- **D&D: Five Easy Adventure Plots To Plan Your Next Adventure** — Bell of Lost Souls [en], 28/12 16:00
-  Brewing up your own adventure is one of the greatest joys a DM can have in D&D. Here are some easy plots to get you started. Cooking up your own adventure is one of the coolest things about being a DM. It is one of the few places where you…
-  https://www.belloflostsouls.net/2026/12/dd-five-basic-adventure-plots-you-can-use-when-homebrewing.html
-- **DUNGEON MASTER, el revolucionario juego de rol de Atari ST, llega al ZX Spectrum - El Mundo del Spectrum** — Google News ES [es], 28/12 11:57
-  DUNGEON MASTER, el revolucionario juego de rol de Atari ST, llega al ZX Spectrum El Mundo del Spectrum
-  https://www.elmundodelspectrum.com/dungeon-master-el-revolucionario-juego-de-rol-de-atari-st-llega-al-zx-spectrum/
-- **Tapestry: Age of Conquest, il gioco di ruolo che trasforma il Medioevo in un’avventura - CorriereNerd.it** — Google News IT [it], 28/12 06:30
-  Tapestry: Age of Conquest, il gioco di ruolo che trasforma il Medioevo in un’avventura CorriereNerd.it
-  https://www.corrierenerd.it/tapestry-age-of-conquest/
-- **Borgowa Armia Ciemności** — Polter.pl (PL) [pl], 28/12 10:45
-  Wydawnictwo Dynamite Entertainment zapowiedziało Army of Darkness vs NecroBorg , czyli grę fabularną opartą na licencji filmu Armia Ciemności . Nadchodząca produkcja zostanie oparta o mechanikę staroszkolnego systemu Mork Borg i pozwoli…
-  https://polter.pl/Borgowa-Armia-Ciemnosci-w106684?utm_source=rss&utm_medium=rss&utm_campaign=none
-- **RPG Evolution: Reviewing my 2026 goals #ttrpg #dnd https://twp.ai/Ily05d** — EN World (Bluesky) [en], 28/12 17:54
-  https://bsky.app/profile/enworldrpg.bsky.social/post/3n5qpimem642p
-- **Monster ENCyclopedia: Xorn #ttrpg #dnd https://twp.ai/Ily1Vx** — EN World (Bluesky) [en], 28/12 16:32
-  https://bsky.app/profile/enworldrpg.bsky.social/post/3n5qkwb4d4s2o
+- **X - Tome 1 - Collection Clamp Universe** — Ludum (nouveaux JdR) [fr], date inconnue
+  https://www.ludum.fr/bd/x-tome-1-collection-clamp-universe-1016903
 
-## Réseaux sociaux (Bluesky, Mastodon) (14)
+## Actualités internationales (7)
 
-- **“Surprising and fascinating in equal measure…" says Wazza’s Substack about our Tapestry: Age of Conquest…** — Chaosium (Bluesky) [en], 28/12 13:44
-  https://bsky.app/profile/chaosium.bsky.social/post/3n5qbjj5dr22f
-- **It was a busy 2026 — and here's what to look forward to from Chaosium in 2027: our panel at last month's…** — Chaosium (Bluesky) [en], 28/12 11:23
-  https://bsky.app/profile/chaosium.bsky.social/post/3n5pzngqdr22f
-- **2026 Wrapped: Thomas Manuel https://www.rascal.news/2026-wrapped-thomas-manuel/** — Rascal News (Bluesky) [en], 28/12 15:15
-  https://bsky.app/profile/rascal.news/post/3n5qglt7slu2p
-- **Je suis sur une tentative de finir cette navette standard utilisée pour convoyer des personnes depuis la…** — dice.camp #jdr [fr], 28/12 18:00
-  https://ludosphere.fr/@ilanthar/117865239429958959
-- **Il y a 3 sortes de règles de jeu de rôle : - Celles qui disent clairement à quoi on va jouer, - Celles qui…** — dice.camp #jdr [fr], 28/12 17:56
-  https://ludosphere.fr/@gherhartd/117865223013866057
-- **7. Factotums French surrealist modern-day TTRPG, still one of my all-time favourites, glad to see that other…** — dice.camp #jdr [fr], 28/12 16:20
-  https://ludosphere.fr/@Whidou/117864844681592049
-- **Nouvelle illustration pour Épique ! mon prochain jdr Une immense créature qu'il vaut mieux ne pas rencontrer…** — dice.camp #jdr [fr], 28/12 13:05
-  https://toot.portes-imaginaire.org/@alnomcys/117864078461381450
-- **Bonnes fêtes les rôlistes ! Comme tous les 15 jours, vous pouvez bénéficier de -15% sur l'impression à la…** — dice.camp #jdr [fr], 28/12 12:11
-  https://ludosphere.fr/@Khelren/117863868518939329
-- **THE HUNGRY DEAD: Clever pack hunters. Where you find one, you find many. Wanted to take a different approach…** — dice.camp #ttrpg [en], 28/12 19:25
-  https://mastodon.art/@Catbat/117865575526608309
-- **should I try writing a GG DCC adventure module in style/spirit of 80s D&D's Expedition to the Barrier Peaks?…** — dice.camp #ttrpg [en], 28/12 19:24
-  https://social.vivaldi.net/@synlogic4242/117865569212247714
-- **I've seen folks play necromancers like this. #ttrpg #dnd #rpg #meme #ttrpgsky #ttrpgcommunity** — dice.camp #ttrpg [en], 28/12 19:15
-  https://fed.brid.gy/r/https://bsky.app/profile/did:plc:7lxh3z26naoque24gblpyvcf/post/3n5qtyweh6m2b
-- **Dovetailing with my earlier giddy Fabula Ultima post, the other newbie and I talked about his character ideas…** — dice.camp #ttrpg [en], 28/12 19:12
-  https://dice.camp/@VestigialLung/117865522928585893
-- **🚨 A world of mutants, witches, & always shifting geography. 🌞But The Happy Place protects. 🤯Here, even death…** — dice.camp #ttrpg [en], 28/12 19:04
-  https://dice.camp/@thoughtpunks/117865491682704601
-- **I am a Risk-Taking Gnome, a Rover who Grasps The Blight. Who are you? Build your perfect gatherer and find…** — dice.camp #ttrpg [en], 28/12 18:53
-  https://dice.camp/@UOPublishing/117865448647077958
+- **Rank the D&D NPCs!** — EN World [en], 28/12 16:29
+  Vote according to whatever criteria you wish.
+  https://www.enworld.org/threads/rank-the-d-d-npcs.721927/
+- **Monkey business: M’sian tabletop game brings wayang kulit to life - Free Malaysia Today** — Google News EN [en], 29/12 01:00
+  Monkey business: M’sian tabletop game brings wayang kulit to life Free Malaysia Today
+  https://www.freemalaysiatoday.com/category/leisure/2026/12/29/monkey-business-msian-tabletop-game-brings-wayang-kulit-to-life
+- **The Elder Scrolls VI Sentinel será el primer gran juego de rol en utilizar el nuevo Creation Engine 3. - GameGPU** — Google News ES [es], 29/12 06:10
+  The Elder Scrolls VI Sentinel será el primer gran juego de rol en utilizar el nuevo Creation Engine 3. GameGPU
+  https://es.gamegpu.com/news/igry/the-elder-scrolls-vi-sentinel-stanet-pervoj-krupnoj-rolevoj-igroj-na-novom-creation-engine-3
+- **Gilda del Gioco di Ruolo, due eventi a Ponte di Legno e Corteno - Gazzetta delle Valli** — Google News IT [it], 28/12 23:04
+  Gilda del Gioco di Ruolo, due eventi a Ponte di Legno e Corteno Gazzetta delle Valli
+  https://www.gazzettadellevalli.it/valle-camonica/gilda-del-gioco-di-ruolo-due-eventi-a-ponte-di-leg-531708
+- **Il 2027 inizia all’insegna della fantasia: torna il GDR Day a Ponte di Legno - QuiBrescia** — Google News IT [it], 28/12 20:13
+  Il 2027 inizia all’insegna della fantasia: torna il GDR Day a Ponte di Legno QuiBrescia
+  https://www.quibrescia.it/evento/il-2027-inizia-allinsegna-della-fantasia-torna-il-gdr-day-a-ponte-di-legno/
+- **D&D’s 2026 Releases Review: The Promise and Problems of 5.5e’s New Era** — Polygon [en], 29/12 04:00
+  2026 was a turning point for D&D's 5.5 edition, with a new release model and books highlighting both the game's strengths and issues.
+  https://www.polygon.com/dnd-dungeons-dragons-2026-releases-review-new-era/
+- **Nemesis board game gets a TTRPG #ttrpg #dnd https://twp.ai/Ily15o** — EN World (Bluesky) [en], 28/12 19:30
+  https://bsky.app/profile/enworldrpg.bsky.social/post/3n5quuxjthj2n
+
+## Réseaux sociaux (Bluesky, Mastodon) (9)
+
+- **2026 marks Dustin Wright @kraythur.bsky.social's 30th year at Chaosium. Our longest-serving current team…** — Chaosium (Bluesky) [en], 29/12 04:35
+  https://bsky.app/profile/chaosium.bsky.social/post/3n5rtdgtyic2f
+- **La Bannière de la Liberté - Règles & Univers https:// empyrealrpg.itch.io/banniere-l iberte-regles-univers #…** — dice.camp #jdr [fr], 29/12 06:00
+  https://ludosphere.fr/@Willie/117868070171522528
+- **My faction blackjack procedure: https://www. patreon.com/hexedpress/posts/1…** — dice.camp #ttrpg [en], 29/12 09:34
+  https://ttrpg-hangout.social/@hexedpress/117868913570656017
+- **Mit Trial of the Slime Lord leite ich heute zum ersten Mal einen Trichter. Bin mal gespannt, für die…** — dice.camp #ttrpg [en], 29/12 07:52
+  https://rollenspiel.social/@BlauesLicht/117868510126109324
+- **A funny thing about D&D-style games is that with their roots in war games, they usually permit you to wear…** — dice.camp #ttrpg [en], 29/12 06:11
+  https://archaeo.social/@mrundkvist/117868115160148045
+- **Wondering has the internet come up with an open sourced 3d-printed table top game yet? Like I'm sure this has…** — dice.camp #ttrpg [en], 29/12 05:11
+  https://mastodon.xyz/@Leeisme/117867877625759791
+- **One of my guests for the upcoming #starfinder2e reveal is Spice Merchant. It have at least two…** — dice.camp #ttrpg [en], 29/12 04:54
+  https://fed.brid.gy/r/https://bsky.app/profile/did:plc:oksnhl3yzqkndzyftsayscu3/post/3n5ruemfwl22k
+- **🧠 Be a sentient raccoon. 🦹 Obey the urge to do crime. 🗑️ Eat trash to gain power. 💎 Collect Shiny for your…** — dice.camp #ttrpg [en], 29/12 04:02
+  https://dice.camp/@thoughtpunks/117867607420187742
+- **Vous avez reçu des sous pour Noël et souhaitez les dépenser pour acheter quelques ouvrages de # JeuDeRôle ?…** — dice.camp #jeuderole [fr], 29/12 09:40
+  https://toot.portes-imaginaire.org/@PirouEmpyreal/117868937468047647
+
+## Communauté (Reddit) (1)
+
+- **Actualités • [Guerre en Ukraine] L'ukraint ça craine** — Casus NO (forum) [fr], 29/12 09:15
+  Suite La fontaine, l'ukraine et les grecs Statistiques: Publié par Rosco — mar. déc. 29, 2026 10:15 am
+  https://www.casusno.fr/viewtopic.php?p=2343621#p2343621
