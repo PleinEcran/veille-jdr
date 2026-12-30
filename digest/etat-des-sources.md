@@ -2,12 +2,12 @@
 
 | Source | État | Gardés | Écartés |
 |---|---|---|---|
-| EN World | ok (30 éléments) | 1 | vus 28, vieux 1 |
+| EN World | ok (30 éléments) | 2 | vus 27, vieux 1 |
 | Rascal News | ok (15 éléments) | 0 | vus 15 |
-| Geek Native | ok (10 éléments) | 0 | vus 4, vieux 5, hors-sujet 1 |
-| Bell of Lost Souls | ok (10 éléments) | 0 | vus 1, hors-sujet 9 |
+| Geek Native | ok (10 éléments) | 1 | vus 1, vieux 3, hors-sujet 5 |
+| Bell of Lost Souls | ok (10 éléments) | 2 | hors-sujet 8 |
 | Dicebreaker | ok (100 éléments) | 0 | vieux 100 |
-| Gus & Co | ok (20 éléments) | 1 | vus 2, vieux 11, hors-sujet 6 |
+| Gus & Co | ok (20 éléments) | 0 | vus 3, vieux 11, hors-sujet 6 |
 | Ludovox | ok (22 éléments) | 0 | vus 1, vieux 18, hors-sujet 3 |
 | Teilzeithelden (DE) | ok (10 éléments) | 0 | vus 1, vieux 7, hors-sujet 2 |
 | Rol Libre (ES) | ok (16 éléments) | 0 | vieux 16 |
@@ -16,25 +16,25 @@
 | Pelgrane Press | ok (10 éléments) | 0 | vus 9, vieux 1 |
 | Chaosium (Bluesky) | ok (22 éléments) | 0 | vus 22 |
 | Rascal News (Bluesky) | ok (25 éléments) | 0 | vus 19, vieux 6 |
-| dice.camp #jdr | ok (20 éléments) | 3 | vus 17 |
-| dice.camp #ttrpg | ok (20 éléments) | 6 | hors-sujet 1, plafond 13 |
-| itch.io jeux papier (nouveautés) | ok (36 éléments) | 10 | vieux 9, hors-sujet 16, plafond 1 |
-| Google Actualités FR | ok (7 éléments) | 1 | hors-sujet 6 |
-| Google News EN | ok (5 éléments) | 0 | vus 1, hors-sujet 4 |
-| Google News DE | ok (4 éléments) | 0 | vieux 2, hors-sujet 2 |
-| Google News ES | ok (15 éléments) | 0 | vus 1, vieux 6, hors-sujet 8 |
-| Google News IT | ok (14 éléments) | 2 | vus 1, hors-sujet 11 |
+| dice.camp #jdr | ok (20 éléments) | 2 | vus 17, hors-sujet 1 |
+| dice.camp #ttrpg | ok (20 éléments) | 6 | plafond 14 |
+| itch.io jeux papier (nouveautés) | ok (36 éléments) | 9 | vieux 6, hors-sujet 21 |
+| Google Actualités FR | ok (5 éléments) | 0 | hors-sujet 5 |
+| Google News EN | ok (4 éléments) | 0 | hors-sujet 4 |
+| Google News DE | ok (3 éléments) | 0 | hors-sujet 3 |
+| Google News ES | ok (16 éléments) | 0 | vus 1, vieux 6, hors-sujet 9 |
+| Google News IT | ok (13 éléments) | 2 | vus 3, hors-sujet 8 |
 | Google Actualités financements FR | ok (1 éléments) | 0 | hors-sujet 1 |
 | Google News crowdfunding EN | ok (0 éléments) | 0 |  |
 | Tentacules.net (Cthulhu) | ok (4 éléments) | 0 | vieux 4 |
-| Casus NO (forum) | ok (20 éléments) | 0 | hors-sujet 20 |
+| Casus NO (forum) | ok (20 éléments) | 1 | hors-sujet 19 |
 | 500 Nuances de Geek | ok (10 éléments) | 0 | vus 1, vieux 9 |
 | Éditions John Doe | ok (10 éléments) | 0 | vieux 10 |
 | Lapin Marteau | ok (10 éléments) | 0 | vieux 10 |
-| PTGPTB | ok (10 éléments) | 0 | vieux 10 |
+| PTGPTB | ok (10 éléments) | 10 |  |
 | Tabletop Gaming News | ok (10 éléments) | 0 | vieux 10 |
 | Polygon | ok (10 éléments) | 0 | hors-sujet 10 |
-| Wargamer | ok (75 éléments) | 1 | vus 18, vieux 55, hors-sujet 1 |
+| Wargamer | ok (75 éléments) | 0 | vus 19, vieux 55, hors-sujet 1 |
 | BackerKit (blog) | ok (15 éléments) | 0 | vieux 15 |
 | Modiphius | ok (30 éléments) | 0 | vus 4, vieux 26 |
 | Monte Cook Games | ok (12 éléments) | 0 | vus 4, vieux 8 |
@@ -48,21 +48,21 @@
 | Uhrwerk Verlag (DE) | ok (10 éléments) | 0 | vus 1, vieux 9 |
 | Orkenspalter (DE, forum) | refusé (code 404) | 0 |  |
 | Dragons' Lair (IT) | ok (25 éléments) | 0 | vus 7, vieux 18 |
-| Polter.pl (PL) | ok (20 éléments) | 0 | vus 3, vieux 13, hors-sujet 4 |
+| Polter.pl (PL) | ok (20 éléments) | 1 | vus 3, vieux 12, hors-sujet 4 |
 | dice.camp #jeuderole | ok (20 éléments) | 0 | vus 20 |
 | Arc Dream (Bluesky) | ok (6 éléments) | 0 | vus 1, vieux 5 |
-| Modiphius (Bluesky) | ok (28 éléments) | 0 | vus 21, vieux 7 |
+| Modiphius (Bluesky) | ok (28 éléments) | 1 | vus 21, vieux 6 |
 | Pelgrane Press (Bluesky) | ok (20 éléments) | 0 | vus 1, vieux 19 |
-| Cubicle 7 (Bluesky) | ok (30 éléments) | 0 | vus 22, vieux 8 |
-| Monte Cook Games (Bluesky) | ok (24 éléments) | 1 | vus 23 |
-| Kobold Press (Bluesky) | ok (22 éléments) | 1 | vus 21 |
-| Paizo (Bluesky) | ok (24 éléments) | 1 | vus 22, vieux 1 |
+| Cubicle 7 (Bluesky) | ok (30 éléments) | 1 | vus 22, vieux 7 |
+| Monte Cook Games (Bluesky) | ok (25 éléments) | 2 | vus 23 |
+| Kobold Press (Bluesky) | ok (22 éléments) | 0 | vus 22 |
+| Paizo (Bluesky) | ok (24 éléments) | 0 | vus 23, vieux 1 |
 | Darrington Press (Bluesky) | ok (19 éléments) | 0 | vus 3, vieux 16 |
 | Renegade Game Studios (Bluesky) | ok (30 éléments) | 0 | vus 1, vieux 29 |
 | World of Darkness (Bluesky) | ok (23 éléments) | 0 | vus 5, vieux 18 |
 | Exalted Funeral (Bluesky) | ok (20 éléments) | 0 | vus 1, vieux 19 |
 | EN World (Bluesky) | ok (30 éléments) | 1 | vus 29 |
-| BackerKit (Bluesky) | ok (12 éléments) | 1 | vus 4, vieux 7 |
+| BackerKit (Bluesky) | ok (12 éléments) | 0 | vus 5, vieux 7 |
 | Gamefound (Bluesky) | ok (29 éléments) | 0 | vieux 29 |
 | Arkhane Asylum (Bluesky) | ok (29 éléments) | 0 | vus 5, vieux 24 |
 | Éditions John Doe (Bluesky) | ok (13 éléments) | 0 | vieux 13 |
@@ -79,11 +79,11 @@
 | itch.io #jdr | ok (36 éléments) | 0 | vieux 36 |
 | itch.io #jeu-de-role | ok (28 éléments) | 0 | vieux 28 |
 | Google Actualités Ulule | ok (0 éléments) | 0 |  |
-| Google Actualités sorties JdR | ok (28 éléments) | 0 | vus 7, hors-sujet 21 |
-| Google Actualités éditeurs JdR | ok (14 éléments) | 1 | vus 2, hors-sujet 11 |
-| Elbakin (fantasy et JdR) | ok (30 éléments) | 0 | vus 2, vieux 26, hors-sujet 2 |
-| ActuaLitté | ok (638 éléments) | 0 | vieux 578, hors-sujet 60 |
+| Google Actualités sorties JdR | ok (26 éléments) | 0 | vus 7, hors-sujet 19 |
+| Google Actualités éditeurs JdR | ok (13 éléments) | 0 | vus 3, hors-sujet 10 |
+| Elbakin (fantasy et JdR) | ok (30 éléments) | 0 | vus 2, vieux 25, hors-sujet 3 |
+| ActuaLitté | ok (648 éléments) | 0 | vieux 578, hors-sujet 70 |
 | Sans-Détour | ok (10 éléments) | 0 | vieux 10 |
 | Mnémos | ok (10 éléments) | 0 | vieux 10 |
-| Open Sesame Games (Bluesky) | ok (30 éléments) | 0 | vus 4, vieux 26 |
+| Open Sesame Games (Bluesky) | ok (30 éléments) | 0 | vus 4, vieux 25, hors-sujet 1 |
 | Philibert (Bluesky) | ok (29 éléments) | 0 | vieux 28, hors-sujet 1 |
