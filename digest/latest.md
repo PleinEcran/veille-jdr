@@ -1,108 +1,97 @@
-# Veille JdR brute du 2026-12-29
+# Veille JdR brute du 2026-12-30
 
-37 nouveaux éléments. Résumés dans la langue d'origine : à traduire. ⚠IA = le texte mentionne l'IA (à vérifier : peut être une annonce « sans IA »).
+31 nouveaux éléments. Résumés dans la langue d'origine : à traduire. ⚠IA = le texte mentionne l'IA (à vérifier : peut être une annonce « sans IA »).
 
-## Annonces des éditeurs (12)
+## Annonces des éditeurs (14)
 
-- **Elusive Frequencies [Free]** — itch.io jeux papier (nouveautés) [en], 29/12 01:47
-  A Fluid Realities hack inspired by GTA
-  https://tragos-games.itch.io/elusive-frequencies
-- **Relic Code — 2027 Edition [Free]** — itch.io jeux papier (nouveautés) [en], 29/12 15:05
-  365 days. 365 puzzles. 36 relics. A daily print-and-play archaeological adventure.
-  https://lontrapnp.itch.io/relic-code-2027-pnp
-- **The Dragon Riders of Asteron [$14.95]** — itch.io jeux papier (nouveautés) [en], 29/12 15:20
-  A 5E-compatible solo campaign module: train under every dragon of Asteron and bond with the one who chooses you.
-  https://critandpixel.itch.io/the-dragon-riders-of-asteron
-- **First DM Kit Bundle — All 3 One-Shots (Table-Ready Adventures) [$12.00]** — itch.io jeux papier (nouveautés) [en], 29/12 14:44
-  All three Table-Ready Adventures one-shot kits in one download.
-  https://tablereadyadventures.itch.io/first-dm-kit-bundle-all-3-one-shots-table-ready-adventures
-- **After Hours — Museum Rescue [Free]** — itch.io jeux papier (nouveautés) [en], 29/12 14:51
-  Free cooperative roll & write museum adventure for 1–5 players. Print 3 pages, grab two dice and a pencil.
-  https://wonderleafstudio.itch.io/after-hours-museum-rescue
-- **The Iron Raven Chronicles III: The Witch of Blackwater Loch — Dual Rules Edition [$4.99]** — itch.io jeux papier (nouveautés) [en], 29/12 13:26
-  A dark fantasy adventure of superstition, mystery and moral choices for 5E and First Edition.
-  https://wizardkicomcastnet.itch.io/the-iron-raven-chronicles-iii-the-witch-of-blackwater-loch-dual-rules-edition
-- **Letters to Tomorrow — Solo Tarot Journaling RPG [$7.99]** — itch.io jeux papier (nouveautés) [en], 29/12 13:44
-  Deliver undelivered letters by tarot draw and lantern light in this solo journaling RPG.
-  https://zorvidigital.itch.io/letters-to-tomorrow
-- **Happy New Year from the Warrens: What’s Ahead for 2027!** — Kobold Press [en], 29/12 16:15
-  As another year draws to a close, all of us here at Kobold Press want to take a moment to say thank you! Whether you’ve backed a Kickstarter, picked up a new book, joined us at a convention, played one of our games, shared your adventures…
-  https://koboldpress.com/happy-new-year-from-the-warrens-whats-ahead-for-2027/
-- **The last of the wonderful work from hobbyists featured in our Community Painters Spotlights this year! ⭐🖌️…** — Modiphius (Bluesky) [en], 29/12 16:08
-  https://bsky.app/profile/modiphius.bsky.social/post/3n5t22i7vay2o
-- **Dangerous heretics, sinister xenos and malevolent plots lurk in every shadow… A thrilling collection of…** — Cubicle 7 (Bluesky) [en], 29/12 16:01
-  https://bsky.app/profile/cubicle7games.bsky.social/post/3n5szmw7ogp2q
-- **On approche des des 500 inscriptions, on attend plus que vous ! #JDR #ttrpg #jeanbaptistemazoyer…** — La Loutre Rôliste (Bluesky) [fr], 29/12 10:42
-  https://bsky.app/profile/laloutreroliste.bsky.social/post/3n5shtw2nds2w
-- **Plus que 7 jours ! On en est à 290 souscriptions... et si on visait les 300 et plus ? #jdr #ttrpg…** — La Loutre Rôliste (Bluesky) [fr], 29/12 10:16
-  https://bsky.app/profile/laloutreroliste.bsky.social/post/3n5sgdyqwsk2w
+- **The Clockmaker's Tea Room — A Cozy Solo Journaling RPG [0% Off] [$2.49]** — itch.io jeux papier (nouveautés) [en], 29/12 21:30
+  Brew a pot each hour, choose how long to steep it, and listen for the clock that chimes when it is ready.
+  https://wickandfolio.itch.io/the-clockmakers-tea-room
+- **The Glasshouse Key — A Cozy Solo Journaling RPG [0% Off] [$2.49]** — itch.io jeux papier (nouveautés) [en], 29/12 21:30
+  A brass key arrives. Open the rooms of an old glasshouse, tend its plants, and see what the seventh morning brings.
+  https://wickandfolio.itch.io/the-glasshouse-key
+- **The Sugar & Clove Patisserie — A Cozy Solo Journaling RPG [0% Off] [$2.49]** — itch.io jeux papier (nouveautés) [en], 29/12 21:28
+  Bake five little wonders in a courtyard bakery, pair unexpected flavors, and share breakfast with the neighbors.
+  https://wickandfolio.itch.io/the-sugar-and-clove-patisserie
+- **The Drawer of Small Wonders — A Cozy Solo Journaling RPG [50% Off] [$1.24]** — itch.io jeux papier (nouveautés) [en], 30/12 08:23
+  Six quiet afternoons in an attic lost-and-found museum: sort keepsakes, curate display cases, and reunite lost wonders.
+  https://alderandwax.itch.io/the-drawer-of-small-wonders
+- **The Crumb & Clover Bakery — A Cozy Solo Journaling RPG [50% Off] [$1.24]** — itch.io jeux papier (nouveautés) [en], 30/12 08:13
+  Six pre-dawn batches in a cozy village bakery: tend the brick hearth, pair recipes, and trade warm loaves for stories.
+  https://alderandwax.itch.io/the-crumb-and-clover-bakery
+- **Go Horse Go! JoJo RPG Add-on (Bizarre Fate RPG) [Free]** — itch.io jeux papier (nouveautés) [en], 30/12 06:07
+  Corridas de cavalos para seu RPG de JoJo. Free horse-race add-on for the Bizarre Fate JoJo RPG (PT-BR + English).
+  https://sr-ruivo.itch.io/go-horse-go
+- **Bizarre Fate RPG: JoJo RPG de Mesa / Tabletop RPG [Free]** — itch.io jeux papier (nouveautés) [en], 30/12 06:03
+  RPG de JoJo grátis com Stands, Hamon e Spin. Free fan-made JoJo TTRPG based on JoJo's Bizarre Adventure (PT-BR + EN).
+  https://sr-ruivo.itch.io/bizarre-fate-rpg
+- **Twinway Bearings - Solo Print-and-Play Logic Puzzles [$3.00]** — itch.io jeux papier (nouveautés) [en], 29/12 22:06
+  Guide two rovers with the same direction. Dock together in exactly the target number of signals.
+  https://pixelcheckstudio.itch.io/twinway-bearings
+- **Shrine to Telilan Timu [Free]** — itch.io jeux papier (nouveautés) [en], 30/12 03:26
+  A drop-in fantasy micro-adventure for 5e & 5.5e, set in the world of Trela.
+  https://paul-graaf-publishing.itch.io/shrine-to-telila-timu
+- **The Blazing Dark: a Heat of a Thousand Suns Supplement [Free]** — itch.io jeux papier (nouveautés) [en], 30/12 03:31
+  A simmering, lightweight TTRPG supplement
+  https://demonic-sushiz.itch.io/the-blazing-dark-a-heat-of-a-thousand-suns-supplement
+- **NO AI, EVER ⛔ We're making Between Earth & Sky because we want to make it—why would we have some mindless…** ⚠IA — Monte Cook Games (Bluesky) [en], 29/12 20:30
+  https://bsky.app/profile/montecookgames.com/post/3n5tip54epa2l
+- **Strengthen your Shadowdark RPG games with Dark Halls, a collection of GM tools, new character options, iconic…** — Kobold Press (Bluesky) [en], 29/12 17:33
+  https://bsky.app/profile/koboldpress.com/post/3n5t6rm2pxc2f
+- **When Christopher Lee asks politely for your blood, on your honor you say YES! Scars of Dracula, be free of…** — Paizo (Bluesky) [en], 29/12 18:00
+  https://bsky.app/profile/paizo.com/post/3n5tabyxxg42r
+- **Le JDR solo est-il en train de sortir de sa niche ? - Gus & Co** — Google Actualités éditeurs JdR [fr], 30/12 07:44
+  Le JDR solo est-il en train de sortir de sa niche ? Gus & Co
+  https://gusandco.net/2026/12/30/marche-jdr-solo-drivethrurpg-2026/
+
+## Financements participatifs (1)
+
+- **Ending soon! ⏰ 5 days left to grab yours! Back the campaign now. 📌…** — BackerKit (Bluesky) [en], 29/12 17:57
+  https://bsky.app/profile/backerkit.com/post/3n5ta5jcbuk2m
 
 ## France : sorties et actualités (2)
 
-- **On a testé le Hikvision Sound Cube : le micro USB 360° qui sauve vos réunions et vos parties de JDR à distance - Consollection** — Google Actualités sorties JdR [fr], 27/12 17:50
-  On a testé le Hikvision Sound Cube : le micro USB 360° qui sauve vos réunions et vos parties de JDR à distance Consollection
-  https://www.consollection.com/high-tech/tests/test-hikvision-sound-cube-ds-uac-s1v-le-speakerphone-usb-plug-and-play-pour-vos-reunions-et-parties-de-jdr-10184.html
-- **The Elder Scrolls VI Sentinel sera le premier jeu de rôle majeur à utiliser le nouveau moteur Creation Engine 3. - GameGPU** — Google Actualités sorties JdR [fr], 29/12 06:10
-  The Elder Scrolls VI Sentinel sera le premier jeu de rôle majeur à utiliser le nouveau moteur Creation Engine 3. GameGPU
-  https://fr.gamegpu.com/news/igry/the-elder-scrolls-vi-sentinel-stanet-pervoj-krupnoj-rolevoj-igroj-na-novom-creation-engine-3
+- **Le JDR solo est-il en train de sortir de sa niche ?** — Gus & Co [fr], 30/12 07:44
+  Trois jeux et suppléments solitaires parmi les vingt meilleures ventes de DriveThruRPG : simple phénomène de plateforme ou transformation durable de nos loisirs ? L’article Le JDR solo est-il en train de sortir de sa niche ? est apparu en…
+  https://gusandco.net/2026/12/30/marche-jdr-solo-drivethrurpg-2026/
+- **Soirée jeu de rôle L’Etoile Bleue Saint-Junien – 30 décembre 2026 - Unidivers** — Google Actualités FR [fr], 30/12 01:33
+  Soirée jeu de rôle L’Etoile Bleue Saint-Junien – 30 décembre 2026 Unidivers
+  https://unidivers.fr/event/soiree-jeu-de-role-saint-junien-haute-vienne-2026-11-04/
 
-## Sorties boutique (Ludum, Philibert) (1)
+## Actualités internationales (5)
 
-- **Pupilles - Tome 1** — Ludum (nouveaux JdR) [fr], date inconnue
-  https://www.ludum.fr/bd/pupilles-tome-1-1022037
+- **Ranking all 40 D&D worlds and settings (once and for all)** — EN World [en], 30/12 00:50
+  Feel free to vote according to whatever criteria you wish.
+  https://www.enworld.org/threads/ranking-all-40-d-d-worlds-and-settings-once-and-for-all.721945/
+- **Daniel Vavra e Claude: il GDR open world fatto da solo - absolutegamer** — Google News IT [it], 30/12 07:15
+  Daniel Vavra e Claude: il GDR open world fatto da solo absolutegamer
+  https://www.absolutegamer.it/daniel-vavra-e-claude-gdr-open-world-ia/
+- **Baldur's Gate 3 ha rilanciato i giochi di ruolo narrativi, secondo l'attrice di Karlach - Eventi e News** — Google News IT [it], 29/12 20:10
+  Baldur's Gate 3 ha rilanciato i giochi di ruolo narrativi, secondo l'attrice di Karlach Eventi e News
+  https://www.eventi.news/baldurs-gate-3-ha-rilanciato-i-giochi-di-ruolo-narrativi-secondo-lattrice-di-karlach
+- **I need a Silent Hill f wargame like I need a (gaping) hole in my head** — Wargamer [en], 30/12 09:30
+  2025’s surprising return to form for the venerable survival horror series is dripping with style, and I want it on my tabletop NOW.
+  https://www.wargamer.com/miniature-wargames/silent-hill-f-wishlist
+- **Rank the D&D NPCs! #ttrpg #dnd https://twp.ai/Ilxzt1** — EN World (Bluesky) [en], 29/12 18:28
+  https://bsky.app/profile/enworldrpg.bsky.social/post/3n5tbu75x4u2n
 
-## Actualités internationales (6)
+## Réseaux sociaux (Bluesky, Mastodon) (9)
 
-- **This year taught me the future of tabletop is lil'** — Rascal News [en], 29/12 16:02
-  The hobby is most interesting and enjoyable at the human level, even among its biggest headline events.
-  https://www.rascal.news/this-year-taught-me-the-future-of-tabletop-is-lil/
-- **2026 Wrapped: Lin Codega** — Rascal News [en], 29/12 15:00
-  The work is the point.
-  https://www.rascal.news/2026-wrapped-lin-codega/
-- **Fanatical’s City of Mist Complete RPG Collection packs 20 TTRPG books, audio tracks, and creator tools for £12.00** — Geek Native [en], 28/12 17:45
-  Step into a rain-slicked metropolis where ordinary people channel living myths. Grab the City of Mist RPG collection on Fanatical from £0.95.
-  https://www.geeknative.com/249861/fanaticals-city-of-mist-complete-rpg-collection-packs-20-ttrpg-books-audio-tracks-and-creator-tools-for-12-00/
-- **D&D: So Nobody In The Party Can Open The Door – Here’s What To Do** — Bell of Lost Souls [en], 29/12 16:00
-  Have you ever had a session come crashing to a halt because nobody could get through a locked door? Here’s what to do when your party seems stuck. Look, we’ve all been there. Everything is going perfectly – not only was everyone able to…
-  https://www.belloflostsouls.net/2026/12/dd-so-nobody-in-the-party-can-open-the-door-heres-what-to-do.html
-- **DiceRoll lets you join tabletop game night using just your smartphone browser - astig.ph** — Google News EN [en], 29/12 12:27
-  DiceRoll lets you join tabletop game night using just your smartphone browser astig.ph
-  https://astig.ph/diceroll-vtt-tabletop-rpg-smartphone-gaming-2026/
-- **'GDR Day 2027' Domenica a Ponte di Legno dadi, draghi e avventure tra le nevi dell’Alta Valle Camonica - QuiBrescia** — Google News IT [it], 28/12 18:57
-  'GDR Day 2027' Domenica a Ponte di Legno dadi, draghi e avventure tra le nevi dell’Alta Valle Camonica QuiBrescia
-  https://www.quibrescia.it/curiosita/2026/12/28/gdr-day-2027-domenica-a-ponte-di-legno-dadi-draghi-e-avventure-tra-le-nevi-dellalta-valle-camonica/857600/
-
-## Réseaux sociaux (Bluesky, Mastodon) (16)
-
-- **This year taught me the future of tabletop is lil'…** — Rascal News (Bluesky) [en], 29/12 16:15
-  https://bsky.app/profile/rascal.news/post/3n5t2gjrgr42q
-- **2026 Wrapped: Lin Codega https://www.rascal.news/2026-wrapped-lin-codega/** — Rascal News (Bluesky) [en], 29/12 16:00
-  https://bsky.app/profile/rascal.news/post/3n5szlu37of2d
-- **J'ai récemment découvert le jeu de rôle Fatherfog, de Tuesday Knight Games. Un jeu de contes de fées…** — dice.camp #jdr [fr], 29/12 16:17
-  https://toot.portes-imaginaire.org/@zenobe/117870497604301768
-- **🌊 In Liminal: Sea of Dreams, you’re a soul with no skills, only your true self and motivations. Escape before…** — dice.camp #jdr [fr], 29/12 15:05
-  https://dice.camp/@thoughtpunks/117870215808417910
-- **Vous ne l'attendiez plus, mais il apparaît comme un cadeau entre les fêtes ! No time to die, 33e et dernier…** — dice.camp #jdr [fr], 29/12 14:59
-  https://piaille.fr/@miah/117870189992863969
-- **[Univers-jdr] "Échos des Profondeurs : livre dont vous êtes le héros et jeu de rôle solo" https://www.…** — dice.camp #jdr [fr], 29/12 13:14
-  https://oc.todon.fr/@LeTom/117869776490248035
-- **Mais oui ! Grand merci au @ ptgptb pour le gain de cet excellent jeu à playtester en Cellule ! Dying Earth de…** — dice.camp #jdr [fr], 29/12 11:23
-  https://ludosphere.fr/@Romaric_Briand/117869340663449750
-- **Le décès de fin d’année https:// blogs.bl0rg.net/imaginos/2026/ 12/29/le-deces-de-fin-dannee/ # jdr** — dice.camp #jdr [fr], 29/12 10:46
-  https://piaille.fr/@darmont/117869195053024527
-- **On approche des des 500 inscriptions, on attend plus que vous ! # jdr # ttrpg # jeanbaptistemazoyer #…** — dice.camp #jdr [fr], 29/12 10:37
-  https://dice.camp/@LaLoutreRoliste/117869160351745926
-- **Plus que 7 jours ! On en est à 290 souscriptions... et si on visait les 300 et plus ? # jdr # ttrpg #…** — dice.camp #jdr [fr], 29/12 10:16
-  https://dice.camp/@LaLoutreRoliste/117869076268228440
-- **Happy Tuesday! Help me live, and get early stuff # TTRPG # ToV # DnD https://www. patreon.com/dArtagnanDnD** — dice.camp #ttrpg [en], 29/12 16:46
-  https://dice.camp/@dArtagnan/117870612324069103
-- **THE DROWNED DEAD: Patient. Calculating. Lurking in the depths for their prey to come to them. Okay so this…** — dice.camp #ttrpg [en], 29/12 16:34
-  https://mastodon.art/@Catbat/117870564520057051
-- **AIRTIGHT: The Price of Fame is live. One orbital hotel, a celebrity scandal, a staged evacuation, and 15…** — dice.camp #ttrpg [en], 29/12 16:32
-  https://dice.camp/@lategamer/117870555512826424
-- **A # PF2e conversion of my older # Pokemon # Creature , with a friendly fire # feline ! Come vote for future…** — dice.camp #ttrpg [en], 29/12 16:29
-  https://kind.social/@ForesterDesigns/117870542465169383
-- **What Makes Starscape Unique? It's simple skills mechanic alters traditional PBTA mechanics to replicate the…** — dice.camp #ttrpg [en], 29/12 16:00
-  https://dice.camp/@goldenlassogames/117870431395948585
-- **RPG tip: Replace adventure NPCs with those tied to the backgrounds of the characters. # dnd # ttrpg** — dice.camp #ttrpg [en], 29/12 15:45
-  https://chirp.enworld.org/@slyflourish/117870369575000993
+- **Occupations au campement https:// xapur.itch.io/occupations-camp ement # JdR** — dice.camp #jdr [fr], 30/12 06:00
+  https://ludosphere.fr/@Willie/117873732528762243
+- **Il me faut encore le niveau avec la soute et peut-être une vue de face, sans oublier les éléments de déco. Le…** — dice.camp #jdr [fr], 29/12 17:40
+  https://ludosphere.fr/@ilanthar/117870824677003256
+- **@everyone Jusqu'au 31 décembre, bénéficiez de -20% sur l'impression à la demande chez Lulu avec le code…** — dice.camp #jdr [fr], 29/12 10:13
+  https://toot.portes-imaginaire.org/@blanchardinho/117869065734690566
+- **My Top 5 Favorite TTRPGs of 2026 *Not Really. I’m gonna be honest—That ain’t happening. The Five Kingdoms of…** — dice.camp #ttrpg [en], 30/12 08:53
+  https://jeffsgamebox.blog/2026/12/30/my-top-5-favorite-ttrpgs-of-2026-not-really/
+- **Got some kind words about Through Familiar Eyes from an old colleague of mine (the best adventure designer I…** — dice.camp #ttrpg [en], 30/12 08:21
+  https://dice.camp/@SJohnRoss/117874289006504131
+- **Neues Video ist fertig und soll noch diese Woche erscheinen. Es geht wieder um ein spannendes # TTRPG Thema.…** — dice.camp #ttrpg [en], 30/12 06:31
+  https://rollenspiel.social/@Steam_Tinkerer/117873854804000440
+- **🚨 A world of mutants, witches, & always shifting geography. 🌞But The Happy Place protects. 🤯Here, even death…** — dice.camp #ttrpg [en], 30/12 06:02
+  https://dice.camp/@thoughtpunks/117873739179248583
+- **🔍 Hunt for # Bigfoot and try to win his heart in this unique adventure. 👑 You know you need this! 🎲 Dive into…** — dice.camp #ttrpg [en], 30/12 04:03
+  https://dice.camp/@thoughtpunks/117873273062334576
+- **So, here's my basic dice mechanic; I am open to comments/questions, although I'm about to got t bed. so I…** — dice.camp #ttrpg [en], 30/12 03:02
+  https://retro.pizza/@cocaine_owlbear/117873034820243052
