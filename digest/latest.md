@@ -1,118 +1,130 @@
-# Veille JdR brute du 2026-12-30
+# Veille JdR brute du 2026-12-31
 
-41 nouveaux éléments. Résumés dans la langue d'origine : à traduire. ⚠IA = le texte mentionne l'IA (à vérifier : peut être une annonce « sans IA »).
+47 nouveaux éléments. Résumés dans la langue d'origine : à traduire. ⚠IA = le texte mentionne l'IA (à vérifier : peut être une annonce « sans IA »).
 
-## Annonces des éditeurs (13)
+## Annonces des éditeurs (15)
 
-- **The Bell Toll Beneath [$9.99]** — itch.io jeux papier (nouveautés) [en], 30/12 15:40
-  A lighthouse, a ninth bell, one night. Solo or 3-5 players.
-  https://rollandrecord.itch.io/the-bell-toll-beneath
-- **The Night Train Ledger [$4.00]** — itch.io jeux papier (nouveautés) [en], 30/12 15:36
-  Solo journaling RPG: conductor on a night train that stops at stations that don't exist. Mind the ledger.
-  https://staticandsignalpress.itch.io/the-night-train-ledger
-- **BangON! ★ Streamer Starts Today [Free]** — itch.io jeux papier (nouveautés) [en], 30/12 15:04
-  The tabletop RPG where you become a streamer or influencer, and your friends become the chat
-  https://ds62hg.itch.io/bangon
-- **Barbarian Warrior - Printable Paper Miniature [$2.00]** — itch.io jeux papier (nouveautés) [en], 30/12 14:12
-  Print, cut and play: a modular barbarian for your tabletop RPG
-  https://portalforge.itch.io/barbarian-warrior-printable-paper-miniature
-- **The Vanishing Bell of Hollowmere [$6.00]** — itch.io jeux papier (nouveautés) [en], 30/12 14:11
-  A system-neutral folk-horror one-shot for 3-5
-  https://ravenweavestudios.itch.io/the-vanishing-bell-of-hollowmere
-- **The GM's Emergency Kit [Free]** — itch.io jeux papier (nouveautés) [en], 30/12 14:03
-  Free printable RPG tools for when your players go off script.
-  https://ravenweavestudios.itch.io/the-gms-emergency-kit
-- **The Last Nightcap on the Slate Merlin: Printable Case File [$5.99]** — itch.io jeux papier (nouveautés) [en], 30/12 12:56
-  A 1938 sleeping-car murder: 6 suspects, 20 exhibits, one provable solution. Solo or up to 6.
-  https://em-editions.itch.io/last-nightcap-slate-merlin
-- **The Old Camp Print Kit: free wolves, camp and adventure (STL) [Free]** — itch.io jeux papier (nouveautés) [en], 30/12 13:22
-  Free no-support STL wolves, campfire, tent and pines, with a 30-minute level 1 encounter and map.
-  https://nat20forge.itch.io/old-camp-print-kit
-- **The Seed Vault Challenge [$1.79]** — itch.io jeux papier (nouveautés) [en], 30/12 13:02
-  Crack 24 three-digit locks in four printable escape rooms, solo or together.
-  https://gardenbreakprintables.itch.io/the-seed-vault-challenge
-- **What a fab year it’s been for events! We’ve absolutely loved meeting every single one of you and we cannot…** — Modiphius (Bluesky) [en], 30/12 16:09
-  https://bsky.app/profile/modiphius.bsky.social/post/3n5vkktcxow26
-- **This holiday, don't miss our TWO Warhammer 40,000 Roleplay: Deathwatch offers on Bundle of Holding - the…** — Cubicle 7 (Bluesky) [en], 30/12 13:50
-  https://bsky.app/profile/cubicle7games.bsky.social/post/3n5vcrjzaf42s
-- **What’s the best part about GMing MCG games at our Cons? The free badge? Free and exclusive stuff? The…** — Monte Cook Games (Bluesky) [en], 30/12 16:30
-  https://bsky.app/profile/montecookgames.com/post/3n5vlrc3lf42n
-- **Happy holidays from team MCG! ❄️ 🎁 🎄 As we head further into winter (and the new year), here's a friendly…** — Monte Cook Games (Bluesky) [en], 30/12 14:21
-  https://bsky.app/profile/montecookgames.com/post/3n5vek3frwx2a
+- **The Coralyn: Pirates, exploration, and high seas adventure in a tropic island paradise [Free]** — itch.io jeux papier (nouveautés) [en], 31/12 16:14
+  An original RPG campaign setting compatible with D&D
+  https://boredbardpress.itch.io/coralyn
+- **Ridge Survey — Solo Topographic Roll-and-Write (3 Maps) [$1.50]** — itch.io jeux papier (nouveautés) [en], 31/12 16:26
+  A 10-15 minute solo roll-and-write map puzzle for 2d6 and a pencil. 3 alpine maps, worked example, and campaign log.
+  https://raedans1234.itch.io/ridge-survey-solo-topographic-roll-and-write-3-maps
+- **Wastes of the Howling Cords (issue #2) [$3.99]** — itch.io jeux papier (nouveautés) [en], 31/12 15:58
+  A Bronze Age sword-and-sandal companion zine for The Sun-Bleached Marches TTRPG
+  https://drago-books.itch.io/wastes-of-the-howling-cords
+- **Parlor of Stars [Free]** — itch.io jeux papier (nouveautés) [en], 31/12 15:38
+  Horror fantasy dungeon crawl into a spider's nest
+  https://diceaveragerpg.itch.io/parlor-of-stars
+- **Chiribitas Misteriosas - Aventura para juegos OSR (como Aventuras en la Marca del Este) [Free]** — itch.io jeux papier (nouveautés) [en], 31/12 15:45
+  Aventura de rol OSR para personajes de niveles 1 a 3 en el universo absurdo y delirante de La Contramarca del Este
+  https://rasczak-tpf.itch.io/chiribitas-misteriosas-aventura-para-juegos-osr-como-aventuras-en-la-marca-del
+- **The Tideglass Accord | System-Neutral Fantasy Tabletop One-Shot [$9.99]** — itch.io jeux papier (nouveautés) [en], 31/12 15:26
+  Three linked locations, private GM guide, player handouts and printable gridded/gridless maps. Digital download.
+  https://wynner-works.itch.io/the-tideglass-accord
+- **Other People's Letters: Three Days (Free Solo Story Game) [Free]** — itch.io jeux papier (nouveautés) [en], 31/12 15:13
+  Three days, six lost letters. Will you open one?
+  https://bkriv21.itch.io/other-peoples-letters-three-days
+- **Other People's Letters: A Solo Story Game to Print [$3.99]** — itch.io jeux papier (nouveautés) [en], 31/12 15:12
+  Fourteen days, a shelf of lost mail, and a kettle. Do you deliver a letter, keep it, or open it?
+  https://bkriv21.itch.io/other-peoples-letters
+- **Operation Cuervo Nocturno / Operación Cuervo Nocturno [7.99€]** — itch.io jeux papier (nouveautés) [en], 30/12 11:45
+  A dark military one-shot for Arcane Front. Level 5, about 4 hours. Twenty minutes, they said.
+  https://fyrems-forge.itch.io/operation-cuervo-nocturno-operacin-cuervo-nocturno
+- **MYTHAS RPG: The Lone Road [$19.99]** — itch.io jeux papier (nouveautés) [en], 31/12 14:40
+  Walk alone. Play a full MYTHAS RPG campaign solo, with no Game Master and no changes to the core rules.
+  https://ebonquill-publishing.itch.io/mythas-rpg-the-lone-road
+- **Happy New Year from Team Modiphius! 🎀🥳🎊 We hope everyone has a wonderful 2027 💙 #Minis #BoardGames…** — Modiphius (Bluesky) [en], 31/12 13:07
+  https://bsky.app/profile/modiphius.bsky.social/post/3n5xqv7e72b2o
+- **Old Gods of Appalachia Roleplaying Game—LIVE NOW ON THE CYPHER CHARACTER BUILDER! 🪓 🪾 ⚒️ Build, tweak, and…** — Monte Cook Games (Bluesky) [en], 30/12 20:30
+  https://bsky.app/profile/montecookgames.com/post/3n5vz5s24g22e
+- **A new Gamemaster Month launches January 5th, just in time for your new year's resolution to start GMing! You…** — Kobold Press (Bluesky) [en], 30/12 18:00
+  https://bsky.app/profile/koboldpress.com/post/3n5vqqww4z22k
+- **The new year starts off with a BANG next month for Starfinder Society and Paizo Printables! With a mysterious…** — Paizo (Bluesky) [en], 30/12 18:30
+  https://bsky.app/profile/paizo.com/post/3n5vsgdtdau2q
+- **La Table de Jeu de Rôle : une aventure fantastique à jouer entre amis près de Daumesnil - Sortir à Paris** — Google Actualités éditeurs JdR [fr], 30/12 15:48
+  La Table de Jeu de Rôle : une aventure fantastique à jouer entre amis près de Daumesnil Sortir à Paris
+  https://www.sortiraparis.com/loisirs/gaming/articles/362253-la-table-de-jeu-de-role-l-equipe-de-l-aventure-fantastique-lance-ses-parties-de-jdr-a-paris-12e
 
-## France : sorties et actualités (10)
+## Sorties boutique (Ludum, Philibert) (6)
 
-- **La préhistoire de L’Appel de Cthulhu** — PTGPTB [fr], 30/12 08:00
-  https://ptgptb.fr/prehistoire-appel-cthulhu
-- **3FF11 - de l'évolution à l'évaluation** — PTGPTB [fr], 30/12 07:30
-  https://ptgptb.fr/3ff11-de-l-evolution-a-l-evaluation
-- **"Il est vivant !", ou pourquoi je fais tout ça** — PTGPTB [fr], 30/12 07:00
-  https://ptgptb.fr/il-est-vivant
-- **La vie secrète des scénarios en nœuds (4) Y’a pas que les nœuds dans la vie !** — PTGPTB [fr], 30/12 06:00
-  https://ptgptb.fr/la-vie-secrete-des-scenarios-en-noeuds-4
-- **Interview des auteurs & autrice de Japonism** ⚠IA — PTGPTB [fr], 30/12 05:00
-  https://ptgptb.fr/interview-auteurs-japonism
-- **Les Secrets de ma réussite** — PTGPTB [fr], 30/12 04:00
-  https://ptgptb.fr/les-secrets-de-ma-reussite
-- **12 Archétypes de joueurs et joueuses** — PTGPTB [fr], 30/12 03:00
-  https://ptgptb.fr/12-archetypes-de-joueurs-joueuses
-- **Le Problème de Lord Fang** — PTGPTB [fr], 30/12 02:00
-  https://ptgptb.fr/le-probleme-de-lord-fang
-- **Incarner un autre genre en roleplay** — PTGPTB [fr], 30/12 01:00
-  https://ptgptb.fr/incarner-un-autre-genre-en-roleplay
-- **Rôlistes et genre (analyse de sondage)** — PTGPTB [fr], 30/12 00:00
-  https://ptgptb.fr/rolistes-et-genre
+- **D&D Icons of the Realms: Adult Spirit Dragon** — Philibert (jeux de rôle) [fr], date inconnue
+  https://www.philibertnet.com/fr/monstres/188985-dd-icons-of-the-realms-adult-spirit-dragon-634482964163.html
+- **D&D Icons of the Realms: Adult Green Dragon Deceiver** — Philibert (jeux de rôle) [fr], date inconnue
+  https://www.philibertnet.com/fr/monstres/188984-dd-icons-of-the-realms-adult-green-dragon-deceiver-2100001461461.html
+- **D&D Icons of the Realms: Monster Menagerie Revisited - Booster** — Philibert (jeux de rôle) [fr], date inconnue
+  https://www.philibertnet.com/fr/monstres/188983-dd-icons-of-the-realms-monster-menagerie-revisited-booster-2100001461454.html
+- **D&D Nolzur's Marvelous Miniatures: Young Sapphire Dragon** — Philibert (jeux de rôle) [fr], date inconnue
+  https://www.philibertnet.com/fr/monstres/188982-dd-nolzur-s-marvelous-miniatures-young-sapphire-dragon-634482909102.html
+- **D&D Nolzur's Marvelous Miniatures: Dragonborn Paladin & Dragonborn Squire** — Philibert (jeux de rôle) [fr], date inconnue
+  https://www.philibertnet.com/fr/monstres/188981-dd-nolzur-s-marvelous-miniatures-dragonborn-paladin-dragonborn-squire-634482909089.html
+- **D&D Nolzur's Marvelous Miniatures: Gug** — Philibert (jeux de rôle) [fr], date inconnue
+  https://www.philibertnet.com/fr/monstres/188980-dd-nolzur-s-marvelous-miniatures-gug-634482908839.html
 
-## Actualités internationales (9)
+## Actualités internationales (13)
 
-- **RPG Crowdfunding News – Dolmenwood, Mothership, DCC, Mörk Borg, and more** — EN World [en], 30/12 15:20
-  Check out these third-party projects using 5.5e, DCC, Mothership, and more.
-  https://www.enworld.org/threads/rpg-crowdfunding-news-%E2%80%93-dolmenwood-mothership-dcc-m%C3%B6rk-borg-and-more.721949/
-- **The year that was in Dungeons & Dragons** — EN World [en], 30/12 13:11
-  A look back at some of this year's major D&D news stories.
-  https://www.enworld.org/threads/the-year-that-was-in-dungeons-dragons.721934/
-- **Nemesis RPG: How Studio Agate’s RED system handles risk, playtests, and starter missions** — Geek Native [en], 29/12 14:16
-  Studio Agate's Nemesis TTRPG heads to Gamefound in January 2027. See how RED dice work, what beta testers flagged, and which mission won the poll.
-  https://www.geeknative.com/249925/nemesis-rpg-how-studio-agates-red-system-handles-risk-playtests-and-starter-missions/
-- **D&D: Five Ways To Make Your Campaign’s ‘Big Twist’ Pay Off** — Bell of Lost Souls [en], 30/12 16:00
-  A huge part of the joy of D&D is the sheer terror that comes when confronted with a situation where you wonder, “Uh-oh, now what?” One of the best feelings in D&D, as either a player or a DM, is when you don’t really know what’s going to…
-  https://www.belloflostsouls.net/2026/12/dd-five-ways-to-make-your-campaigns-big-twist-pay-off.html
-- **Jump Into Battle With These Monster Dice** — Bell of Lost Souls [en], 30/12 13:00
-  Are the monsters attacking, or are we attacking the monsters? It’s neither! We’re using them when we roll these monster dice. The monsters are some of the favorite and most memorable parts of D&D. So, we’re fighting the monsters with some…
-  https://www.belloflostsouls.net/2026/12/jump-into-battle-with-these-monster-dice.html
-- **Il tavolo di gioco di ruolo: un’avventura fantastica da vivere tra amici vicino a Daumesnil - Sortir à Paris** — Google News IT [it], 30/12 15:48
-  Il tavolo di gioco di ruolo: un’avventura fantastica da vivere tra amici vicino a Daumesnil Sortir à Paris
-  https://www.sortiraparis.com/it/cosa-fare-a-paris/gioco-gaming/articles/362253-il-tavolo-da-gioco-di-ruolo-il-team-di-l-aventure-fantastique-da-il-via-alle-sue-sessioni-di-gdr-nel-xii-arrondissement-di-parigi
-- **L’Asl dei balocchi. Consulenze d’oro e giochi di ruolo al Castello di Masino? Scandaloso! - Giornale La Voce** — Google News IT [it], 30/12 14:37
-  L’Asl dei balocchi. Consulenze d’oro e giochi di ruolo al Castello di Masino? Scandaloso! Giornale La Voce
-  https://www.giornalelavoce.it/news/attualita/770999/lasl-dei-balocchi-consulenze-doro-e-giochi-di-ruolo-al-castello-di-masino-scandaloso.html
-- **Fabularny Nemesis** — Polter.pl (PL) [pl], 30/12 09:48
-  Francuskie wydawnictwo Studio Agate ujawniło nowe informacje na temat Nemesis: Whalers of the Deep Black , czyli gry fabularnej stanowiącej adaptację serii planszówek firmy Awaken Realms. Zapowiedziana produkcja ma zaoferować klasyczną…
-  https://polter.pl/Fabularny-Nemesis-w106689?utm_source=rss&utm_medium=rss&utm_campaign=none
-- **The year that was in Dungeons & Dragons #ttrpg #dnd https://twp.ai/IlyDOj** — EN World (Bluesky) [en], 30/12 16:12
-  https://bsky.app/profile/enworldrpg.bsky.social/post/3n5vkpnjqas2n
+- **What were DTRPG's best-selling titles of 2026? Cyberpunk rules, while D&D... doesn't?** — EN World [en], 31/12 00:17
+  So, let's look at what the top selling TTRPG titles of one of the world's largest outlets for such games looks like!
+  https://www.enworld.org/threads/what-were-dtrpgs-best-selling-titles-of-2026-cyberpunk-rules-while-d-d-doesnt.721955/
+- **Hand-burned edges and beeswax seals: How a Dubrovnik family workshop brings historical RPG monsters to life** — Geek Native [en], 30/12 21:21
+  Discover Artifex Historical Replicas, a Dubrovnik family workshop turning 16th-century sea monsters and an 1806 basilisk into hand-finished prints.
+  https://www.geeknative.com/250028/hand-burned-edges-and-beeswax-seals-how-a-dubrovnik-family-workshop-brings-historical-rpg-monsters-to-life/
+- **No luck, just maths: Lands of Kardana brings diceless skirmishes to 3D printers** — Geek Native [en], 30/12 16:18
+  Goblin Storage's Lands of Kardana funds on Kickstarter, offering 50 fantasy STL miniatures, three factions, and fast diceless wargaming rules.
+  https://www.geeknative.com/250012/no-luck-just-maths-lands-of-kardana-brings-diceless-skirmishes-to-3d-printers/
+- **D&D: How to Play Against the Grain and Still Have Fun** — Bell of Lost Souls [en], 31/12 16:00
+  We’ve all been there: the party is playing a bunch of detectives, but all you want is to play John Cena. Here’s how you can make it work. There comes a point in any RPG group where you get to your session 0 or character creation party, and…
+  https://www.belloflostsouls.net/2026/12/dd-how-to-play-against-the-grain-and-still-have-fun.html
+- **D&D Monster Spotlight: Gibbering Mouther** — Bell of Lost Souls [en], 30/12 21:00
+  The gibbering mouther is one of those creatures that makes you want to check in with the writers of D&D and just make sure everything is oaky. All gibbering and no mouths make the monster a dull manual. All gibbering and no mouths make the…
+  https://www.belloflostsouls.net/2026/12/dd-monster-spotlight-gibbering-mouther.html
+- **Nemesis: Whalers of the Deep Black – The sci-fi horror board game is getting a tabletop RPG - Live for Films** — Google News EN [en], 31/12 12:40
+  Nemesis: Whalers of the Deep Black – The sci-fi horror board game is getting a tabletop RPG Live for Films
+  https://www.liveforfilm.com/2026/12/31/nemesis-whalers-of-the-deep-black-the-sci-fi-horror-board-game-is-getting-a-tabletop-rpg/
+- **Dungeons & Dragons Meets Mario Party In New Multiplayer RPG You Can Try Free Now - OpenCritic** — Google News EN [en], 30/12 18:13
+  Dungeons & Dragons Meets Mario Party In New Multiplayer RPG You Can Try Free Now OpenCritic
+  https://opencritic.com/news/42409/dungeons-dragons-meets-mario-party-in-new-multiplayer-rpg-you-can-try-free-now
+- **Daniel Vávra, el director de Kingdom Come: Deliverance, quiere crear un juego de rol de mundo abierto con IA - Instant Gaming News** — Google News ES [es], 31/12 15:18
+  Daniel Vávra, el director de Kingdom Come: Deliverance, quiere crear un juego de rol de mundo abierto con IA Instant Gaming News
+  https://news.instant-gaming.com/es/articulos/23808-daniel-vavra-el-director-de-kingdom-come-deliverance-quiere-crear-un-juego-de-rol-de-mundo-abierto-con-ia?utm_source=igStore&utm_campaign=home
+- **Baldur's Gate, el juego de rol de BioWare que resurgió el género en ordenadores - Foro3D** — Google News ES [es], 31/12 00:43
+  Baldur's Gate, el juego de rol de BioWare que resurgió el género en ordenadores Foro3D
+  https://foro3d.com/2026/diciembre/baldurs-gate-el-juego-de-rol-de-bioware-que-resurgio-el-genero-en-ordenadores.html
+- **I played Vampire the Masquerade for a whole year without knowing vampires were real** — Wargamer [en], 31/12 09:30
+  A TTRPG manifesto about the mundane joys of roleplaying as Normal, Innocent Men.
+  https://www.wargamer.com/vampire-the-masquerade/normal-men
+- **Ranking all 40 D&D worlds and settings (once and for all) #ttrpg #dnd https://twp.ai/IlyEfC** — EN World (Bluesky) [en], 30/12 21:30
+  https://bsky.app/profile/enworldrpg.bsky.social/post/3n5w4iew5kp2k
+- **Rank all 40 D&D worlds and settings (once and for all) #ttrpg #dnd https://twp.ai/IlyEbs** — EN World (Bluesky) [en], 30/12 18:59
+  https://bsky.app/profile/enworldrpg.bsky.social/post/3n5vu2awpms2n
+- **Ranking the iconic D&D NPCs! #ttrpg #dnd https://twp.ai/IlyEZr** — EN World (Bluesky) [en], 30/12 17:30
+  https://bsky.app/profile/enworldrpg.bsky.social/post/3n5vp3z6hqf2a
 
-## Réseaux sociaux (Bluesky, Mastodon) (8)
+## Réseaux sociaux (Bluesky, Mastodon) (13)
 
-- **Vous avez publié une campagne en plusieurs scénarios sur la Scénariothèque ? Vous pouvez maintenant la réunir…** — dice.camp #jdr [fr], 30/12 14:38
-  https://toot.portes-imaginaire.org/@scenariotheque/117875771095122073
-- **Antzeit, le jeu de rôle des fourmis fantasy Les PDF de deux ouvrages sont disponibles pour les souscripteurs…** — dice.camp #jdr [fr], 30/12 12:10
-  https://toot.portes-imaginaire.org/@scribe_thorium/117875188948528829
-- **A # PF2e conversion of my older # Pokemon # MagicItems , with a fusion of # Eevee , # Castform , & # Meltan…** — dice.camp #ttrpg [en], 30/12 16:29
-  https://kind.social/@ForesterDesigns/117876204845567887
-- **The year that was in Dungeons & Dragons # ttrpg # dnd https:// twp.ai/E5IyCf** — dice.camp #ttrpg [en], 30/12 16:12
-  https://chirp.enworld.org/@morrus/117876138159711716
-- **# DnDecember day 5: treant rogue # ttrpg # character # magik_jack_art # art # MastoArt** — dice.camp #ttrpg [en], 30/12 16:10
-  https://mastodon.art/@aethernaut/117876129844710806
-- **@ mrundkvist My other touchstone at that age (excluding Tolkien) was Ursula K Le Guin’s Earthsea books.…** — dice.camp #ttrpg [en], 30/12 15:54
-  https://dice.camp/@cybergoths/117876070469437694
-- **settings, settings, who's got settings? i know i just made another one for something i'm doing not for…** — dice.camp #ttrpg [en], 30/12 15:53
-  https://social.vivaldi.net/@senchawizard/117876066147410051
-- **Disability, Neurodiversity, and Mental Health Resources for Tabletop Roleplaying Games https://…** — dice.camp #ttrpg [en], 30/12 15:47
-  https://dice.camp/@wyrmworksdale/117876039771340186
-
-## Communauté (Reddit) (1)
-
-- **Discussions JDR • Ironsworn : super héros** — Casus NO (forum) [fr], 30/12 16:21
-  En bonus, les super héros : Spoiler: EDIT Et PULP ACTION Spoiler: Statistiques: Publié par Fabulo — mer. déc. 30, 2026 5:21 pm
-  https://www.casusno.fr/viewtopic.php?p=2343853#p2343853
+- **Ab Chaos #335: Say thanks to Dustin, marking 30 years helping people for Chaosium. Plus, here's everything we…** — Chaosium (Bluesky) [en], 31/12 12:32
+  https://bsky.app/profile/chaosium.bsky.social/post/3n5xov5xe7s2t
+- **It's almost 2027 in Australia where Time Without Tide #TTRPG creators James Coquillat and David Naylor…** — Chaosium (Bluesky) [en], 31/12 12:23
+  https://bsky.app/profile/chaosium.bsky.social/post/3n5xoeyd5js2t
+- **“Chock full of Viking goodness! A great example of how to do a historical, stand-alone game book right. A-” —…** — Chaosium (Bluesky) [en], 31/12 12:01
+  https://bsky.app/profile/chaosium.bsky.social/post/3n5xn5mzxrc2t
+- **Version finale. # krita # resurgence # sf # space # map # worldbuilding # fantasy # jdr # ttrpg #…** — dice.camp #jdr [fr], 31/12 16:16
+  https://ludosphere.fr/@ilanthar/117881817283261842
+- **La fin de l'année amène une petite news # jdr plutôt cool pour moi ! "Mythique, l'émulateur de MJ" a obtenu…** — dice.camp #jdr [fr], 31/12 15:17
+  https://ludosphere.fr/@Khelren/117881585761958285
+- **Ce que la mer nous apporte https:// locus-solus.itch.io/ce-que-la- mer # JdR** — dice.camp #jdr [fr], 31/12 06:00
+  https://ludosphere.fr/@Willie/117879394802615444
+- **🎲 Nouveau scénario pour # Hurlements « Les trois morts » par Frédéric Ménage Ce scénario est une réédition,…** — dice.camp #jdr [fr], 30/12 18:30
+  https://toot.portes-imaginaire.org/@scenariotheque/117876681687809560
+- **RPG Companies and AI – How Deep Does It and Should It Go? What are companies and creators doing with AI? How…** — dice.camp #ttrpg [en], 31/12 16:37
+  https://dice.camp/@Alphastream/117881899801184666
+- **A # PF2e conversion of my older # Pokemon # Creature , with a # Torterra inspired mobile # fortress ! Come…** — dice.camp #ttrpg [en], 31/12 16:29
+  https://kind.social/@ForesterDesigns/117881867199993795
+- **New Year, New Character. Consider making your next character weird # DnD # TTRPG # ToV # TTRPGRising…** — dice.camp #ttrpg [en], 31/12 16:25
+  https://dice.camp/@dArtagnan/117881853768508994
+- **And, to close out # lexember , an animal that is not (yet) in D&D (unless there's a custom statblock…** — dice.camp #ttrpg [en], 31/12 15:52
+  https://mstdn.social/@gacorley/117881723024214917
+- **RPG tip: Avoid upstaging the characters with fancy recognizable NPCs from the fictional world. # dnd # ttrpg** — dice.camp #ttrpg [en], 31/12 15:45
+  https://chirp.enworld.org/@slyflourish/117881694178747897
+- **Me complace anunciarles que, después de mucho esfuerzo y sobre todo años, los Reyes Majos van a traer al blog…** — dice.camp #ttrpg [en], 31/12 15:40
+  https://mastorol.es/@rasczerker/117881677266601908
