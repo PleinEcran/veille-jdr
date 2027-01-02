@@ -1,112 +1,86 @@
 # Veille JdR brute du 2027-01-02
 
-42 nouveaux éléments. Résumés dans la langue d'origine : à traduire. ⚠IA = le texte mentionne l'IA (à vérifier : peut être une annonce « sans IA »).
+28 nouveaux éléments. Résumés dans la langue d'origine : à traduire. ⚠IA = le texte mentionne l'IA (à vérifier : peut être une annonce « sans IA »).
 
-## Annonces des éditeurs (13)
+## Annonces des éditeurs (11)
 
-- **Terrible at Haunting [Free]** — itch.io jeux papier (nouveautés) [en], 02/01 09:12
-  A ghost has until midnight to haunt his wife, and he is hopeless at it. Teach him. A free cozy solo RPG.
-  https://popartcorral.itch.io/terrible-at-haunting
-- **Nothing Worth Keeping [Free]** — itch.io jeux papier (nouveautés) [en], 02/01 08:05
-  You are a mouse. The floor comes up on Saturday. Open a museum. A free solo RPG.
-  https://popartcorral.itch.io/nothing-worth-keeping
-- **Becoming a Sweet and Scary Idol to Revive my Cult! [Free]** — itch.io jeux papier (nouveautés) [en], 02/01 05:35
-  Very Short Solo TTRPG about being an eldritch horror idol
-  https://flufffables.itch.io/becoming-a-sweet-and-scary-idol-to-revive-my-cult
-- **Lost Gazette 1: Besieged! [$4.00]** — itch.io jeux papier (nouveautés) [en], 02/01 04:43
-  Imperial China-inspired setting and gauntlet for Shadowdark and other OSR games
-  https://rosefinchstudio.itch.io/lost-gazette-1-besieged
-- **Lost: One Old Lady [Free]** — itch.io jeux papier (nouveautés) [en], 02/01 03:22
-  A free solo story game about a Victorian lost property counter, and six old ladies nobody else looks at.
-  https://popartcorral.itch.io/lost-one-old-lady
-- **Come build a Super Mutant with us! These green boys are so much fun to build! Part of the Fallout: Miniatures…** — Modiphius (Bluesky) [en], 01/01 18:09
-  https://bsky.app/profile/modiphius.bsky.social/post/3n62s7s52he27
-- **Happy 2026! 🎉 🥳 🎊 🎁 Here's to a year of good games with great friends! If you don't have a New Year's…** — Monte Cook Games (Bluesky) [en], 01/01 21:03
-  https://bsky.app/profile/montecookgames.com/post/3n633wi2jew2j
-- **We have more game options than EVER this New Gamemaster Month—learn how to GM ANY of them by February! Cypher…** — Monte Cook Games (Bluesky) [en], 01/01 18:39
-  https://bsky.app/profile/montecookgames.com/post/3n62tuluu6p2w
-- **Happiest of New Years Day from all of us at Kobold Press! We want to thank you for being part of our…** — Kobold Press (Bluesky) [en], 01/01 18:13
-  https://bsky.app/profile/koboldpress.com/post/3n62shdydns26
-- **New year, new you, NEW ADVENTURE! Start your journey into 2027 with the best books and gear for your gaming…** — Paizo (Bluesky) [en], 01/01 17:15
-  https://bsky.app/profile/paizo.com/post/3n62p5yrkah23
-- **LA LOUTRE RÔLISTE vous souhaite une belle et heureuse année 2027 ! N'oubliez pas wiffer et de jouer ! Wif ! ❤️** — La Loutre Rôliste (Bluesky) [fr], 01/01 17:52
-  https://bsky.app/profile/laloutreroliste.bsky.social/post/3n62rb3g7m22f
-- **Nous avons atteint plus de 300 souscriptions avant la fin de l'année 2026. Là, nous en sommes à 304 ! Il ne…** — La Loutre Rôliste (Bluesky) [fr], 01/01 17:43
-  https://bsky.app/profile/laloutreroliste.bsky.social/post/3n62qr4yrok2f
-- **Il y a 3 jours, nous avons passé la barre des 500 inscriptions ! Le financement approche, inscrivez-vous pour…** — La Loutre Rôliste (Bluesky) [fr], 01/01 17:34
-  https://bsky.app/profile/laloutreroliste.bsky.social/post/3n62qao3j522f
+- **The Keeper of the Portals [Free]** — itch.io jeux papier (nouveautés) [en], 02/01 15:29
+  A solo game of hosting a magician's academic conference.
+  https://bittybee123.itch.io/the-keeper-of-the-portals
+- **Vellum Oracle [$4.99]** — itch.io jeux papier (nouveautés) [en], 02/01 14:59
+  54 printable dark-fantasy prompt cards for GMs and solo players
+  https://indireneedstudios.itch.io/vellum-oracle
+- **The Bent Nail [Free]** — itch.io jeux papier (nouveautés) [en], 02/01 14:10
+  A discreet riverside alehouse, ten rumours, twelve drop-in situations and an optional three-hour fantasy adventure.
+  https://codexcryptica.itch.io/the-bent-nail
+- **ORBITAL BREACH — FREE 1-Page Solo Sci-Fi Roll-and-Write Demo (Deck 01) [Free]** — itch.io jeux papier (nouveautés) [en], 02/01 14:22
+  https://emavema.itch.io/orbital-breach-solo-scifi-free-demo
+- **ORBITAL BREACH — 2D6 Solo Sci-Fi Roll-and-Write Dungeon (4-Deck Deluxe PnP) [$2.99]** — itch.io jeux papier (nouveautés) [en], 02/01 14:21
+  https://emavema.itch.io/orbital-breach-solo-scifi-roll-and-write
+- **The Lamplighter's Casebook: Case Zero (Free Cozy Solo Mystery Demo) [Free]** — itch.io jeux papier (nouveautés) [en], 01/01 08:30
+  A free, complete first case for the cozy solo mystery journaling game. Cards, one die and a pen.
+  https://blackwickco.itch.io/lamplighters-casebook-case-zero
+- **Six Pretty Lies [Free]** — itch.io jeux papier (nouveautés) [en], 02/01 13:52
+  You can’t tell fortunes. So why does every one come true? A free solo story game, London, 1901.
+  https://popartcorral.itch.io/six-pretty-lies
+- **The Cat Did It [Free]** — itch.io jeux papier (nouveautés) [en], 02/01 13:21
+  You are the cat. You did not help anybody. You only happened to be going that way. A free solo story game.
+  https://popartcorral.itch.io/the-cat-did-it
+- **Trespassers Will Be Scolded [Free]** — itch.io jeux papier (nouveautés) [en], 02/01 13:03
+  You are a wren. You weigh nine grams. It’s your wall. A free solo story game.
+  https://popartcorral.itch.io/trespassers-will-be-scolded
+- **Genesis: Galactic Odyssey [$5.00]** — itch.io jeux papier (nouveautés) [en], 01/01 18:32
+  Aventure-se pelas estrelas gerando material para RPG de mesa
+  https://barata-ribeiro.itch.io/genesis-galactic-odyssei
+- **Does your New Year's Resolution have anything to do with GMing, becoming a game master, or finally taking the…** — Monte Cook Games (Bluesky) [en], 02/01 15:14
+  https://bsky.app/profile/montecookgames.com/post/3n64yuj66nu23
 
-## France : sorties et actualités (3)
+## France : sorties et actualités (1)
 
-- **Hello Kitty super style ! - Saison 1 - Episode 44 - Drôle de jeu de rôle - TF1+** — Google Actualités FR [fr], 02/01 06:10
-  Hello Kitty super style ! - Saison 1 - Episode 44 - Drôle de jeu de rôle TF1+
-  https://www.tf1.fr/tf1/hello-kitty-super-style/videos/hello-kitty-super-style-drole-de-jeu-de-role_rp-20261222-7789.html
-- **Hello Kitty : Super Style ! replay du 02/01/2027 : Hello Kitty super style ! - Drôle de jeu de rôle - TV-Programme.com** — Google Actualités FR [fr], 02/01 06:35
-  Hello Kitty : Super Style ! replay du 02/01/2027 : Hello Kitty super style ! - Drôle de jeu de rôle TV-Programme.com
-  https://tv-programme.com/hello-kitty-super-style-serie/replay/hello-kitty-super-style-drole-de-jeu-de-role-R6b389a9930661
-- **Procrastination s11e08 - Définir une stratégie sur les réseaux sociaux, avec Fran Basil** — Elbakin (fantasy et JdR) [fr], 02/01 09:21
-  Fran Basil est rôliste, autrice d’imaginaire (colauréate du prix Imaginales de la nouvelle) et spécialiste réseaux sociaux – sa longue observation de ces médias nourrissent ses réflexions et formations professionnelles sur le sujet. Elle…
-  https://www.elbakin.net/news/1930/procrastination-s11e08-definir-une-strategie-sur-les-reseaux-sociaux-avec-fran-basil
+- **Retirez ces jeux de l’histoire : que reste-t-il de nos soirées ?** — Gus & Co (rubrique jeux de rôle) [fr], 02/01 13:45
+  Une enveloppe scellée, un pouvoir qui triche, une main qu’on n’a pas le droit de ranger. De 2017 à 1927, nous avons cherché ce que nos soirées doivent à des jeux parfois oubliés. Une année a refusé de parler. L’article Retirez ces jeux de…
+  https://gusandco.net/2027/01/02/jeux-societe-influents-1927-2017/
 
-## Sorties boutique (Ludum, Philibert) (11)
+## Actualités internationales (6)
 
-- **Blackjack - Livre de base** — Ludum (nouveaux JdR) [fr], date inconnue
-  https://www.ludum.fr/fantasy/blackjack-livre-de-base-16900
-- **Blackjack - Cartes Solo** — Ludum (nouveaux JdR) [fr], date inconnue
-  https://www.ludum.fr/fantasy/blackjack-cartes-solo-16901
-- **Blackjack - L’Enfant de la Fournaise** — Ludum (nouveaux JdR) [fr], date inconnue
-  https://www.ludum.fr/fantasy/blackjack-l-enfant-de-la-fournaise-16902
-- **Thorgal : Le Jeu de Rôle - Livre de base** — Ludum (nouveaux JdR) [fr], date inconnue
-  https://www.ludum.fr/fantasy/thorgal-le-jeu-de-role-livre-de-base-16903
-- **Thorgal : Le Jeu de Rôle - Écran du meneur** — Ludum (nouveaux JdR) [fr], date inconnue
-  https://www.ludum.fr/fantasy/thorgal-le-jeu-de-role-ecran-du-meneur-16904
-- **Thorgal : Le Jeu de Rôle - Récits du Northland** — Ludum (nouveaux JdR) [fr], date inconnue
-  https://www.ludum.fr/fantasy/thorgal-le-jeu-de-role-recits-du-northland-16905
-- **Pathfinder Battles Deep Cuts: Zyss & Aapoph Serpentfolk** — Philibert (jeux de rôle) [fr], date inconnue
-  https://www.philibertnet.com/fr/pathfinder-battles/188974-pathfinder-battles-deep-cuts-zyss-aapoph-serpentfolk-634482908679.html
-- **Pathfinder Battles Deep Cuts: Bogwid & Slurk** — Philibert (jeux de rôle) [fr], date inconnue
-  https://www.philibertnet.com/fr/pathfinder-battles/188965-pathfinder-battles-deep-cuts-bogwid-slurk-634482908686.html
-- **Pathfinder Battles Deep Cuts: Forest Troll** — Philibert (jeux de rôle) [fr], date inconnue
-  https://www.philibertnet.com/fr/pathfinder-battles/188966-pathfinder-battles-deep-cuts-forest-troll-634482908709.html
-- **Pathfinder Battles Deep Cuts: Ankhrav** — Philibert (jeux de rôle) [fr], date inconnue
-  https://www.philibertnet.com/fr/pathfinder-battles/188964-pathfinder-battles-deep-cuts-ankhrav-634482908761.html
-- **D&D Nolzur's Marvelous Miniatures: Adult Green Dragon Deceiver** — Philibert (jeux de rôle) [fr], date inconnue
-  https://www.philibertnet.com/fr/dragons-et-monstres-geants/188959-dd-nolzur-s-marvelous-miniatures-adult-green-dragon-deceiver-634482908501.html
+- **Routinely Itemised: RPG #394** — Geek Native [en], 02/01 00:06
+  DriveThruRPG 2026 sales data shows human talent outperforming AI bestsellers, Necrotic Gnome readies a UK warehouse, and Eerie Games leads the Spotlight.
+  https://www.geeknative.com/250201/routinely-itemised-rpg-394/
+- **Revived Bundle of Holding Wildsea deal puts Mythworks RPG core and extras at US$19.95** — Geek Native [en], 01/01 21:35
+  Cut across the Verdancy in Mythworks' weird-fantasy RPG. This revived Bundle of Holding offer packs five DRM-free PDFs for US$19.95.
+  https://www.geeknative.com/250184/revived-bundle-of-holding-wildsea-deal-puts-mythworks-rpg-core-and-extras-at-us19-95/
+- **Help indie games news: Pick February’s RPG Publisher Spotlight** — Geek Native [en], 01/01 21:12
+  Vote for February's RPG Publisher Spotlight on Geek Native, catch up with Eerie Games and Havren Press, then read a practical guide to TTRPG downtime rules.
+  https://www.geeknative.com/250181/help-indie-games-news-pick-februarys-rpg-publisher-spotlight/
+- **Army of Darkness Takes On MORK BORG’s Rules In A New RPG** — Bell of Lost Souls [en], 02/01 15:00
+  In Army of Darkness vs. NECRO BORG, the Deadites ™ have risen once again, and this time the fight takes place in a tabletop RPG. Army of Darkness is my favorite movie in the Evil Dead series for a couple of reasons. For one, it’s a lot…
+  https://www.belloflostsouls.net/2027/01/army-of-darkness-takes-on-mork-borgs-rules-in-a-new-rpg.html
+- **Il nuovo GDR free-to-play Ananta mostrerà il sistema di combattimento e la modalità multigiocatore sei giorni prima del lancio - Notebookcheck.it** — Google News IT [it], 02/01 14:21
+  Il nuovo GDR free-to-play Ananta mostrerà il sistema di combattimento e la modalità multigiocatore sei giorni prima del lancio Notebookcheck.it
+  https://www.notebookcheck.it/Il-nuovo-GDR-free-to-play-Ananta-mostrera-il-sistema-di-combattimento-e-la-modalita-multigiocatore-sei-giorni-prima-del-lancio.1494759.0.html
+- **Guipavas GdR - OneFootball** — Google News IT [it], 02/01 07:59
+  Guipavas GdR OneFootball
+  https://onefootball.com/it/squadra/guipavas-gdr-22736
 
-## Actualités internationales (4)
+## Réseaux sociaux (Bluesky, Mastodon) (10)
 
-- **Wildsea ponownie w Bundle of Holding** — Polter.pl (PL) [pl], 02/01 09:14
-  W serwisie Bundle of Holding ponownie można nabyć zestaw podręczników do gry fabularnej Wildsea . Jak zawsze, część dochodu zostanie przekazana na cele charytatywne. Za kwotę nieco poniżej dwudziestu dolarów otrzymamy podręczniki:…
-  https://polter.pl/Wildsea-ponownie-w-Bundle-of-Holding-w106698?utm_source=rss&utm_medium=rss&utm_campaign=none
-- **Wieści z Wybrzeża #840** — Polter.pl (PL) [pl], 01/01 17:16
-  W ostatnim tygodniu roku na oficjalnych stronach internetowych wydawnictwa Wizards of the Coast pojawiło się kilka nowych aktualizacji. Można wśród nich znaleźć między innymi charytatywny podręcznik. Pełna lista materiałów przedstawia się…
-  https://polter.pl/Wiesci-z-Wybrzeza-840-w106693?utm_source=rss&utm_medium=rss&utm_campaign=none
-- **Paizo teases Ancestry Core book for Pathfinder 2E #ttrpg #dnd https://twp.ai/Ily9rF** — EN World (Bluesky) [en], 01/01 19:01
-  https://bsky.app/profile/enworldrpg.bsky.social/post/3n62v3jooso2v
-- **4 predictions for 2027 #ttrpg #dnd https://twp.ai/Ily9k9** — EN World (Bluesky) [en], 01/01 17:30
-  https://bsky.app/profile/enworldrpg.bsky.social/post/3n62q2ehd4m2o
-
-## Réseaux sociaux (Bluesky, Mastodon) (11)
-
-- **Defenders https:// ranto-studio.itch.io/defenders v113 # JdR** — dice.camp #jdr [fr], 02/01 06:00
-  https://ludosphere.fr/@Willie/117890719523380916
-- **[The Conversation] "10 000 mercenaires grecs perdus au cœur de l’Empire perse : le récit de Xénophon…** — dice.camp #jdr [fr], 01/01 20:02
-  https://oc.todon.fr/@LeTom/117888368896693176
-- **Une réflexion ironique sur l'interminable agonie du "mouvement" OSR par "The Blark" qui a pu être fécond et…** — dice.camp #jdr [fr], 01/01 17:45
-  https://ludosphere.fr/@phersv/117887828049444092
-- **Nous avons atteint plus de 300 souscriptions avant la fin de l'année 2026. Là, nous en sommes à 304 ! Il ne…** — dice.camp #jdr [fr], 01/01 17:43
-  https://dice.camp/@LaLoutreRoliste/117887820966353527
-- **Il y a 3 jours, nous avons passé la barre des 500 inscriptions ! Le financement approche, inscrivez-vous pour…** — dice.camp #jdr [fr], 01/01 17:33
-  https://dice.camp/@LaLoutreRoliste/117887783943101275
-- **Happy # SelfPromoSaturday folks! Today I want to see your # ttrpg content today, whether it's # dnd #…** — dice.camp #ttrpg [en], 02/01 09:38
-  https://dice.camp/@IcarusGames/117891575760785489
-- **new on itch.io: Noir Cyrrelar (they/he), the world's cutest D&D barbarian. he's a soft, gentle trans boy from…** — dice.camp #ttrpg [en], 02/01 06:27
-  https://discordian.social/@mkzariel/117890827193115804
-- **Dungeon of the Mad Mage resumed today, marking my first RPG session of the new year. The session was an epic…** — dice.camp #ttrpg [en], 02/01 06:25
-  https://dice.camp/@Ashigaru/117890816454347521
-- **Getting ready for game. Got the nearest sub sectors printed out. # TTRPG # TravellerRpg # Traveller5 #…** — dice.camp #ttrpg [en], 02/01 06:23
-  https://dice.camp/@deinol/117890810318670379
-- **🧠 Be a sentient raccoon. 🦹 Obey the urge to do crime. 🗑️ Eat trash to gain power. 💎 Collect Shiny for your…** — dice.camp #ttrpg [en], 02/01 05:01
-  https://dice.camp/@thoughtpunks/117890489265314428
-- **🔍 Hunt for # Bigfoot and try to win his heart in this unique adventure. 👑 You know you need this! 🎲 Dive into…** — dice.camp #ttrpg [en], 02/01 04:02
-  https://dice.camp/@thoughtpunks/117890256110549700
+- **Throughout 2026 our friends at @glasscannonnetwork.bsky.social toured the US with Call of Cthulhu Live. And…** — Chaosium (Bluesky) [en], 02/01 11:24
+  https://bsky.app/profile/chaosium.bsky.social/post/3n64m2uk5lk2f
+- **[Hugin & Munin] "Zombiology 1: Contamination" https:// hu-mu.blogspot.com/2027/01/zom…** — dice.camp #jdr [fr], 02/01 13:18
+  https://oc.todon.fr/@LeTom/117892441188026679
+- **Bon, et bien voilà. J'ai passé ce jour de l'an au lit, cloué par la fièvre et la grippe. Du coup j'en ai…** — dice.camp #jdr [fr], 02/01 10:58
+  https://mastodon.gamedev.place/@on_code/117891890039294503
+- **RPG tip: Break character and explain what's going on outside of the story when it helps move the story…** — dice.camp #ttrpg [en], 02/01 15:45
+  https://chirp.enworld.org/@slyflourish/117893018775890781
+- **Princess Mitters knows you love Motif Story Engine. Guess what? You can back the coming Motif Solo Engine…** — dice.camp #ttrpg [en], 02/01 14:59
+  https://dice.camp/@thoughtpunks/117892838453956168
+- **A Castrovel Adventure: Part 7 - the Golarion Quest, Chapter 6 In which Lorenzo get a charge, and Lady Vaeol…** — dice.camp #ttrpg [en], 02/01 14:45
+  https://universeodon.com/@Reid_Sisson/117892785955026081
+- **New Quest: doorway to darkness! (Dungeons & Dragons). Genre: Fantasy. Start your legend! # DungeonsAndDragons…** — dice.camp #ttrpg [en], 02/01 14:00
+  https://dice.camp/@busywyvern/117892606641124329
+- **😎 Happy Saturday morning, # TTRPGCommunity ! 😎 Today's # TagDay hashtags are # SelfPromoSaturday to share all…** — dice.camp #ttrpg [en], 02/01 14:00
+  https://dice.camp/@thoughtpunks/117892605790647138
+- **Finally downloaded the isometric dungeon pack from kenney.nl so I can build a random isometric map generator,…** — dice.camp #ttrpg [en], 02/01 13:33
+  https://social.gozzys.com/@john/117892502546580910
+- **Data Engineer (15 ans, ANSSI), formateur et concepteur du jeu de rôle sérieux RBPTeams, cherche une équipe en…** — dice.camp #jeuderole [fr], 02/01 12:11
+  https://framapiaf.org/@gaby_wald/117892177391981215
